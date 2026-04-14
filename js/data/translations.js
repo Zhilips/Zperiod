@@ -1,27 +1,14 @@
 // =============================================================================
-// Translations Module — Aggregator
+// Translations Module — Norwegian single-locale
 // =============================================================================
 
 import { enUI } from "./locales/ui/en.js";
-import { zhUI } from "./locales/ui/zh.js";
-import { zhHantUI } from "./locales/ui/zh-Hant.js";
-import { frUI } from "./locales/ui/fr.js";
-import { ruUI } from "./locales/ui/ru.js";
-import { faUI } from "./locales/ui/fa.js";
-import { urUI } from "./locales/ui/ur.js";
-import { tlUI } from "./locales/ui/tl.js";
 
 /**
- * All UI translations organized by language code.
- * Element and Ion data are loaded dynamically via langController.js.
+ * UI translations keyed by language code.
+ * Only "nb" (Norwegian Bokmål) is supported; the English strings in enUI
+ * will be translated to Norwegian in a later task.
  */
 export const translations = {
-  "en": enUI,
-  "zh": zhUI,
-  "zh-Hant": zhHantUI,
-  "fr": frUI,
-  "ru": ruUI,
-  "fa": faUI,
-  "ur": urUI,
-  "tl": tlUI
+  nb: enUI,
 };

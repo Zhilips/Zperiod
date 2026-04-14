@@ -1,5 +1,4 @@
 import { changelogData } from "../data/changelogData.js";
-import { changelogLocales } from "../data/changelogLocales.js";
 import {
   SUCCESS_ICON_SVG,
   flashSentState,
@@ -87,13 +86,12 @@ function renderChangelog() {
   changelogList.innerHTML = changelogData
     .map(
       (entry) => {
-        const localizedEntry = changelogLocales[lang]?.[entry.version];
-        const changes = localizedEntry?.changes || entry.changes;
+        const changes = entry.changes;
         return `
       <div class="changelog-entry">
         <div class="changelog-header">
           <span class="changelog-version">v${entry.version}</span>
-          <span class="changelog-date">${localizedEntry?.date || entry.date}</span>
+          <span class="changelog-date">${entry.date}</span>
         </div>
         <ul class="changelog-items">
           ${changes.map((change) => `<li>${change}</li>`).join("")}

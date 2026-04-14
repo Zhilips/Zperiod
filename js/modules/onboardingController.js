@@ -1,5 +1,5 @@
 
-import { t, setLang } from "./langController.js";
+import { t } from "./langController.js";
 
 /**
  * Enhanced Onboarding Flow for Zperiod 2.0

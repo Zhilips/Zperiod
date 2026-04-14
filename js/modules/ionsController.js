@@ -6,7 +6,6 @@
 import { ionsData } from "../data/ionsData.js";
 import { initCardSlider } from "./cardSliderController.js";
 import {
-  fetchIonLocale,
   getLang,
   ionLocales,
   onLangChange,
@@ -115,19 +114,8 @@ function ensureIonLangSync() {
   if (ionLangSyncBound) return;
   ionLangSyncBound = true;
 
-  onLangChange((code) => {
-    Promise.resolve(fetchIonLocale(code)).finally(() => {
-      const container = document.getElementById("ions-table");
-      if (container) {
-        initIonsTable();
-      }
-
-      const modal = document.getElementById("ion-modal");
-      if (modal?.classList.contains("active") && activeIonId) {
-        const ion = IONS_BY_ID.get(activeIonId);
-        if (ion) openIonModal(ion);
-      }
-    });
+  onLangChange(() => {
+    // No-op: single language mode
   });
 }
 
@@ -417,7 +405,6 @@ export async function initIonsTable() {
   if (!container) return;
   ensureIonLangSync();
   ensureIonNameResizeSync();
-  await fetchIonLocale(getLang());
 
   container.innerHTML = "";
   container.classList.add("ions-table-shell");

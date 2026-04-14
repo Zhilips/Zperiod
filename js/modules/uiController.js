@@ -24,13 +24,7 @@ import {
   onLangChange,
   getLang,
   elementLocales,
-  fetchElementLocale,
 } from "./langController.js";
-import {
-  ELEMENT_NAMES_ZH_HANT,
-  ISOTOPE_ZH_HANT,
-  COMMON_ION_ZH_HANT,
-} from "../data/locales/zhHantUi.js";
 
 
 // v2 dataset stub — file removed; branches gated by zperiodVersion === 'new' are inert.
@@ -122,27 +116,7 @@ const ISOTOPE_DETAIL_OVERRIDES = {
   Tc: { "Tc-99": "Technetium-99 is a long-lived radioactive isotope of a fully radioactive element." },
 };
 
-const ELEMENT_NAMES_ZH = [
-  "", "氢", "氦", "锂", "铍", "硼", "碳", "氮", "氧", "氟", "氖",
-  "钠", "镁", "铝", "硅", "磷", "硫", "氯", "氩",
-  "钾", "钙", "钪", "钛", "钒", "铬", "锰", "铁", "钴", "镍", "铜", "锌", "镓", "锗", "砷", "硒", "溴", "氪",
-  "铷", "锶", "钇", "锆", "铌", "钼", "锝", "钌", "铑", "钯", "银", "镉", "铟", "锡", "锑", "碲", "碘", "氙",
-  "铯", "钡", "镧", "铈", "镨", "钕", "钷", "钐", "铕", "钆", "铽", "镝", "钬", "铒", "铥", "镱", "镥", "铪", "钽", "钨", "铼", "锇", "铱", "铂", "金", "汞", "铊", "铅", "铋", "钋", "砹", "氡",
-  "钫", "镭", "锕", "钍", "镤", "铀", "镎", "钚", "镅", "锔", "锫", "锎", "锿", "镄", "钔", "锘", "铹", "𬬻", "𬭊", "𬭳", "𬭛", "𬭤", "䥑", "𫟼", "𬬭", "鎶", "鿭", "𫓧", "镆", "𫟷", "鿬", "鿫"
-];
-
-const ELEMENT_PINYIN_ZH = [
-  "", "qīng", "hài", "lǐ", "pí", "péng", "tàn", "dàn", "yǎng", "fú", "nǎi",
-  "nà", "měi", "lǚ", "guī", "lín", "liú", "lǜ", "yà",
-  "jiǎ", "gài", "kàng", "tài", "fán", "gè", "měng", "tiě", "gǔ", "niè", "tóng", "xīn", "jiā", "zhě", "shēn", "xī", "xiù", "kè",
-  "rú", "sī", "yǐ", "gào", "ní", "mù", "dé", "liǎo", "lǎo", "bǎ", "yín", "gé", "yīn", "xī", "tī", "dì", "diǎn", "xiān",
-  "sè", "bèi", "lán", "shì", "pǔ", "nǚ", "pǒ", "shān", "yǒu", "gá", "tè", "dī", "huǒ", "ěr", "diū", "yì", "lǔ", "hā", "tǎn", "wū", "lái", "é", "yī", "bó", "jīn", "gǒng", "tā", "qiān", "bì", "pō", "ài", "dōng",
-  "fāng", "léi", "ā", "tǔ", "pú", "yóu", "ná", "bù", "méi", "jū", "pèi", "kāi", "āi", "fèi", "mén", "nuò", "láo", "lú", "dū", "xǐ", "bō", "hēi", "mài", "dá", "lún", "gē", "nǐ", "fū", "mò", "lì", "tián", "ào"
-];
-
-function getElementAnnotation(number, lang) {
-  if (lang === "zh") return ELEMENT_PINYIN_ZH[number] || "";
-  // Traditional Chinese should prefer zhuyin rather than pinyin.
+function getElementAnnotation() {
   return "";
 }
 
@@ -154,72 +128,13 @@ function localizeElementName(element) {
   if (element.symbol === "Ac-Lr") return t("tableLegend.actinide");
 
   const lang = getLang();
-  if (lang.startsWith("zh")) {
-    const useTraditionalChinese = lang === "zh-Hant";
-    const localizedNames = useTraditionalChinese ? ELEMENT_NAMES_ZH_HANT : ELEMENT_NAMES_ZH;
-    return localizedNames[element.number] || element.name;
-  }
   if (elementLocales[lang]?.[element.number]?.name) {
     return elementLocales[lang][element.number].name;
   }
   return element.name;
 }
 
-const ISOTOPE_ZH = {
-  H: { "H-1": "氕是自然界中最丰富的氢同位素。", "H-2": "氘是稳定的同位素，广泛用于重水和示踪研究。", "H-3": "氚具有放射性，被广泛应用于核聚变和示踪技术。" },
-  Li: { "Li-6": "锂-6 在中子反应和氚的生产中非常重要。", "Li-7": "锂-7 是自然界中更丰富的锂同位素。" },
-  C: { "C-13": "碳-13 是稳定的同位素，广泛用于核磁共振（NMR）和同位素示踪。", "C-14": "碳-14 具有放射性，因用于放射性碳定年法而闻名。" },
-  Fe: { "Fe-56": "铁-56 是自然界中最丰富的铁同位素。" },
-  Mn: { "Mn-55": "锰-55 是锰唯一的天然稳定同位素。" },
-  Co: { "Co-59": "钴-59 是钴唯一的天然稳定同位素。" },
-  I: { "I-127": "碘-127 是碘唯一的天然稳定同位素。" },
-  U: { "U-235": "铀-235 是用于许多核应用的关键裂变同位素。", "U-238": "铀-238 是最丰富的铀同位素，具有微弱的放射性。" },
-  Tc: { "Tc-99": "锝-99 是一种长寿命的放射性同位素，也是锝元素的代表。" },
-};
 
-const COMMON_ION_ZH = {
-  H: { "H⁺": "在水中通常作为酸性质子存在，常以水合氢离子表示。", "H⁻": "强碱性的氢负离子，主要存在于如 NaH 这样的离子型氢化物中。" },
-  Fe: { "Fe²⁺": "亚铁离子；常见于还原环境，容易被氧化为 Fe³⁺。", "Fe³⁺": "铁离子；是许多铁盐和氧化物中更常见的较高氧化态。" },
-  Ti: { "Ti³⁺": "不太稳定的还原态，容易被氧化为 Ti⁴⁺。", "Ti⁴⁺": "钛的主要氧化态，尤其在 TiO₂ 和 TiCl₄ 中最常见。" },
-  Na: { "Na⁺": "非常稳定的 +1 价离子，广泛存在于盐和水溶液中。" },
-  Li: { "Li⁺": "在普通化合物和许多电池材料中唯一的常见锂离子。" },
-  K: { "K⁺": "这是一种稳定的钾离子，也是一种重要的生物电解质。" },
-  Mg: { "Mg²⁺": "普通镁离子，是生物系统中必不可少的离子。" },
-  Ca: { "Ca²⁺": "常见的钙离子，存在于矿物质、硬水和生物信号传导中。" },
-  Al: { "Al³⁺": "铝的常见离子形式，在水中会发生强烈水解。" },
-  O: { "O²⁻": "氧离子是许多金属氧化物中的常见阴离子。" },
-  N: { "N³⁻": "氮离子主要存在于由极度电正性金属组成的化合物中。" },
-  P: { "P³⁻": "磷离子主要存在于金属磷化物中，很少游离在水中。" },
-  S: { "S²⁻": "硫离子是金属硫化物和 H2S 化学中的常见硫阴离子。" },
-  F: { "F⁻": "氟离子是稳定的卤素离子，存在于矿物、水处理和牙釉质中。" },
-  Cl: { "Cl⁻": "最常见的卤素阴离子，在许多盐和水体系中非常稳定。" },
-  Br: { "Br⁻": "溴离子，常见于盐和天然富溴卤水中。" },
-  I: { "I⁻": "碘离子，是甲状腺利用的稳定形态。" },
-  Sc: { "Sc³⁺": "钪在其化合物中几乎全部以 +3 价状态存在。" },
-  V: { "V²⁺": "钒(II) 是一种较低的还原态，在空气中容易被氧化。", "V³⁺": "钒(III) 是化合物中常见的低氧化态之一。" },
-  Cr: { "Cr²⁺": "铬(II) 是一种还原性离子，极易被氧化为 Cr³⁺。", "Cr³⁺": "铬(III) 是许多盐中更稳定的常见铬离子态。" },
-  Mn: { "Mn²⁺": "Mn²⁺ 是普通化学中最常见、最简单的锰离子。", "Mn³⁺": "Mn³⁺ 不及 Mn²⁺ 稳定，常被固定在固体或配合物中。" },
-  Co: { "Co²⁺": "钴(II) 是盐中更常见的简单钴离子态。", "Co³⁺": "钴(III) 更常在配位配合物中被稳定下来。" },
-  Ni: { "Ni²⁺": "镍(II) 是普通化合物中最常用的镍离子。", "Ni³⁺": "存在镍(III)，但不如 Ni²⁺ 常见。" },
-  Cu: { "Cu⁺": "铜(I) 出现在部分矿物和配位化合物中。", "Cu²⁺": "铜(II) 是许多盐中更常见的简单铜离子。" },
-  Zn: { "Zn²⁺": "锌在简单化合物和生物体内几乎总是以 Zn²⁺ 形式存在。" },
-  Ga: { "Ga³⁺": "镓在其化合物中通常表现为 +3 价。" },
-  Ag: { "Ag⁺": "银通常以 Ag⁺ 的形式存在于硝酸银和卤化银等盐中。" },
-  Rb: { "Rb⁺": "铷形成普通的 +1 价碱金属离子，性质与钾非常相似。" },
-  Sr: { "Sr²⁺": "锶通常以 +2 价离子的形式存在于盐和矿物中。" },
-  Y: { "Y³⁺": "钇通常在其化合物和矿石中表现为 +3 价态。" },
-  Cd: { "Cd²⁺": "镉通常在其化合物中以 Cd²⁺ 的形式出现。" },
-  In: { "In³⁺": "铟通常以 In³⁺ 的形式出现，尽管也存在 In⁺ 化合物。" },
-  Sn: { "Sn²⁺": "锡(II) 是盐和还原性物质中两种常见的锡离子之一。", "Sn⁴⁺": "锡(IV) 是更高氧化态的离子，见于如 SnO₂ 这样的化合物。" },
-  Pb: { "Pb²⁺": "铅(II) 是许多铅盐和矿石中更常见的简单铅离子。", "Pb⁴⁺": "铅(IV) 出现在氧化性极强的铅化合物中。" },
-  Ba: { "Ba²⁺": "钡通常以 +2 价离子的形式存在于硫酸盐和碳酸盐等盐中。" },
-  Hg: { "Hg₂²⁺": "亚汞通常以二聚体离子 Hg₂²⁺ 的形式存在。", "Hg²⁺": "汞(II) 是许多化合物中更常见的较高氧化态汞离子。" },
-  Au: { "Au⁺": "金(I) 是金配位化学中常见的氧化态之一。", "Au³⁺": "金(III) 是许多金络合物中较高级别的常见状态。" },
-  Tl: { "Tl⁺": "在许多化合物中，铊(I) 是比铊(III) 更稳定的普通铊离子。", "Tl³⁺": "铊(III) 是氧化程度更高但不太稳定的常见状态。" },
-  Bi: { "Bi³⁺": "铋(III) 是化合物中最常表现出的铋氧化态。" },
-  At: { "At⁻": "砹离子被预测具有类似卤素的阴离子结构，可能类似于碘离子。" },
-  U: { "U⁴⁺": "铀(IV) 在 UO₂ 中十分重要，这是一种主要的核燃料。" }
-};
 
 function escapeHtml(text) {
   return String(text ?? "")
@@ -246,55 +161,17 @@ function unicodeToHtmlGlobal(text) {
 }
 
 function localizeNoAdditionalData() {
-  const lang = getLang();
-  if (lang === "zh-Hant") return "暫無更多詳細資料。";
-  if (lang.startsWith("zh")) return "暂无更多详细数据。";
-  if (lang.startsWith("ru")) return "Дополнительные данные отсутствуют.";
-  if (lang.startsWith("fr")) return "Aucune information supplementaire disponible.";
-  if (lang.startsWith("fa")) return "اطلاعات تکمیلی موجود نیست.";
-  if (lang.startsWith("ur")) return "مزید تفصیلی معلومات دستیاب نہیں۔";
-  if (lang.startsWith("tl")) return "Wala pang karagdagang detalye.";
   return "No additional data available.";
 }
 
 function buildLocalizedCommonIonNote(element, symbol) {
-  const lang = getLang();
-  const localizedName = localizeElementName(element);
-
-  if (lang.startsWith("fr")) {
-    return `${symbol} est un ion courant de l'element ${localizedName} dans ses composes usuels.`;
-  }
-  if (lang.startsWith("ru")) {
-    return `${symbol} — распространенный ион элемента ${localizedName} в его обычных соединениях.`;
-  }
-  if (lang.startsWith("fa")) {
-    return `${symbol} یکی از یون‌های رایج ${localizedName} در ترکیبات معمول آن است.`;
-  }
-  if (lang.startsWith("ur")) {
-    return `${symbol} ${localizedName} کا ایک عام آئن ہے جو اس کے عام مرکبات میں پایا جاتا ہے۔`;
-  }
-  if (lang.startsWith("tl")) {
-    return `${symbol} ay isang karaniwang ion ng ${localizedName} sa mga karaniwang compound nito.`;
-  }
   return `${symbol} is a common ion of ${element.name} in its usual compounds.`;
 }
 
 function buildCommonIonDetailMarkup(element, symbol) {
   const override = COMMON_ION_DETAIL_OVERRIDES[element.symbol]?.[symbol];
-  let note = override?.note || localizeNoAdditionalData();
-  
-  const lang = getLang();
-  if (lang.startsWith("zh")) {
-    const commonIonNotes = lang === "zh-Hant" ? COMMON_ION_ZH_HANT : COMMON_ION_ZH;
-    if (!override?.note) {
-      note = localizeNoAdditionalData();
-    } else if (commonIonNotes[element.symbol]?.[symbol]) {
-      note = commonIonNotes[element.symbol][symbol];
-    }
-  } else if (lang !== "en") {
-    note = buildLocalizedCommonIonNote(element, symbol);
-  }
-  
+  const note = override?.note || localizeNoAdditionalData();
+
   return `<div class="ion-item-detail-inner"><p class="ion-detail-note">${escapeHtml(note)}</p></div>`;
 }
 
@@ -634,18 +511,8 @@ function localizeIsotopeNotes(text) {
 
 function buildIsotopeDetailMarkup(element, isotope, isotopeNotes) {
   const override = ISOTOPE_DETAIL_OVERRIDES[element.symbol]?.[isotope.name];
-  const lang = getLang();
-  let note = override || shortenDetailText(localizeIsotopeNotes(isotopeNotes), "") || buildIsotopeFallbackNote(element, isotope);
-  
-  if (lang.startsWith("zh")) {
-    const isotopeNotesByLang = lang === "zh-Hant" ? ISOTOPE_ZH_HANT : ISOTOPE_ZH;
-    if (isotopeNotesByLang[element.symbol]?.[isotope.name]) {
-      note = isotopeNotesByLang[element.symbol][isotope.name];
-    }
-  } else if (lang !== "en") {
-    note = buildIsotopeFallbackNote(element, isotope);
-  }
-  
+  const note = override || shortenDetailText(localizeIsotopeNotes(isotopeNotes), "") || buildIsotopeFallbackNote(element, isotope);
+
   return `<div class="ion-item-detail-inner"><p class="ion-detail-note">${escapeHtml(note)}</p></div>`;
 }
 
@@ -1181,9 +1048,7 @@ export function buildPeriodicTable(tableContainer) {
     tableContainer.dataset.langBound = "true";
   }
 
-  fetchElementLocale(getLang()).finally(() => {
-    updatePeriodicTableLocalizedText(tableContainer);
-  });
+  updatePeriodicTableLocalizedText(tableContainer);
 
   eitController.ensureEITController(tableContainer);
   const hash = window.location.hash.toLowerCase();

@@ -8,7 +8,6 @@ import {
   t,
   getLang,
   elementLocales,
-  fetchElementLocale,
   onLangChange,
 } from "./langController.js";
 
@@ -246,12 +245,10 @@ export function initElementSearch({ showPage, updateGlobalNavActive } = {}) {
     }
   });
 
-  fetchElementLocale(getLang()).finally(() => {
-    rebuildSearchIndex();
-    if (input.value.trim()) {
-      render(search(input.value), input.value);
-    }
-  });
+  rebuildSearchIndex();
+  if (input.value.trim()) {
+    render(search(input.value), input.value);
+  }
 
   onLangChange(() => {
     rebuildSearchIndex();

@@ -2,14 +2,14 @@
 import { t } from "./langController.js";
 
 /**
- * Enhanced Onboarding Flow for Zperiod 2.0
+ * Enhanced Onboarding Flow for Atomix 2.0
  */
 export function initOnboardingFlow() {
   const overlay = document.createElement("div");
-  overlay.id = "zperiod-onboarding-overlay";
+  overlay.id = "atomix-onboarding-overlay";
   overlay.innerHTML = `
     <style>
-      #zperiod-onboarding-overlay {
+      #atomix-onboarding-overlay {
         position: fixed;
         inset: 0;
         background: #ffffff;
@@ -132,7 +132,7 @@ export function initOnboardingFlow() {
     <div id="animation-stage" style="display:flex; flex-direction:column; align-items:center;">
         <div class="logo-container" id="onboarding-logo">
           <img src="logo.svg" class="logo-z" alt="Z">
-          <span class="logo-text">Zperiod</span>
+          <span class="logo-text">Atomix</span>
         </div>
         
         <div class="start-btn-container" id="start-btn-box">
@@ -198,7 +198,7 @@ export function initOnboardingFlow() {
     stage.style.opacity = "0";
     stage.style.transform = "translateY(-20px)";
 
-    localStorage.setItem("zperiod_welcomed_v2", "true");
+    localStorage.setItem("atomix_welcomed_v2", "true");
 
     // Smooth seamless transition: Create a temporary white overlay to hide the reload flash
     const transitionOverlay = document.createElement("div");

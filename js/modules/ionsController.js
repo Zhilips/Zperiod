@@ -1211,7 +1211,7 @@ function openIonModal(ion) {
 
   // Show modal
   modal.classList.add("active");
-  document.title = `Zperiod - ${localizedIon.name}`;
+  document.title = `Atomix - ${localizedIon.name}`;
 
   // Re-apply fitText after modal is active to ensure clientWidth is correct
   setTimeout(() => {
@@ -1245,7 +1245,7 @@ function openIonModal(ion) {
     closeBtn.onclick = () => {
       modal.classList.remove("active");
       document.body.classList.remove("hide-nav");
-      document.title = "Zperiod";
+      document.title = "Atomix";
 
       // Reset headline layout for element modal?
       // No, this is #ion-modal, distinct from #element-modal.
@@ -1256,11 +1256,11 @@ function openIonModal(ion) {
   }
 
   modal.onclick = (e) => {
-    if (window._zperiodIsDragging) return;
+    if (window._atomixIsDragging) return;
     if (e.target === modal) {
       modal.classList.remove("active");
       document.body.classList.remove("hide-nav");
-      document.title = "Zperiod";
+      document.title = "Atomix";
     }
   };
 }

@@ -6,8 +6,8 @@ import {
 } from "./feedbackController.js";
 import { getLang, onLangChange, t } from "./langController.js";
 
-const ANIMATION_PAUSED_KEY = "zperiod_anim_paused";
-const ANIMATION_SPEED_KEY = "zperiod_anim_speed";
+const ANIMATION_PAUSED_KEY = "atomix_anim_paused";
+const ANIMATION_SPEED_KEY = "atomix_anim_speed";
 const DEFAULT_ANIMATION_SPEED = 0.6;
 const SETTINGS_FEEDBACK_DURATION_MS = 2500;
 const UNIT_SYNC_RESIZE_DELAY_MS = 80;
@@ -124,7 +124,7 @@ function initSettingsSuggestionForm() {
     const text = suggInput.value.trim();
     if (!text) return;
 
-    await submitSuggestion(text, { source: "Zperiod Settings" });
+    await submitSuggestion(text, { source: "Atomix Settings" });
 
     suggInput.value = "";
     resizeTextarea();
@@ -226,31 +226,31 @@ function initAnimationControls() {
   const speedLabel = document.getElementById("speed-value-label");
 
   if (speedSlider) {
-    speedSlider.value = window._zperiodAnimSpeed;
+    speedSlider.value = window._atomixAnimSpeed;
     if (speedLabel) {
-      speedLabel.textContent = `${window._zperiodAnimSpeed.toFixed(1)}×`;
+      speedLabel.textContent = `${window._atomixAnimSpeed.toFixed(1)}×`;
     }
   }
 
   if (playToggle) {
-    updatePlayToggleIcon(playToggle, window._zperiodAnimPaused);
+    updatePlayToggleIcon(playToggle, window._atomixAnimPaused);
   }
 
-  applyAnimationPauseState(window._zperiodAnimPaused);
+  applyAnimationPauseState(window._atomixAnimPaused);
 
   if (playToggle) {
     playToggle.addEventListener("click", () => {
-      window._zperiodAnimPaused = !window._zperiodAnimPaused;
-      localStorage.setItem(ANIMATION_PAUSED_KEY, window._zperiodAnimPaused);
-      updatePlayToggleIcon(playToggle, window._zperiodAnimPaused);
-      applyAnimationPauseState(window._zperiodAnimPaused);
+      window._atomixAnimPaused = !window._atomixAnimPaused;
+      localStorage.setItem(ANIMATION_PAUSED_KEY, window._atomixAnimPaused);
+      updatePlayToggleIcon(playToggle, window._atomixAnimPaused);
+      applyAnimationPauseState(window._atomixAnimPaused);
     });
   }
 
   if (speedSlider) {
     speedSlider.addEventListener("input", () => {
       const value = parseFloat(speedSlider.value);
-      window._zperiodAnimSpeed = value;
+      window._atomixAnimSpeed = value;
       localStorage.setItem(ANIMATION_SPEED_KEY, value);
       if (speedLabel) speedLabel.textContent = `${value.toFixed(1)}×`;
     });
@@ -276,11 +276,11 @@ function initPreferencesCard() {
   const clearBtn = document.getElementById("settings-clear-data");
 
   if (reduceToggle) {
-    const isReduced = localStorage.getItem("zperiod_reduce_motion") === "true";
+    const isReduced = localStorage.getItem("atomix_reduce_motion") === "true";
     reduceToggle.checked = isReduced;
     
     reduceToggle.addEventListener("change", (e) => {
-      localStorage.setItem("zperiod_reduce_motion", e.target.checked);
+      localStorage.setItem("atomix_reduce_motion", e.target.checked);
       if (e.target.checked) document.body.classList.add("reduce-motion");
       else document.body.classList.remove("reduce-motion");
     });

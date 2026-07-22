@@ -254,6 +254,10 @@
   position: relative;
 }
 
+.eit-mode-group[hidden] {
+  display: none !important;
+}
+
 /* Sliding pill indicator for mode toggle */
 .eit-mode-slider {
   position: absolute;

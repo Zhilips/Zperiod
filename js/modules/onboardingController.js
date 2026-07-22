@@ -38,6 +38,23 @@ export function initOnboardingFlow() {
         background: transparent;
       }
 
+      .logo-vibrate {
+        display: inline-flex;
+        animation: logo-vibrate 0.42s ease-in-out infinite;
+      }
+
+      @keyframes logo-vibrate {
+        0%, 100% { transform: translate(0, 0) rotate(0deg); }
+        20% { transform: translate(-1px, 1px) rotate(-1deg); }
+        40% { transform: translate(1px, -1px) rotate(1deg); }
+        60% { transform: translate(-1px, -1px) rotate(-1deg); }
+        80% { transform: translate(1px, 1px) rotate(1deg); }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .logo-vibrate { animation: none; }
+      }
+
       .logo-text {
         position: absolute;
         left: 50%;
@@ -131,7 +148,9 @@ export function initOnboardingFlow() {
     
     <div id="animation-stage" style="display:flex; flex-direction:column; align-items:center;">
         <div class="logo-container" id="onboarding-logo">
-          <img src="logo.svg" class="logo-z" alt="Z">
+          <span class="logo-vibrate">
+            <img src="logo.svg" class="logo-z" alt="Atomix">
+          </span>
           <span class="logo-text">Atomix</span>
         </div>
         

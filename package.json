@@ -8,6 +8,7 @@
     "check:syntax": "find . -name '*.js' -not -path './node_modules/*' -not -path './dist/*' -not -path './public/*' -print0 | xargs -0 -n1 node --check",
     "check": "npm run lint && npm run check:syntax && npm run build",
     "smoke": "playwright test",
+    "prebuild": "node scripts/sync-runtime-assets.mjs",
     "build": "vite build",
     "preview": "vite preview"
   },

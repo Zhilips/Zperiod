@@ -1,64 +1,64 @@
 {
   "1": {
-    "ions": "H⁺ (Hydrogen ion), H⁻ (Hydride)",
+    "ions": "H⁺ (Hydrogenion), H⁻ (Hydrid)",
     "history": {
       "discoveryYear": "1766",
       "discoveredBy": "Henry Cavendish",
       "namedBy": "Antoine Lavoisier"
     },
     "stse": [
-      "Energy transition (Fuel Cells)",
-      "Hydrogen as energy carrier",
-      "Heavy Water (D₂O) in CANDU reactors"
+      "Energiomstilling (brenselceller)",
+      "Hydrogen som energibærer",
+      "Tungtvann (D₂O) i CANDU-reaktorer"
     ],
     "uses": [
-      "Ammonia Production",
-      "Hydrogenation"
+      "Ammoniakkproduksjon",
+      "Hydrogenering"
     ],
     "hazards": [
-      "Highly flammable",
-      "Explosion risk"
+      "Svært brannfarlig",
+      "Eksplosjonsfare"
     ]
   },
   "2": {
-    "ions": "No common ions",
+    "ions": "Ingen vanlige ioner",
     "history": {
       "discoveryYear": "1868 (spectral); 1895 (isolated)",
       "discoveredBy": "William Ramsay, Per Teodor Cleve",
       "namedBy": "Lockyer & Frankland"
     },
     "stse": [
-      "Cryogenics (MRI supermagnets)",
-      "Non-renewable resource conservation"
+      "Kryoteknikk (MRI-supermagneter)",
+      "Bevaring av ikke-fornybar ressurs"
     ],
     "uses": [
-      "MRI cooling",
-      "Lifting gas (balloons)",
-      "Shielding gas (welding)"
+      "MRI-kjøling",
+      "Løftegass (ballonger)",
+      "Beskyttelsesgass (sveising)"
     ],
     "hazards": [
-      "Asphyxiant in confined spaces"
+      "Kvelende i lukkede rom"
     ]
   },
   "3": {
-    "ions": "Li⁺ (Lithium)",
+    "ions": "Li⁺ (Litium)",
     "history": {
       "discoveryYear": "1817",
       "discoveredBy": "Johan August Arfwedson",
       "namedBy": "Jöns Jakob Berzelius"
     },
     "stse": [
-      "Battery technology (EV revolution)",
-      "Mental health (Mood stabilizers)"
+      "Batteriteknologi (elbilrevolusjonen)",
+      "Psykisk helse (stemningsstabiliserende legemidler)"
     ],
     "uses": [
-      "Li-ion batteries",
-      "Ceramics",
-      "Lubricants"
+      "Li-ion-batterier",
+      "Keramikk",
+      "Smøremidler"
     ],
     "hazards": [
-      "Reacts vigorously with water",
-      "Corrosive"
+      "Reagerer kraftig med vann",
+      "Etsende"
     ]
   },
   "4": {
@@ -69,163 +69,163 @@
       "namedBy": "Friedrich Wöhler"
     },
     "stse": [
-      "Aerospace engineering (James Webb Telescope mirrors)",
-      "Nuclear physics (Neutron reflector)"
+      "Romfartsteknologi (James Webb-teleskopets speil)",
+      "Kjernefysikk (nøytronreflektor)"
     ],
     "uses": [
-      "X-ray windows",
-      "Non-sparking tools (alloys)"
+      "Røntgenvinduer",
+      "Gnistfritt verktøy (legeringer)"
     ],
     "hazards": [
-      "Highly toxic (Berylliosis)",
-      "Carcinogenic"
+      "Svært giftig (berylliose)",
+      "Kreftfremkallende"
     ]
   },
   "5": {
-    "ions": "No common ions",
+    "ions": "Ingen vanlige ioner",
     "history": {
       "discoveryYear": "1808",
       "discoveredBy": "Gay-Lussac & Thénard (and Davy)",
       "namedBy": "Derived from \"Borax\""
     },
     "stse": [
-      "Agriculture (Essential plant nutrient)",
-      "Nuclear safety (Control rods)"
+      "Landbruk (essensielt plantenæringsstoff)",
+      "Kjernefysisk sikkerhet (kontrollstaver)"
     ],
     "uses": [
-      "Pyrex glass (Borosilicate)",
-      "Fiberglass",
-      "Detergents"
+      "Pyrex-glass (borosilikat)",
+      "Glassfiberarmering",
+      "Vaskemidler"
     ],
     "hazards": [
-      "Low toxicity as element",
-      "some compounds toxic"
+      "Lav giftighet som grunnstoff",
+      "noen forbindelser er giftige"
     ]
   },
   "6": {
-    "ions": "No common ions",
+    "ions": "Ingen vanlige ioner",
     "history": {
       "discoveryYear": "Prehistoric",
       "discoveredBy": "Ancient Civilizations",
       "namedBy": "Antoine Lavoisier"
     },
     "stse": [
-      "Climate Change (Carbon Cycle)",
-      "Organic Chemistry (Basis of Life)",
-      "Radiocarbon dating"
+      "Klimaendringer (karbonkretsløpet)",
+      "Organisk kjemi (grunnlaget for liv)",
+      "Radiokarbondatering"
     ],
     "uses": [
-      "Steel manufacturing",
-      "Filters",
-      "Gemstones",
-      "Fuels"
+      "Stålproduksjon",
+      "Filtre",
+      "Edelstener",
+      "Drivstoff"
     ],
     "hazards": [
-      "CO/CO₂ from combustion",
-      "dust inhalation"
+      "CO/CO₂ fra forbrenning",
+      "støvinnånding"
     ]
   },
   "7": {
-    "ions": "N³⁻ (Nitride)",
+    "ions": "N³⁻ (Nitrid)",
     "history": {
       "discoveryYear": "1772",
       "discoveredBy": "Daniel Rutherford",
       "namedBy": "Jean-Antoine Chaptal"
     },
     "stse": [
-      "Agriculture (Haber-Bosch Process/Fertilizers)",
-      "Cryogenics (Liquid N₂)"
+      "Landbruk (Haber-Bosch-prosessen/gjødsel)",
+      "Kryoteknikk (flytende N₂)"
     ],
     "uses": [
-      "Fertilizers",
-      "Explosives",
-      "Food packaging (inert atmosphere)"
+      "Gjødsel",
+      "Sprengstoff",
+      "Matemballasje (inert atmosfære)"
     ],
     "hazards": [
-      "Asphyxiant (displaces oxygen)"
+      "Kvelende (fortrenger oksygen)"
     ]
   },
   "8": {
-    "ions": "O²⁻ (Oxide)",
+    "ions": "O²⁻ (Oksid)",
     "history": {
       "discoveryYear": "1774",
       "discoveredBy": "Joseph Priestley / Carl Wilhelm Scheele",
       "namedBy": "Antoine Lavoisier"
     },
     "stse": [
-      "Biological respiration",
-      "Combustion engines",
-      "Ozone layer protection"
+      "Biologisk respirasjon",
+      "Forbrenningsmotorer",
+      "Beskyttelse av ozonlaget"
     ],
     "uses": [
-      "Steel making",
-      "Medical life support",
-      "Water treatment"
+      "Stålproduksjon",
+      "Medisinsk livsopprettholdelse",
+      "Vannbehandling"
     ],
     "hazards": [
-      "Oxidizer (accelerates fire)"
+      "Oksiderende (akselererer brann)"
     ]
   },
   "9": {
-    "ions": "F⁻ (Fluoride)",
+    "ions": "F⁻ (Fluorid)",
     "history": {
       "discoveryYear": "1886",
       "discoveredBy": "Henri Moissan",
       "namedBy": "Humphry Davy (suggested)"
     },
     "stse": [
-      "Dental health (Water fluoridation)",
-      "Nuclear fuel (UF₆ enrichment)"
+      "Tannhelse (fluoridering av drikkevann)",
+      "Kjernebrensel (UF₆-anrikning)"
     ],
     "uses": [
       "Teflon (PTFE)",
-      "Toothpaste",
-      "Refrigerants"
+      "Tannkrem",
+      "Kjølemedier"
     ],
     "hazards": [
-      "Highly toxic",
-      "Corrosive",
-      "Reacts with almost everything"
+      "Svært giftig",
+      "Etsende",
+      "Reagerer med nesten alt"
     ]
   },
   "10": {
-    "ions": "No common ions",
+    "ions": "Ingen vanlige ioner",
     "history": {
       "discoveryYear": "1898",
       "discoveredBy": "William Ramsay & Morris Travers",
       "namedBy": "Ramsay (from Greek neos)"
     },
     "stse": [
-      "Lighting technology",
-      "Lasers"
+      "Lysteknologi",
+      "Lasere"
     ],
     "uses": [
-      "Neon signs",
-      "High-voltage indicators",
-      "Cryogenics"
+      "Neonskilt",
+      "Høyspenningsindikatorer",
+      "Kryoteknikk"
     ],
     "hazards": [
-      "Asphyxiant"
+      "Kvelende"
     ]
   },
   "11": {
-    "ions": "Na⁺ (Sodium)",
+    "ions": "Na⁺ (Natrium)",
     "history": {
       "discoveryYear": "1807",
       "discoveredBy": "Humphry Davy",
       "namedBy": "Humphry Davy"
     },
     "stse": [
-      "Human biology (Nerve impulses)",
-      "Nuclear reactors (Coolant in fast breeders)"
+      "Humanbiologi (nerveimpulser)",
+      "Kjernereaktorer (kjølemiddel i hurtigreaktorer)"
     ],
     "uses": [
-      "Table salt (NaCl)",
-      "Street lights",
-      "Soap making"
+      "Bordsalt (NaCl)",
+      "Gatebelysning",
+      "Såpeproduksjon"
     ],
     "hazards": [
-      "Reacts violently with water"
+      "Reagerer voldsomt med vann"
     ]
   },
   "12": {
@@ -236,217 +236,217 @@
       "namedBy": "Derived from Magnesia district"
     },
     "stse": [
-      "Biological photosynthesis (Chlorophyll center)",
-      "Lightweight alloys"
+      "Biologisk fotosyntese (klorofyllsenter)",
+      "Lette legeringer"
     ],
     "uses": [
-      "Aerospace alloys",
-      "Flares/Fireworks",
-      "Antacids"
+      "Legeringer for romfart",
+      "Bluss/fyrverkeri",
+      "Syrenøytraliserende midler"
     ],
     "hazards": [
-      "Flammable (metal fire difficult to extinguish)"
+      "Brannfarlig (metallbrann er vanskelig å slukke)"
     ]
   },
   "13": {
-    "ions": "Al³⁺ (Aluminum)",
+    "ions": "Al³⁺ (Aluminium)",
     "history": {
       "discoveryYear": "1825",
       "discoveredBy": "Hans Christian Ørsted",
       "namedBy": "Humphry Davy"
     },
     "stse": [
-      "Recycling (Infinite recyclability)",
-      "Transportation efficiency (Lightweighting)"
+      "Resirkulering (uendelig gjenvinnbart)",
+      "Transporteffektivitet (vektreduksjon)"
     ],
     "uses": [
-      "Aircraft structures",
-      "Cans/Foil",
-      "Power lines"
+      "Flystrukturer",
+      "Bokser/folier",
+      "Kraftledninger"
     ],
     "hazards": [
-      "Dust is flammable/explosive"
+      "Støv er brannfarlig/eksplosivt"
     ]
   },
   "14": {
-    "ions": "No common ions",
+    "ions": "Ingen vanlige ioner",
     "history": {
       "discoveryYear": "1824",
       "discoveredBy": "Jöns Jakob Berzelius",
       "namedBy": "Thomas Thomson"
     },
     "stse": [
-      "The Digital Age (Semiconductors/Microchips)",
-      "Solar energy (Photovoltaics)"
+      "Den digitale tidsalderen (halvledere/mikrobrikker)",
+      "Solenergi (solceller)"
     ],
     "uses": [
-      "Electronics",
-      "Glass/Concrete (as Silicates)",
-      "Silicones"
+      "Elektronikk",
+      "Glass/betong (som silikater)",
+      "Silikoner"
     ],
     "hazards": [
-      "Silicosis (chronic dust inhalation)"
+      "Silikose (kronisk innånding av støv)"
     ]
   },
   "15": {
-    "ions": "P³⁻ (Phosphide)",
+    "ions": "P³⁻ (Fosfid)",
     "history": {
       "discoveryYear": "1669",
       "discoveredBy": "Hennig Brand",
       "namedBy": "Derived from Greek Light-bearing"
     },
     "stse": [
-      "Agriculture (Essential fertilizer)",
-      "Biology (DNA backbone/ATP)",
-      "Eutrophication"
+      "Landbruk (essensielt gjødselstoff)",
+      "Biologi (DNA-ryggrad/ATP)",
+      "Eutrofiering"
     ],
     "uses": [
-      "Fertilizers",
-      "Matchboxes (Red P)",
-      "Steel production"
+      "Gjødsel",
+      "Fyrstikker (rødt P)",
+      "Stålproduksjon"
     ],
     "hazards": [
-      "P allotrope is highly toxic and pyrophoric (ignites in air)"
+      "P-allotrop er svært giftig og selvantennelig (antennes i luft)"
     ]
   },
   "16": {
-    "ions": "S²⁻ (Sulfide)",
+    "ions": "S²⁻ (Sulfid)",
     "history": {
       "discoveryYear": "Prehistoric",
       "discoveredBy": "Ancient Civilizations",
       "namedBy": "Antoine Lavoisier (established as element)"
     },
     "stse": [
-      "Industrial Chemistry (Sulfuric acid production)",
-      "Environmental Science (Acid Rain/SO₂)"
+      "Industriell kjemi (svovelsyreproduksjon)",
+      "Miljøvitenskap (sur nedbør/SO₂)"
     ],
     "uses": [
-      "Fertilizers",
-      "Gunpowder",
-      "Vulcanization of rubber"
+      "Gjødsel",
+      "Krutt",
+      "Vulkanisering av gummi"
     ],
     "hazards": [
-      "SO₂ gas is toxic and corrosive"
+      "SO₂-gass er giftig og etsende"
     ]
   },
   "17": {
-    "ions": "Cl⁻ (Chloride)",
+    "ions": "Cl⁻ (Klorid)",
     "history": {
       "discoveryYear": "1774",
       "discoveredBy": "Carl Wilhelm Scheele",
       "namedBy": "Humphry Davy (from Greek chloros)"
     },
     "stse": [
-      "Public Health (Water chlorination/Disinfection)",
-      "Chemical Warfare (WWI Choking gas)"
+      "Folkehelse (klorering av drikkevann/desinfeksjon)",
+      "Kjemisk krigføring (stridsgass i 1. verdenskrig)"
     ],
     "uses": [
-      "PVC (Plastics)",
-      "Bleach",
-      "Water purification"
+      "PVC (plast)",
+      "Blekemiddel",
+      "Vannrensing"
     ],
     "hazards": [
-      "Highly toxic gas",
-      "Pulmonary irritant"
+      "Svært giftig gass",
+      "Irriterer lungene"
     ]
   },
   "18": {
-    "ions": "No common ions",
+    "ions": "Ingen vanlige ioner",
     "history": {
       "discoveryYear": "1894",
       "discoveredBy": "Lord Rayleigh & William Ramsay",
       "namedBy": "From Greek argos (lazy/inactive)"
     },
     "stse": [
-      "Preservation (Museum documents stored in Ar)",
-      "Atmospheric science"
+      "Bevaring (museumsgjenstander lagret i Ar)",
+      "Atmosfærevitenskap"
     ],
     "uses": [
-      "Welding (Shielding gas)",
-      "Incandescent light bulbs",
-      "Double-pane windows"
+      "Sveising (beskyttelsesgass)",
+      "Glødelamper",
+      "Isolerglass"
     ],
     "hazards": [
-      "Asphyxiant in confined spaces"
+      "Kvelende i lukkede rom"
     ]
   },
   "19": {
-    "ions": "K⁺ (Potassium)",
+    "ions": "K⁺ (Kalium)",
     "history": {
       "discoveryYear": "1807",
       "discoveredBy": "Humphry Davy",
       "namedBy": "Humphry Davy (from 'Potash')"
     },
     "stse": [
-      "Agriculture (NPK Fertilizers)",
-      "Geology (K-Ar dating)",
-      "Biology (Nerve transmission)"
+      "Landbruk (NPK-gjødsel)",
+      "Geologi (K-Ar-datering)",
+      "Biologi (nerveoverføring)"
     ],
     "uses": [
-      "Fertilizers",
-      "Soaps",
-      "Gunpowder (KNO₃)"
+      "Gjødsel",
+      "Såper",
+      "Krutt (KNO₃)"
     ],
     "hazards": [
-      "Reacts violently with water"
+      "Reagerer voldsomt med vann"
     ]
   },
   "20": {
-    "ions": "Ca²⁺ (Calcium)",
+    "ions": "Ca²⁺ (Kalsium)",
     "history": {
       "discoveryYear": "1808",
       "discoveredBy": "Humphry Davy",
       "namedBy": "From Latin calx (lime)"
     },
     "stse": [
-      "Construction (Concrete/Cement chemistry)",
-      "Human Anatomy (Bones/Teeth structure)"
+      "Bygg og anlegg (betong/sementkjemi)",
+      "Menneskekroppen (bein- og tannstruktur)"
     ],
     "uses": [
-      "Cement",
-      "Steelmaking (Desulfurization)",
-      "Dietary supplements"
+      "Sement",
+      "Stålproduksjon (avsvovling)",
+      "Kosttilskudd"
     ],
     "hazards": [
-      "Reacts with water (slowly compared to Na/K)"
+      "Reagerer med vann (saktere enn Na/K)"
     ]
   },
   "21": {
-    "ions": "Sc³⁺ (Scandium)",
+    "ions": "Sc³⁺ (Skandium)",
     "history": {
       "discoveryYear": "1879",
       "discoveredBy": "Lars Fredrik Nilson",
       "namedBy": "From Latin Scandia (Scandinavia)"
     },
     "stse": [
-      "Prediction validation (Mendeleev predicted it as 'Eka-boron')"
+      "Bekreftelse av Mendelejevs spådom (han forutsa det som «eka-bor»)"
     ],
     "uses": [
-      "Aerospace alloys (Aluminum-Scandium for MiG fighters)",
-      "Stadium lighting"
+      "Romfartslegeringer (aluminium-skandium for MiG-jagerfly)",
+      "Stadionbelysning"
     ],
     "hazards": [
-      "Elemental dust is flammable"
+      "Grunnstoffstøv er brannfarlig"
     ]
   },
   "22": {
-    "ions": "Ti³⁺ (Titanium(III)), Ti⁴⁺ (Titanium(IV))",
+    "ions": "Ti³⁺ (Titan(III)), Ti⁴⁺ (Titan(IV))",
     "history": {
       "discoveryYear": "1791",
       "discoveredBy": "William Gregor",
       "namedBy": "Martin Heinrich Klaproth (Titans of mythology)"
     },
     "stse": [
-      "Medical Engineering (Biocompatible implants)",
-      "Aerospace (High strength-to-weight ratio)"
+      "Medisinsk teknikk (biokompatible implantater)",
+      "Romfart (høyt styrke-til-vekt-forhold)"
     ],
     "uses": [
-      "Joint replacements",
-      "Aircraft engines",
+      "Leddproteser",
+      "Flymotorer",
       "Pigment (TiO₂)"
     ],
     "hazards": [
-      "Nontoxic (biologically inert)"
+      "Ugiftig (biologisk inert)"
     ]
   },
   "23": {
@@ -457,161 +457,161 @@
       "namedBy": "Nils Gabriel Sefström (Vanadis, Norse goddess)"
     },
     "stse": [
-      "Materials Science (High-speed steel tools)"
+      "Materialvitenskap (hurtigstålverktøy)"
     ],
     "uses": [
-      "Ferrovanadium alloys (Tools, Axles)",
-      "Sulfuric acid catalyst (V₂O₅)"
+      "Ferrovanadiumlegeringer (verktøy, aksler)",
+      "Svovelsyrekatalysator (V₂O₅)"
     ],
     "hazards": [
-      "Compounds (especially V₂O₅) are toxic"
+      "Forbindelser (spesielt V₂O₅) er giftige"
     ]
   },
   "24": {
-    "ions": "Cr²⁺ (Chromium(II)), Cr³⁺ (Chromium(III))",
+    "ions": "Cr²⁺ (Krom(II)), Cr³⁺ (Krom(III))",
     "history": {
       "discoveryYear": "1797",
       "discoveredBy": "Louis-Nicolas Vauquelin",
       "namedBy": "From Greek chroma (color)"
     },
     "stse": [
-      "Corrosion protection (Stainless steel passivation)",
-      "Environmental Toxicology (Hexavalent chromium)"
+      "Korrosjonsbeskyttelse (passivisering av rustfritt stål)",
+      "Miljøtoksikologi (seksverdig krom)"
     ],
     "uses": [
-      "Stainless steel (minimum 10.5%)",
-      "Chrome plating",
-      "Pigments"
+      "Rustfritt stål (minimum 10,5 %)",
+      "Forkromming",
+      "Pigmenter"
     ],
     "hazards": [
-      "Cr(VI) is carcinogenic and highly toxic",
-      "Cr(III) essentiality debated in modern literature"
+      "Cr(VI) er kreftfremkallende og svært giftig",
+      "Cr(III) som essensielt sporstoff er omdiskutert i nyere litteratur"
     ]
   },
   "25": {
-    "ions": "Mn²⁺ (Manganese(II)), Mn³⁺ (Manganese(III))",
+    "ions": "Mn²⁺ (Mangan(II)), Mn³⁺ (Mangan(III))",
     "history": {
       "discoveryYear": "1774",
       "discoveredBy": "Johan Gottlieb Gahn",
       "namedBy": "Derived from Magnesia"
     },
     "stse": [
-      "Metallurgy (Essential for steel strength)",
-      "Batteries (Alkaline cells)"
+      "Metallurgi (viktig for stålstyrke)",
+      "Batterier (alkaliske celler)"
     ],
     "uses": [
-      "Steel alloys",
-      "Aluminum beverage cans",
-      "Dry cell batteries (MnO₂)"
+      "Stållegeringer",
+      "Aluminiumsbokser for drikkevarer",
+      "Tørrbatterier (MnO₂)"
     ],
     "hazards": [
-      "Manganism (neurotoxicity) from chronic dust inhalation"
+      "Manganism (nevrotoksisitet) ved kronisk innånding av støv"
     ]
   },
   "26": {
-    "ions": "Fe²⁺ (Iron(II)), Fe³⁺ (Iron(III))",
+    "ions": "Fe²⁺ (Jern(II)), Fe³⁺ (Jern(III))",
     "history": {
       "discoveryYear": "Prehistoric (~4000 BCE)",
       "discoveredBy": "Ancient Civilizations (Iron Age)",
       "namedBy": "From Anglo-Saxon iren (Symbol Fe from Latin ferrum)"
     },
     "stse": [
-      "Civilization development (Steel infrastructure)",
-      "Biology (Hemoglobin/Oxygen transport)"
+      "Sivilisasjonsutvikling (stålinfrastruktur)",
+      "Biologi (hemoglobin/oksygentransport)"
     ],
     "uses": [
-      "Construction (Steel)",
-      "Vehicles",
-      "Machinery"
+      "Bygningskonstruksjon (stål)",
+      "Kjøretøyer",
+      "Maskiner"
     ],
     "hazards": [
-      "Low toxicity",
-      "acute overdose toxic"
+      "Lav giftighet",
+      "akutt overdose er giftig"
     ]
   },
   "27": {
-    "ions": "Co²⁺ (Cobalt(II)), Co³⁺ (Cobalt(III))",
+    "ions": "Co²⁺ (Kobolt(II)), Co³⁺ (Kobolt(III))",
     "history": {
       "discoveryYear": "1735",
       "discoveredBy": "Georg Brandt",
       "namedBy": "From German Kobold (goblin/spirit)"
     },
     "stse": [
-      "Renewable Energy (EV Batteries)",
-      "Medical (Radiation therapy Co-60)",
-      "Biology (Vitamin B12)"
+      "Fornybar energi (elbilbatterier)",
+      "Medisin (strålebehandling med Co-60)",
+      "Biologi (vitamin B12)"
     ],
     "uses": [
-      "Lithium-ion battery cathodes",
-      "Superalloys (Turbines)",
-      "Blue pigments"
+      "Litiumionbatterikatoder",
+      "Superlegeringer (turbiner)",
+      "Blå pigmenter"
     ],
     "hazards": [
-      "Toxic",
-      "Skin sensitizer"
+      "Giftig",
+      "Hudsensibilisator"
     ]
   },
   "28": {
-    "ions": "Ni²⁺ (Nickel(II)), Ni³⁺ (Nickel(III))",
+    "ions": "Ni²⁺ (Nikkel(II)), Ni³⁺ (Nikkel(III))",
     "history": {
       "discoveryYear": "1751",
       "discoveredBy": "Axel Fredrik Cronstedt",
       "namedBy": "From Kupfernickel (Devil's copper)"
     },
     "stse": [
-      "Currency (Coins)",
-      "Alloys (Stainless steel)",
-      "Catalysis (Hydrogenation)"
+      "Valuta (mynter)",
+      "Legeringer (rustfritt stål)",
+      "Katalyse (hydrogenering)"
     ],
     "uses": [
-      "Stainless steel",
-      "Batteries",
-      "Plating",
-      "Coins"
+      "Rustfritt stål",
+      "Batterier",
+      "Plettering",
+      "Mynter"
     ],
     "hazards": [
-      "Common allergen (contact dermatitis)"
+      "Vanlig allergen (kontakteksem)"
     ]
   },
   "29": {
-    "ions": "Cu⁺ (Copper(I)), Cu²⁺ (Copper(II))",
+    "ions": "Cu⁺ (Kopper(I)), Cu²⁺ (Kopper(II))",
     "history": {
       "discoveryYear": "Prehistoric (~9000 BCE)",
       "discoveredBy": "Middle Eastern Civilizations",
       "namedBy": "From Latin Cyprium (Metal of Cyprus)"
     },
     "stse": [
-      "Electrification (Global grid)",
-      "Antimicrobial properties (Hospital surfaces)"
+      "Elektrifisering (globalt strømnett)",
+      "Antimikrobielle egenskaper (sykehusoverflater)"
     ],
     "uses": [
-      "Wiring",
-      "Plumbing",
-      "Alloys (Bronze/Brass)"
+      "Ledninger",
+      "Rørleggerarbeid",
+      "Legeringer (bronse/messing)"
     ],
     "hazards": [
-      "Toxic to invertebrates/aquatic life",
-      "essential for humans"
+      "Giftig for virvelløse dyr/vannlevende organismer",
+      "essensielt for mennesker"
     ]
   },
   "30": {
-    "ions": "Zn²⁺ (Zinc)",
+    "ions": "Zn²⁺ (Sink)",
     "history": {
       "discoveryYear": "~1000 CE (India); 1746 (Europe isolation)",
       "discoveredBy": "Indian metallurgists; Andreas Sigismund Marggraf",
       "namedBy": "Paracelsus (from German Zinke)"
     },
     "stse": [
-      "Corrosion protection (Sacrificial anode)",
-      "Biochemistry (Enzyme cofactor)"
+      "Korrosjonsbeskyttelse (offeranode)",
+      "Biokjemi (enzymkofaktor)"
     ],
     "uses": [
-      "Galvanizing steel",
-      "Die-casting",
-      "Brass alloy"
+      "Galvanisering av stål",
+      "Pressstøping",
+      "Messinglegering"
     ],
     "hazards": [
-      "Metal fume fever (from welding)"
+      "Metalldampfeber (fra sveising)"
     ]
   },
   "31": {
@@ -622,119 +622,119 @@
       "namedBy": "Lecoq de Boisbaudran (Gallia/France)"
     },
     "stse": [
-      "Semiconductor physics (LEDs/Lasers)",
-      "Mendeleev's 'Eka-aluminum'"
+      "Halvlederfysikk (LED-er/lasere)",
+      "Mendelejevs «eka-aluminium»"
     ],
     "uses": [
-      "Blue/Violet LEDs (GaN)",
-      "Integrated circuits",
-      "High-temp thermometers"
+      "Blå/fiolette LED-er (GaN)",
+      "Integrerte kretser",
+      "Høytemperaturtermometre"
     ],
     "hazards": [
-      "Corrosive to aluminum (liquid metal embrittlement)"
+      "Etsende for aluminium (flytende metall-forsprøing)"
     ]
   },
   "32": {
-    "ions": "No common ions",
+    "ions": "Ingen vanlige ioner",
     "history": {
       "discoveryYear": "1886",
       "discoveredBy": "Clemens Winkler",
       "namedBy": "Winkler (Germania/Germany)"
     },
     "stse": [
-      "Electronics history (First transistors were Ge)",
-      "Fiber optics"
+      "Elektronikkhistorie (de første transistorene var Ge)",
+      "Fiberoptikk"
     ],
     "uses": [
-      "Fiber optics",
-      "Infrared optics",
-      "Polymerization catalysts"
+      "Fiberoptikk",
+      "Infrarød optikk",
+      "Polymeriseringskatalysatorer"
     ],
     "hazards": [
-      "Some organic compounds toxic"
+      "Noen organiske forbindelser er giftige"
     ]
   },
   "33": {
-    "ions": "No common ions",
+    "ions": "Ingen vanlige ioner",
     "history": {
       "discoveryYear": "~1250 (Isolated)",
       "discoveredBy": "Albertus Magnus (attributed)",
       "namedBy": "From Persian zarnikh (yellow orpiment)"
     },
     "stse": [
-      "Toxicology (Historical poison)",
-      "Semiconductor doping (n-type)"
+      "Toksikologi (historisk gift)",
+      "Halvlederdoping (n-type)"
     ],
     "uses": [
-      "Semiconductors (GaAs)",
-      "Wood preservatives (historical)",
-      "Alloys"
+      "Halvledere (GaAs)",
+      "Treimpregnering (historisk)",
+      "Legeringer"
     ],
     "hazards": [
-      "Highly toxic",
-      "Carcinogenic"
+      "Svært giftig",
+      "Kreftfremkallende"
     ]
   },
   "34": {
-    "ions": "No common ions",
+    "ions": "Ingen vanlige ioner",
     "history": {
       "discoveryYear": "1817",
       "discoveredBy": "Jöns Jakob Berzelius",
       "namedBy": "From Greek selene (Moon)"
     },
     "stse": [
-      "Xerox process (Photoconductivity)",
-      "Biological trace element"
+      "Kopimaskinprosessen (fotoledningsevne)",
+      "Biologisk sporstoff"
     ],
     "uses": [
-      "Photocopying",
-      "Glass decolorizing",
-      "Solar cells"
+      "Kopiering",
+      "Avfarging av glass",
+      "Solceller"
     ],
     "hazards": [
-      "Toxic in large amounts",
-      "essential in trace amounts"
+      "Giftig i store mengder",
+      "essensielt i spormengder"
     ]
   },
   "35": {
-    "ions": "Br⁻ (Bromide)",
+    "ions": "Br⁻ (Bromid)",
     "history": {
       "discoveryYear": "1826",
       "discoveredBy": "Antoine Jérôme Balard",
       "namedBy": "From Greek bromos (stench)"
     },
     "stse": [
-      "Flame retardants",
-      "Ozone depletion"
+      "Flammehemmere",
+      "Ozonnedbrytning"
     ],
     "uses": [
-      "Flame retardants",
-      "Drilling fluids",
-      "Photographic film (AgBr)"
+      "Flammehemmere",
+      "Borevæsker",
+      "Fotografisk film (AgBr)"
     ],
     "hazards": [
-      "Corrosive liquid",
-      "vapor is highly toxic"
+      "Etsende væske",
+      "damp er svært giftig"
     ]
   },
   "36": {
-    "ions": "No common ions",
+    "ions": "Ingen vanlige ioner",
     "history": {
       "discoveryYear": "1898",
       "discoveredBy": "William Ramsay & Morris Travers",
       "namedBy": "From Greek kryptos (hidden)"
     },
     "stse": [
-      "Measurement standards (Meter was defined by Kr-86 light 1960-1983)"
+      "Målestandarder (meteren ble definert av Kr-86-lys 1960–1983)"
     ],
     "uses": [
-      "High-speed photography flashes",
-      "Fluorescent bulbs",
-      "Double-pane windows"
+      "Høyhastighets fotografiblits",
+      "Lysrør",
+      "Isolerglass"
     ],
     "hazards": [
-      "Asphyxiant",
-      "Radioactive ⁸⁵Kr is a fission product"
+      "Kvelende",
+      "Radioaktivt ⁸⁵Kr er et fisjonsprodukt"
     ]
   },
   "37": {
@@ -745,16 +745,16 @@
       "namedBy": "From Latin rubidius (deep red, from spectrum)"
     },
     "stse": [
-      "Geochronology (Dating of rocks/minerals)",
-      "Atomic clocks"
+      "Geokronologi (datering av bergarter/mineraler)",
+      "Atomklokker"
     ],
     "uses": [
-      "Vacuum tube getters",
-      "Photocells",
-      "Atomic clocks"
+      "Vakuumrørsgettere",
+      "Fotoceller",
+      "Atomklokker"
     ],
     "hazards": [
-      "Reacts violently with water (ignites spontaneously)"
+      "Reagerer voldsomt med vann (selvantennelig)"
     ]
   },
   "38": {
@@ -765,16 +765,16 @@
       "namedBy": "From Strontian, Scotland"
     },
     "stse": [
-      "Nuclear fallout tracking (Sr-90 mimics Calcium in bones)",
-      "Fireworks"
+      "Sporing av radioaktivt nedfall (Sr-90 etterligner kalsium i bein)",
+      "Fyrverkeri"
     ],
     "uses": [
-      "Red fireworks/flares",
-      "Glow-in-the-dark paints (SrAl₂O₄)"
+      "Rødt fyrverkeri/bluss",
+      "Selvlysende maling (SrAl₂O₄)"
     ],
     "hazards": [
-      "Sr-90 is a dangerous radiotoxin",
-      "elemental Sr reacts with water"
+      "Sr-90 er et farlig radiotoksin",
+      "rent Sr reagerer med vann"
     ]
   },
   "39": {
@@ -785,201 +785,201 @@
       "namedBy": "From Ytterby, Sweden"
     },
     "stse": [
-      "Superconductors (YBCO)",
-      "LEDs"
+      "Superledere (YBCO)",
+      "LED-er"
     ],
     "uses": [
-      "Red phosphors (CRTs/LEDs)",
-      "Laser crystals (Nd:YAG)",
-      "Superconductors"
+      "Røde lysfosfor (katodestrålerør/LED-er)",
+      "Laserkrystaller (Nd:YAG)",
+      "Superledere"
     ],
     "hazards": [
-      "Compounds can be toxic",
-      "dust is flammable"
+      "Forbindelser kan være giftige",
+      "støv er brannfarlig"
     ]
   },
   "40": {
-    "ions": "No common ions",
+    "ions": "Ingen vanlige ioner",
     "history": {
       "discoveryYear": "1789",
       "discoveredBy": "Martin Heinrich Klaproth",
       "namedBy": "From Persian zargun (gold-colored)"
     },
     "stse": [
-      "Nuclear energy (Fuel rod cladding due to low neutron absorption)",
-      "Gemstones"
+      "Kjernekraft (brenselstavbelegg pga. lav nøytronabsorpsjon)",
+      "Edelstener"
     ],
     "uses": [
-      "Nuclear fuel cladding",
-      "Chemical piping",
-      "Fake diamonds (CZ)"
+      "Brenselstavbelegg for kjernekraft",
+      "Kjemiske rør",
+      "Uekte diamanter (CZ)"
     ],
     "hazards": [
-      "Powder is highly flammable/explosive",
-      "biologically inert"
+      "Pulver er svært brannfarlig/eksplosivt",
+      "biologisk inert"
     ]
   },
   "41": {
-    "ions": "No common ions",
+    "ions": "Ingen vanlige ioner",
     "history": {
       "discoveryYear": "1801",
       "discoveredBy": "Charles Hatchett",
       "namedBy": "Niobe (daughter of Tantalus)"
     },
     "stse": [
-      "MRI Technology (Superconducting magnets)",
-      "Steel production"
+      "MRI-teknologi (superledende magneter)",
+      "Stålproduksjon"
     ],
     "uses": [
-      "Superconducting magnets (MRI)",
-      "Pipelines",
-      "Hypoallergenic jewelry"
+      "Superledende magneter (MRI)",
+      "Rørledninger",
+      "Hypoallergeniske smykker"
     ],
     "hazards": [
-      "Dust causes eye/skin irritation"
+      "Støv irriterer øyne/hud"
     ]
   },
   "42": {
-    "ions": "No common ions",
+    "ions": "Ingen vanlige ioner",
     "history": {
       "discoveryYear": "1778",
       "discoveredBy": "Carl Wilhelm Scheele",
       "namedBy": "From Greek molybdos (lead-like)"
     },
     "stse": [
-      "Enzymatic function (Essential for nitrogen fixation in plants)"
+      "Enzymfunksjon (viktig for nitrogenfiksering i planter)"
     ],
     "uses": [
-      "High-strength steel alloys",
-      "Lubricants (MoS₂)",
-      "Nuclear imaging (Mo-99 precursor)"
+      "Høyfast stållegeringer",
+      "Smøremidler (MoS₂)",
+      "Nukleærmedisinsk avbildning (Mo-99-forløper)"
     ],
     "hazards": [
-      "Toxic in high doses",
-      "essential trace element"
+      "Giftig i høye doser",
+      "essensielt sporstoff"
     ]
   },
   "43": {
-    "ions": "No common ions",
+    "ions": "Ingen vanlige ioner",
     "history": {
       "discoveryYear": "1937",
       "discoveredBy": "Carlo Perrier & Emilio Segrè",
       "namedBy": "From Greek technetos (artificial)"
     },
     "stse": [
-      "Nuclear Medicine (Tc-99m is the world's most used medical radiotracer)"
+      "Nukleærmedisin (Tc-99m er verdens mest brukte medisinske radiomarkør)"
     ],
     "uses": [
-      "Medical imaging (Bone scans, heart scans)",
-      "Research"
+      "Medisinsk avbildning (beinskanning, hjerteskanning)",
+      "Forskning"
     ],
     "hazards": [
-      "Radioactive (radiotoxicity depends on isotope)"
+      "Radioaktiv (radiotoksisitet avhenger av isotop)"
     ]
   },
   "44": {
-    "ions": "No common ions",
+    "ions": "Ingen vanlige ioner",
     "history": {
       "discoveryYear": "1844",
       "discoveredBy": "Karl Ernst Claus",
       "namedBy": "From Ruthenia (Latin for Russia)"
     },
     "stse": [
-      "Green Chemistry (Catalysts)",
-      "Electronics (Chip resistors)"
+      "Grønn kjemi (katalysatorer)",
+      "Elektronikk (brikkemotstander)"
     ],
     "uses": [
-      "Electrical contacts",
-      "Hard disk drives",
-      "Solar energy"
+      "Elektriske kontakter",
+      "Harddisker",
+      "Solenergi"
     ],
     "hazards": [
-      "RuO₄ is highly toxic and volatile"
+      "RuO₄ er svært giftig og flyktig"
     ]
   },
   "45": {
-    "ions": "No common ions",
+    "ions": "Ingen vanlige ioner",
     "history": {
       "discoveryYear": "1803",
       "discoveredBy": "William Hyde Wollaston",
       "namedBy": "From Greek rhodon (rose, due to salt color)"
     },
     "stse": [
-      "Automotive Industry (Catalytic converters for NOx reduction)"
+      "Bilindustrien (katalysatorer for NOx-reduksjon)"
     ],
     "uses": [
-      "Catalytic converters (80% of use)",
-      "Jewelry plating (gold finish)"
+      "Katalysatorer (80 % av bruken)",
+      "Smykkeplettering (gullfinish)"
     ],
     "hazards": [
-      "Compounds are toxic/carcinogenic",
-      "metal is inert"
+      "Forbindelser er giftige/kreftfremkallende",
+      "metallet er inert"
     ]
   },
   "46": {
-    "ions": "No common ions",
+    "ions": "Ingen vanlige ioner",
     "history": {
       "discoveryYear": "1803",
       "discoveredBy": "William Hyde Wollaston",
       "namedBy": "From asteroid Pallas"
     },
     "stse": [
-      "Hydrogen Economy (Can absorb 900x volume of H₂)",
-      "Catalytic converters"
+      "Hydrogenøkonomi (kan absorbere 900x sitt eget volum H₂)",
+      "Katalysatorer"
     ],
     "uses": [
-      "Catalytic converters",
-      "Dentistry",
-      "Fuel cells",
-      "Hydrogen purification"
+      "Katalysatorer",
+      "Tannpleie",
+      "Brenselceller",
+      "Hydrogenrensing"
     ],
     "hazards": [
-      "Low toxicity",
-      "but can cause allergic reactions"
+      "Lav giftighet",
+      "men kan gi allergiske reaksjoner"
     ]
   },
   "47": {
-    "ions": "Ag⁺ (Silver)",
+    "ions": "Ag⁺ (Sølv)",
     "history": {
       "discoveryYear": "Prehistoric (~3000 BCE)",
       "discoveredBy": "Ancient Civilizations",
       "namedBy": "Anglo-Saxon seolfor (Symbol Ag from Latin argentum)"
     },
     "stse": [
-      "Medicine (Antibacterial properties)",
-      "Photography (Traditional film chemistry)"
+      "Medisin (antibakterielle egenskaper)",
+      "Fotografi (tradisjonell filmkjemi)"
     ],
     "uses": [
-      "Jewelry",
-      "Electronics (Best conductor)",
-      "Mirrors",
-      "Solar panels"
+      "Smykker",
+      "Elektronikk (beste leder)",
+      "Speil",
+      "Solcellepaneler"
     ],
     "hazards": [
-      "Argyria (skin turns blue from chronic exposure)",
-      "toxic to aquatic life"
+      "Argyri (huden blir blå ved kronisk eksponering)",
+      "giftig for vannlevende organismer"
     ]
   },
   "48": {
-    "ions": "Cd²⁺ (Cadmium)",
+    "ions": "Cd²⁺ (Kadmium)",
     "history": {
       "discoveryYear": "1817",
       "discoveredBy": "Friedrich Stromeyer",
       "namedBy": "From Latin cadmia (calamine)"
     },
     "stse": [
-      "Environmental Pollution (Ni-Cd battery disposal)",
-      "Pigments"
+      "Miljøforurensning (avhending av Ni-Cd-batterier)",
+      "Pigmenter"
     ],
     "uses": [
-      "Ni-Cd Batteries (being phased out)",
-      "Solar cells (CdTe)",
-      "Pigments"
+      "Ni-Cd-batterier (fases ut)",
+      "Solceller (CdTe)",
+      "Pigmenter"
     ],
     "hazards": [
-      "Highly toxic",
-      "Carcinogen",
-      "Accumulates in kidneys"
+      "Svært giftig",
+      "Kreftfremkallende",
+      "Akkumuleres i nyrene"
     ]
   },
   "49": {
@@ -990,121 +990,121 @@
       "namedBy": "From Indigo spectrum line"
     },
     "stse": [
-      "Touchscreen Technology (Indium Tin Oxide films)"
+      "Berøringsskjermteknologi (indiumtinnoksid-filmer)"
     ],
     "uses": [
-      "LCD/OLED screens (ITO)",
-      "Solders",
-      "Semiconductors"
+      "LCD/OLED-skjermer (ITO)",
+      "Loddetinn",
+      "Halvledere"
     ],
     "hazards": [
-      "Compounds are toxic",
-      "damage lungs/kidneys"
+      "Forbindelser er giftige",
+      "skader lunger/nyrer"
     ]
   },
   "50": {
-    "ions": "Sn²⁺ (Tin(II)), Sn⁴⁺ (Tin(IV))",
+    "ions": "Sn²⁺ (Tinn(II)), Sn⁴⁺ (Tinn(IV))",
     "history": {
       "discoveryYear": "Prehistoric (~3000 BCE)",
       "discoveredBy": "Ancient Civilizations (Bronze Age)",
       "namedBy": "Anglo-Saxon tin (Symbol Sn from Latin stannum)"
     },
     "stse": [
-      "Food Safety (Tin cans)",
-      "Metallurgy (Bronze/Solder)"
+      "Mattrygghet (hermetikkbokser)",
+      "Metallurgi (bronse/lodding)"
     ],
     "uses": [
-      "Solder (electronics)",
-      "Plating (steel cans)",
-      "Bronze alloys"
+      "Lodding (elektronikk)",
+      "Plettering (stålbokser)",
+      "Bronselegeringer"
     ],
     "hazards": [
-      "Organic tin compounds are toxic",
-      "metal is non-toxic"
+      "Organiske tinnforbindelser er giftige",
+      "metallet er ugiftig"
     ]
   },
   "51": {
-    "ions": "Sb³⁻ (Antimonide), Sb³⁺ (Antimony(III))",
+    "ions": "Sb³⁻ (Antimonid), Sb³⁺ (Antimon(III))",
     "history": {
       "discoveryYear": "~3000 BCE",
       "discoveredBy": "Ancient Civilizations",
       "namedBy": "Symbol Sb from Latin stibium (eyeliner)"
     },
     "stse": [
-      "Fire Safety (Flame retardants)",
-      "Lead-acid battery chemistry"
+      "Brannsikkerhet (flammehemmere)",
+      "Bly-syre-batterikjemi"
     ],
     "uses": [
-      "Flame retardants (Sb₂O₃)",
-      "Lead-acid battery hardening",
-      "Microelectronics"
+      "Flammehemmere (Sb₂O₃)",
+      "Herding av blyakkumulatorer",
+      "Mikroelektronikk"
     ],
     "hazards": [
-      "Toxic (similar to Arsenic)",
-      "causes poisoning"
+      "Giftig (ligner arsen)",
+      "forårsaker forgiftning"
     ]
   },
   "52": {
-    "ions": "Te²⁻ (Telluride)",
+    "ions": "Te²⁻ (Tellurid)",
     "history": {
       "discoveryYear": "1782",
       "discoveredBy": "Franz-Joseph Müller von Reichenstein",
       "namedBy": "From Latin tellus (Earth)"
     },
     "stse": [
-      "Renewable Energy (CdTe Solar Panels)",
-      "Rewritable optical discs"
+      "Fornybar energi (CdTe-solceller)",
+      "Overskrivbare optiske plater"
     ],
     "uses": [
-      "Solar panels",
-      "Alloys (improve machinability)",
-      "Thermoelectric devices"
+      "Solcellepaneler",
+      "Legeringer (forbedrer maskinbearbeidbarhet)",
+      "Termoelektriske enheter"
     ],
     "hazards": [
-      "Toxic",
-      "ingestion causes garlic-like breath"
+      "Giftig",
+      "inntak gir hvitløksaktig ånde"
     ]
   },
   "53": {
-    "ions": "I⁻ (Iodide)",
+    "ions": "I⁻ (Jodid)",
     "history": {
       "discoveryYear": "1811",
       "discoveredBy": "Bernard Courtois",
       "namedBy": "From Greek iodes (violet)"
     },
     "stse": [
-      "Public Health (Iodized salt prevents goiter)",
-      "Nuclear Safety (I-131 protection)"
+      "Folkehelse (jodsalt forebygger struma)",
+      "Kjernefysisk sikkerhet (I-131-beskyttelse)"
     ],
     "uses": [
-      "Disinfectant (Betadine)",
-      "Contrast media (X-ray)",
-      "Thyroid nutrient"
+      "Desinfeksjonsmiddel (Betadine)",
+      "Kontrastmiddel (røntgen)",
+      "Skjoldbruskstoffnæring"
     ],
     "hazards": [
-      "Vapors irritate eyes/lungs",
-      "stains skin"
+      "Damp irriterer øyne/lunger",
+      "farger huden"
     ]
   },
   "54": {
-    "ions": "No common ions",
+    "ions": "Ingen vanlige ioner",
     "history": {
       "discoveryYear": "1898",
       "discoveredBy": "William Ramsay & Morris Travers",
       "namedBy": "From Greek xenos (stranger)"
     },
     "stse": [
-      "Space Propulsion (Ion thrusters)",
-      "Medical Anesthesia"
+      "Romfart (iondrivverk)",
+      "Medisinsk anestesi"
     ],
     "uses": [
-      "Ion propulsion engines (satellites)",
-      "High-intensity strobe lights",
-      "General anesthetic"
+      "Iondrivverksmotorer (satellitter)",
+      "Høyintensitets stroboskoplys",
+      "Generell anestesi"
     ],
     "hazards": [
-      "Asphyxiant",
-      "compounds (e.g., oxides) can be explosive"
+      "Kvelende",
+      "forbindelser (f.eks. oksider) kan være eksplosive"
     ]
   },
   "55": {
@@ -1115,15 +1115,15 @@
       "namedBy": "From Latin caesius (sky blue spectrum line)"
     },
     "stse": [
-      "Global Timekeeping (Definition of the Second based on Cs-133)"
+      "Global tidsangivelse (definisjonen av sekundet basert på Cs-133)"
     ],
     "uses": [
-      "Atomic clocks (GPS standard)",
-      "Drilling fluids (Cesium formate)",
-      "Photoelectric cells"
+      "Atomklokker (GPS-standard)",
+      "Borevæsker (cesiumformat)",
+      "Fotoelektriske celler"
     ],
     "hazards": [
-      "Reacts explosively with cold water"
+      "Reagerer eksplosivt med kaldt vann"
     ]
   },
   "56": {
@@ -1134,37 +1134,37 @@
       "namedBy": "From Greek barys (heavy)"
     },
     "stse": [
-      "Medical Imaging (Barium swallow X-rays)",
-      "Oil Well Drilling"
+      "Medisinsk bildebehandling (bariumsvelg-røntgen)",
+      "Oljeboring"
     ],
     "uses": [
-      "Drilling muds (Barite)",
-      "Fireworks (Green color)",
-      "Medical contrast agent"
+      "Boreslam (baryt)",
+      "Fyrverkeri (grønn farge)",
+      "Medisinsk kontrastmiddel"
     ],
     "hazards": [
-      "Soluble compounds are toxic",
-      "BaSO₄ is safe (insoluble)"
+      "Løselige forbindelser er giftige",
+      "BaSO₄ er trygt (uløselig)"
     ]
   },
   "57": {
-    "ions": "La³⁺ (Lanthanum)",
+    "ions": "La³⁺ (Lantan)",
     "history": {
       "discoveryYear": "1839",
       "discoveredBy": "Carl Gustaf Mosander",
       "namedBy": "From Greek lanthanein (to lie hidden)"
     },
     "stse": [
-      "Hybrid Vehicles (NiMH batteries)"
+      "Hybridbiler (NiMH-batterier)"
     ],
     "uses": [
-      "Camera lenses (High refractive index glass)",
-      "Hybrid car batteries",
-      "Lighter flints"
+      "Kameralinser (glass med høy brytningsindeks)",
+      "Hybridbilbatterier",
+      "Lighterflint"
     ],
     "hazards": [
-      "Low toxicity",
-      "dust is flammable"
+      "Lav giftighet",
+      "støv er brannfarlig"
     ]
   },
   "58": {
@@ -1175,75 +1175,75 @@
       "namedBy": "From asteroid Ceres"
     },
     "stse": [
-      "Emissions Control (Diesel additives)",
-      "Self-cleaning ovens"
+      "Utslippskontroll (dieseltilsetninger)",
+      "Selvrensende ovner"
     ],
     "uses": [
-      "Catalytic converters",
-      "Mischmetal (lighter flints)",
-      "Glass polishing"
+      "Katalysatorer",
+      "Mischmetall (lighterflint)",
+      "Glasspolering"
     ],
     "hazards": [
-      "Pyrophoric (sparks when struck)",
-      "low toxicity"
+      "Pyrofor (gnister ved slag)",
+      "lav giftighet"
     ]
   },
   "59": {
-    "ions": "Pr³⁺ (Praseodymium(III))",
+    "ions": "Pr³⁺ (Praseodym(III))",
     "history": {
       "discoveryYear": "1885",
       "discoveredBy": "Carl Auer von Welsbach",
       "namedBy": "From Greek prasios didymos (green twin)"
     },
     "stse": [
-      "Renewable Energy (Magnets in wind turbines)"
+      "Fornybar energi (magneter i vindturbiner)"
     ],
     "uses": [
-      "High-strength magnets (alloyed with Nd)",
-      "Didymium glass (welder's goggles)",
-      "Yellow pigments"
+      "Høystyrke magneter (legert med Nd)",
+      "Didymiumglass (sveisebriller)",
+      "Gule pigmenter"
     ],
     "hazards": [
-      "Low toxicity",
-      "dust is flammable"
+      "Lav giftighet",
+      "støv er brannfarlig"
     ]
   },
   "60": {
-    "ions": "Nd³⁺ (Neodymium(III))",
+    "ions": "Nd³⁺ (Neodym(III))",
     "history": {
       "discoveryYear": "1885",
       "discoveredBy": "Carl Auer von Welsbach",
       "namedBy": "From Greek neos didymos (new twin)"
     },
     "stse": [
-      "Green Technology (Essential for EV motors and Wind Turbines)"
+      "Grønn teknologi (viktig for elbilmotorer og vindturbiner)"
     ],
     "uses": [
-      "Strongest permanent magnets (NdFeB)",
-      "Lasers (Nd:YAG)",
-      "Glass coloring (purple)"
+      "Sterkeste permanentmagneter (NdFeB)",
+      "Lasere (Nd:YAG)",
+      "Glassfarging (lilla)"
     ],
     "hazards": [
-      "Dust is flammable",
-      "magnets can cause pinching injuries"
+      "Støv er brannfarlig",
+      "magneter kan forårsake klemskader"
     ]
   },
   "61": {
-    "ions": "Pm³⁺ (Promethium(III))",
+    "ions": "Pm³⁺ (Prometium(III))",
     "history": {
       "discoveryYear": "1945",
       "discoveredBy": "Marinsky, Glendenin, Coryell",
       "namedBy": "From Prometheus (Greek titan who stole fire)"
     },
     "stse": [
-      "Nuclear Batteries (Betavoltaics)"
+      "Kjernebatterier (betavoltaikk)"
     ],
     "uses": [
-      "Nuclear batteries for guided missiles/pacemakers",
-      "Luminous paint"
+      "Kjernebatterier for styrte missiler/pacemakere",
+      "Selvlysende maling"
     ],
     "hazards": [
-      "Radioactive"
+      "Radioaktiv"
     ]
   },
   "62": {
@@ -1254,14 +1254,14 @@
       "namedBy": "From Mineral Samarskite"
     },
     "stse": [
-      "Magnet Technology (SmCo magnets)"
+      "Magnetteknologi (SmCo-magneter)"
     ],
     "uses": [
-      "Samarium-Cobalt magnets (high temp stability)",
-      "Cancer treatment (Sm-153)"
+      "Samarium-kobolt-magneter (høy temperaturstabilitet)",
+      "Kreftbehandling (Sm-153)"
     ],
     "hazards": [
-      "Low toxicity"
+      "Lav giftighet"
     ]
   },
   "63": {
@@ -1272,15 +1272,15 @@
       "namedBy": "From Europe"
     },
     "stse": [
-      "Anti-counterfeiting (Glowing dyes in Euro banknotes)"
+      "Forfalskningsmotvirkning (lysende fargestoffer i eurosedler)"
     ],
     "uses": [
-      "Red phosphors in TV screens/LEDs",
-      "Fluorescent probes"
+      "Røde lysfosfor i TV-skjermer/LED-er",
+      "Fluorescerende prober"
     ],
     "hazards": [
-      "Reacts vividly with water",
-      "non-toxic"
+      "Reagerer levende med vann",
+      "ugiftig"
     ]
   },
   "64": {
@@ -1291,16 +1291,16 @@
       "namedBy": "From Mineral Gadolinite (after Johan Gadolin)"
     },
     "stse": [
-      "Medical Imaging (MRI Contrast Agents)"
+      "Medisinsk bildebehandling (MRI-kontrastmidler)"
     ],
     "uses": [
-      "MRI Contrast agents (Magnevist)",
-      "Neutron shielding",
-      "Magnetic refrigeration"
+      "MRI-kontrastmidler (Magnevist)",
+      "Nøytronskjerming",
+      "Magnetisk kjøling"
     ],
     "hazards": [
-      "Free ion is toxic",
-      "chelated form used medically"
+      "Fritt ion er giftig",
+      "kelatert form brukes medisinsk"
     ]
   },
   "65": {
@@ -1311,14 +1311,14 @@
       "namedBy": "From Ytterby, Sweden"
     },
     "stse": [
-      "Green Energy (Low-energy lighting phosphors)"
+      "Grønn energi (lavenergi lysfosfor)"
     ],
     "uses": [
-      "Green phosphors (fluorescent lamps)",
-      "Terfenol-D (magnetostrictive alloy)"
+      "Grønne lysfosfor (lysrør)",
+      "Terfenol-D (magnetostriktiv legering)"
     ],
     "hazards": [
-      "Low toxicity"
+      "Lav giftighet"
     ]
   },
   "66": {
@@ -1329,15 +1329,15 @@
       "namedBy": "From Greek dysprositos (hard to get)"
     },
     "stse": [
-      "Electric Vehicles (Magnet additives)"
+      "Elbiler (magnettilsetninger)"
     ],
     "uses": [
-      "Neodymium magnet additive (increases heat resistance)",
-      "Control rods"
+      "Neodymmagnet-tilsetning (øker varmebestandigheten)",
+      "Kontrollstaver"
     ],
     "hazards": [
-      "Low toxicity",
-      "dust is flammable"
+      "Lav giftighet",
+      "støv er brannfarlig"
     ]
   },
   "67": {
@@ -1348,14 +1348,14 @@
       "namedBy": "From Holmia (Latin for Stockholm)"
     },
     "stse": [
-      "Medical Surgery (Ho:YAG Lasers)"
+      "Medisinsk kirurgi (Ho:YAG-lasere)"
     ],
     "uses": [
-      "Surgical lasers (kidney stones)",
-      "Strongest magnetic fields (magnetic flux concentrator)"
+      "Kirurgiske lasere (nyrestein)",
+      "Sterkeste magnetfelt (magnetisk flukskonsentrator)"
     ],
     "hazards": [
-      "Low toxicity"
+      "Lav giftighet"
     ]
   },
   "68": {
@@ -1366,15 +1366,15 @@
       "namedBy": "From Ytterby, Sweden"
     },
     "stse": [
-      "Telecommunications (Fiber optic signal amplifiers)"
+      "Telekommunikasjon (fiberoptiske signalforsterkere)"
     ],
     "uses": [
-      "EDFA (Erbium-Doped Fiber Amplifiers)",
-      "Dermatology lasers",
-      "Pink glass coloring"
+      "EDFA (erbiumdopede fiberforsterkere)",
+      "Dermatologilasere",
+      "Rosa glassfarging"
     ],
     "hazards": [
-      "Low toxicity"
+      "Lav giftighet"
     ]
   },
   "69": {
@@ -1385,15 +1385,15 @@
       "namedBy": "From Thule (mythical North)"
     },
     "stse": [
-      "Portable X-rays (Tm-170 source)"
+      "Bærbare røntgenapparater (Tm-170-kilde)"
     ],
     "uses": [
-      "Portable X-ray machines",
-      "Lasers",
-      "Euro banknotes"
+      "Bærbare røntgenapparater",
+      "Lasere",
+      "Eurosedler"
     ],
     "hazards": [
-      "Low toxicity"
+      "Lav giftighet"
     ]
   },
   "70": {
@@ -1404,15 +1404,15 @@
       "namedBy": "From Ytterby, Sweden"
     },
     "stse": [
-      "Atomic Clocks (World's most stable clocks)"
+      "Atomklokker (verdens mest stabile klokker)"
     ],
     "uses": [
-      "Fiber lasers",
-      "Stress gauges",
-      "Atomic clocks"
+      "Fiberlasere",
+      "Strekkgivere",
+      "Atomklokker"
     ],
     "hazards": [
-      "Eye/skin irritant"
+      "Øye-/hudirriterende"
     ]
   },
   "71": {
@@ -1423,196 +1423,196 @@
       "namedBy": "From Lutetia (Paris)"
     },
     "stse": [
-      "Cancer Therapy (Lu-177 radiotherapy)",
-      "Petroleum cracking"
+      "Kreftbehandling (Lu-177-radioterapi)",
+      "Petroleumskrakking"
     ],
     "uses": [
-      "PET scan detectors (LSO crystals)",
-      "Cancer treatment",
-      "Catalysts"
+      "PET-skanndetektorer (LSO-krystaller)",
+      "Kreftbehandling",
+      "Katalysatorer"
     ],
     "hazards": [
-      "Low toxicity"
+      "Lav giftighet"
     ]
   },
   "72": {
-    "ions": "No common ions",
+    "ions": "Ingen vanlige ioner",
     "history": {
       "discoveryYear": "1923",
       "discoveredBy": "Dirk Coster & George de Hevesy",
       "namedBy": "From Hafnia (Copenhagen)"
     },
     "stse": [
-      "Nuclear Reactors (Control rods)",
-      "Microprocessors"
+      "Kjernereaktorer (kontrollstaver)",
+      "Mikroprosessorer"
     ],
     "uses": [
-      "Nuclear control rods (absorbs neutrons)",
-      "Plasma cutting tips",
-      "Intel chips (high-k dielectric)"
+      "Kjernefysiske kontrollstaver (absorberer nøytroner)",
+      "Plasmaskjærespisser",
+      "Intel-brikker (high-k-dielektrikum)"
     ],
     "hazards": [
-      "Fine dust is pyrophoric"
+      "Fint støv er pyrofort"
     ]
   },
   "73": {
-    "ions": "No common ions",
+    "ions": "Ingen vanlige ioner",
     "history": {
       "discoveryYear": "1802",
       "discoveredBy": "Anders Gustaf Ekeberg",
       "namedBy": "From Tantalus (Greek mythology)"
     },
     "stse": [
-      "Electronics Supply Chain (\"Conflict mineral\")"
+      "Elektronikkforsyningskjede (\"konfliktmineral\")"
     ],
     "uses": [
-      "Capacitors in smartphones/laptops",
-      "Surgical implants (inert)"
+      "Kondensatorer i smarttelefoner/bærbare PC-er",
+      "Kirurgiske implantater (inert)"
     ],
     "hazards": [
-      "Low toxicity",
-      "biocompatible"
+      "Lav giftighet",
+      "biokompatibel"
     ]
   },
   "74": {
-    "ions": "No common ions",
+    "ions": "Ingen vanlige ioner",
     "history": {
       "discoveryYear": "1783",
       "discoveredBy": "Juan José & Fausto Elhuyar",
       "namedBy": "Swedish tung sten (heavy stone); Symbol W from Wolfram"
     },
     "stse": [
-      "Lighting (Incandescent filaments)",
-      "Military (Kinetic bombardment)"
+      "Belysning (glødelampefilamenter)",
+      "Militær bruk (kinetisk bombardement)"
     ],
     "uses": [
-      "Light bulb filaments",
-      "TIG welding",
-      "Armor-piercing ammunition"
+      "Glødetråder til lyspærer",
+      "TIG-sveising",
+      "Panserbrytende ammunisjon"
     ],
     "hazards": [
-      "Dust irritates lungs",
-      "largely non-toxic"
+      "Støv irriterer lungene",
+      "stort sett ugiftig"
     ]
   },
   "75": {
-    "ions": "No common ions",
+    "ions": "Ingen vanlige ioner",
     "history": {
       "discoveryYear": "1925",
       "discoveredBy": "Walter Noddack, Ida Tacke, Otto Berg",
       "namedBy": "From Rhenus (Rhine River)"
     },
     "stse": [
-      "Aerospace (Jet engine superalloys)"
+      "Romfart (superlegeringer til jetmotorer)"
     ],
     "uses": [
-      "Jet engine turbine blades",
-      "Thermocouples",
-      "Catalysts"
+      "Turbinblader til jetmotorer",
+      "Termoelementer",
+      "Katalysatorer"
     ],
     "hazards": [
-      "Low toxicity"
+      "Lav giftighet"
     ]
   },
   "76": {
-    "ions": "No common ions",
+    "ions": "Ingen vanlige ioner",
     "history": {
       "discoveryYear": "1803",
       "discoveredBy": "Smithson Tennant",
       "namedBy": "From Greek osme (smell)"
     },
     "stse": [
-      "Density limits (Densest naturally occurring substance)"
+      "Tetthetsgrenser (det tettest forekommende naturlige stoffet)"
     ],
     "uses": [
-      "Fountain pen tips",
-      "Electrical contacts",
-      "Fingerprint detection"
+      "Fyllepennspisser",
+      "Elektriske kontakter",
+      "Fingeravtrykkdeteksjon"
     ],
     "hazards": [
-      "OsO₄ is extremely toxic and volatile (causes blindness)"
+      "OsO₄ er ekstremt giftig og flyktig (forårsaker blindhet)"
     ]
   },
   "77": {
-    "ions": "No common ions",
+    "ions": "Ingen vanlige ioner",
     "history": {
       "discoveryYear": "1803",
       "discoveredBy": "Smithson Tennant",
       "namedBy": "From Greek iris (rainbow, due to salt colors)"
     },
     "stse": [
-      "Geology (K-Pg boundary layer evidence for Dinosaur extinction)"
+      "Geologi (K-Pg-grenselagets bevis for dinosaurutryddelse)"
     ],
     "uses": [
-      "Spark plugs",
-      "Crucibles",
-      "Standard Metre Bar (Pt-Ir alloy)"
+      "Tennplugger",
+      "Smeltedigler",
+      "Standard meterstav (Pt-Ir-legering)"
     ],
     "hazards": [
-      "Low toxicity",
-      "dust is flammable"
+      "Lav giftighet",
+      "støv er brannfarlig"
     ]
   },
   "78": {
-    "ions": "No common ions",
+    "ions": "Ingen vanlige ioner",
     "history": {
       "discoveryYear": "1735",
       "discoveredBy": "Antonio de Ulloa",
       "namedBy": "From Spanish platina (little silver)"
     },
     "stse": [
-      "Green Technology (Hydrogen Fuel Cells)",
-      "Medicine (Chemotherapy)"
+      "Grønn teknologi (hydrogenbrenselceller)",
+      "Medisin (cellegift)"
     ],
     "uses": [
-      "Catalytic converters",
-      "Jewelry",
-      "Pacemaker electrodes",
-      "Cisplatin (cancer drug)"
+      "Katalysatorer",
+      "Smykker",
+      "Pacemakerelektroder",
+      "Cisplatin (kreftmedisin)"
     ],
     "hazards": [
-      "Metallic Pt is inert",
-      "salts can cause asthma"
+      "Metallisk Pt er inert",
+      "salter kan gi astma"
     ]
   },
   "79": {
-    "ions": "Au⁺ (Gold(I)), Au³⁺ (Gold(III))",
+    "ions": "Au⁺ (Gull(I)), Au³⁺ (Gull(III))",
     "history": {
       "discoveryYear": "Prehistoric (~6000 BCE)",
       "discoveredBy": "Ancient Civilizations",
       "namedBy": "Anglo-Saxon gold (Symbol Au from Latin aurum)"
     },
     "stse": [
-      "Economics (Gold Standard)",
-      "Electronics (Corrosion-free contacts)"
+      "Økonomi (gullstandarden)",
+      "Elektronikk (korrosjonsfrie kontakter)"
     ],
     "uses": [
-      "Currency/Jewelry",
-      "Electronics plating",
-      "Radiation shielding"
+      "Valuta/smykker",
+      "Elektronikkplettering",
+      "Strålingsskjerming"
     ],
     "hazards": [
-      "Non-toxic (edible in leaf form)"
+      "Ugiftig (spiselig i bladform)"
     ]
   },
   "80": {
-    "ions": "Hg₂²⁺ (Mercury(I)), Hg²⁺ (Mercury(II))",
+    "ions": "Hg₂²⁺ (Kvikksølv(I)), Hg²⁺ (Kvikksølv(II))",
     "history": {
       "discoveryYear": "~1500 BCE",
       "discoveredBy": "Ancient Egyptians/Chinese",
       "namedBy": "From Planet Mercury (Symbol Hg from hydrargyrum)"
     },
     "stse": [
-      "Environmental Toxicology (Minamata disease)",
-      "Bioaccumulation in fish"
+      "Miljøtoksikologi (Minamata-sykdommen)",
+      "Bioakkumulering i fisk"
     ],
     "uses": [
-      "Thermometers (historical)",
-      "Dental amalgam",
-      "Fluorescent bulbs"
+      "Termometre (historisk)",
+      "Tannfyllinger (amalgam)",
+      "Lysrør"
     ],
     "hazards": [
-      "Highly toxic neurotoxin (vapor and compounds)"
+      "Svært giftig nervegift (damp og forbindelser)"
     ]
   },
   "81": {
@@ -1623,56 +1623,56 @@
       "namedBy": "From Greek thallos (green twig)"
     },
     "stse": [
-      "Forensic Science (\"The Poisoner's Poison\")"
+      "Rettsmedisin (\"giften blant gifter\")"
     ],
     "uses": [
-      "Rat poison (banned)",
-      "Electronics",
-      "Cardiac stress tests (Tl-201)"
+      "Rottegift (forbudt)",
+      "Elektronikk",
+      "Hjertestresstester (Tl-201)"
     ],
     "hazards": [
-      "Extremely toxic",
-      "accumulates in body"
+      "Ekstremt giftig",
+      "akkumuleres i kroppen"
     ]
   },
   "82": {
-    "ions": "Pb²⁺ (Lead(II)), Pb⁴⁺ (Lead(IV))",
+    "ions": "Pb²⁺ (Bly(II)), Pb⁴⁺ (Bly(IV))",
     "history": {
       "discoveryYear": "~7000 BCE",
       "discoveredBy": "Ancient Civilizations",
       "namedBy": "Anglo-Saxon lead (Symbol Pb from Latin plumbum)"
     },
     "stse": [
-      "Public Health (Flint Water Crisis)",
-      "Environmental banning (Leaded gasoline)"
+      "Folkehelse (Flint-vannkrisen)",
+      "Miljøforbud (blyholdig bensin)"
     ],
     "uses": [
-      "Car batteries (Pb-acid)",
-      "Radiation shielding",
-      "Bullets"
+      "Bilbatterier (bly-syre)",
+      "Strålingsskjerming",
+      "Kuler"
     ],
     "hazards": [
-      "Potent neurotoxin",
-      "affects IQ in children"
+      "Potent nervegift",
+      "påvirker IQ hos barn"
     ]
   },
   "83": {
-    "ions": "Bi³⁺ (Bismuth(III))",
+    "ions": "Bi³⁺ (Vismut(III))",
     "history": {
       "discoveryYear": "~1000 CE",
       "discoveredBy": "Alchemists (confused with Pb/Sn)",
       "namedBy": "German Wismut (mass)"
     },
     "stse": [
-      "Green Chemistry (Non-toxic lead replacement)"
+      "Grønn kjemi (ugiftig blyerstatning)"
     ],
     "uses": [
-      "Pepto-Bismol (Stomach relief)",
-      "Lead-free shot/solder",
-      "Fire sprinklers"
+      "Pepto-Bismol (magebesvær)",
+      "Blyfri hagl/loddetinn",
+      "Sprinklere"
     ],
     "hazards": [
-      "Low toxicity (unusual for heavy metals)"
+      "Lav giftighet (uvanlig for tungmetaller)"
     ]
   },
   "84": {
@@ -1683,52 +1683,52 @@
       "namedBy": "From Poland (Marie's homeland)"
     },
     "stse": [
-      "Nuclear Assassination (Litvinenko poisoning)",
-      "Static elimination"
+      "Kjernefysisk attentat (Litvinenko-forgiftningen)",
+      "Statisk eliminering"
     ],
     "uses": [
-      "Anti-static brushes",
-      "Heat source in satellites (rare)"
+      "Antistatiske børster",
+      "Varmekilde i satellitter (sjelden)"
     ],
     "hazards": [
-      "Extremely radiotoxic (alpha emitter)",
-      "fatal in micrograms"
+      "Ekstremt radiotoksisk (alfastråler)",
+      "dødelig i mikrogrammengder"
     ]
   },
   "85": {
-    "ions": "At⁻ (Astatide, predicted)",
+    "ions": "At⁻ (Astatid, antatt)",
     "history": {
       "discoveryYear": "1940",
       "discoveredBy": "Dale R. Corson, Kenneth Ross MacKenzie, Emilio Segrè",
       "namedBy": "From Greek astatos (unstable)"
     },
     "stse": [
-      "Targeted Alpha Therapy (Cancer treatment research)"
+      "Målrettet alfaterapi (forskning på kreftbehandling)"
     ],
     "uses": [
-      "Medical research only (rarest natural element)"
+      "Kun forskning (sjeldneste naturlige grunnstoff)"
     ],
     "hazards": [
-      "Highly radioactive"
+      "Svært radioaktiv"
     ]
   },
   "86": {
-    "ions": "No common ions",
+    "ions": "Ingen vanlige ioner",
     "history": {
       "discoveryYear": "1900",
       "discoveredBy": "Friedrich Ernst Dorn",
       "namedBy": "Derived from Radium"
     },
     "stse": [
-      "Indoor Air Quality (Lung cancer risk in basements)"
+      "Inneluftkvalitet (lungekreftrisiko i kjellere)"
     ],
     "uses": [
-      "Radiation therapy (historical)",
-      "Earthquake prediction research"
+      "Strålebehandling (historisk)",
+      "Jordskjelvforskningsforskning"
     ],
     "hazards": [
-      "Radioactive gas",
-      "carcinogen via inhalation"
+      "Radioaktiv gass",
+      "kreftfremkallende ved innånding"
     ]
   },
   "87": {
@@ -1739,13 +1739,13 @@
       "namedBy": "From France"
     },
     "stse": [
-      "Fundamental Physics (Parity violation studies)"
+      "Grunnleggende fysikk (paritetsbruddstudier)"
     ],
     "uses": [
-      "Research only (due to extreme scarcity and radioactivity)"
+      "Kun forskning (pga. ekstrem sjeldenhet og radioaktivitet)"
     ],
     "hazards": [
-      "Highly radioactive"
+      "Svært radioaktiv"
     ]
   },
   "88": {
@@ -1756,33 +1756,33 @@
       "namedBy": "Latin radius (ray)"
     },
     "stse": [
-      "Labor Rights (\"Radium Girls\" poisoning cases)",
-      "History of Oncology"
+      "Arbeiderrettigheter (\"Radium-jentene\"-forgiftningssaker)",
+      "Onkologiens historie"
     ],
     "uses": [
-      "Historical glow-in-the-dark paint (banned)",
-      "Cancer treatment (Ra-223)"
+      "Historisk selvlysende maling (forbudt)",
+      "Kreftbehandling (Ra-223)"
     ],
     "hazards": [
-      "Highly radiotoxic bone seeker (mimics Calcium)"
+      "Svært radiotoksisk, oppsøker bein (etterligner kalsium)"
     ]
   },
   "89": {
-    "ions": "Ac³⁺ (Actinium)",
+    "ions": "Ac³⁺ (Aktinium)",
     "history": {
       "discoveryYear": "1899",
       "discoveredBy": "André-Louis Debierne",
       "namedBy": "Greek aktis (ray)"
     },
     "stse": [
-      "Targeted Alpha Therapy (TAT) for cancer"
+      "Målrettet alfaterapi (TAT) for kreft"
     ],
     "uses": [
-      "Neutron source",
-      "Immunotherapy (Ac-225)"
+      "Nøytronkilde",
+      "Immunterapi (Ac-225)"
     ],
     "hazards": [
-      "Highly radioactive"
+      "Svært radioaktiv"
     ]
   },
   "90": {
@@ -1793,500 +1793,500 @@
       "namedBy": "Thor (Norse god of thunder)"
     },
     "stse": [
-      "Future Energy (Thorium molten salt reactors)"
+      "Fremtidens energi (thorium-saltsmeltereaktor)"
     ],
     "uses": [
-      "Gas lantern mantles",
-      "TIG welding electrodes",
-      "Nuclear fuel potential"
+      "Gasslyktmantler",
+      "TIG-sveiseelektroder",
+      "Potensielt kjernebrensel"
     ],
     "hazards": [
-      "Low radioactivity",
-      "heavy metal toxicity"
+      "Lav radioaktivitet",
+      "tungmetallgiftighet"
     ]
   },
   "91": {
-    "ions": "Pa⁴⁺ (Protactinium(IV))",
+    "ions": "Pa⁴⁺ (Protaktinium(IV))",
     "history": {
       "discoveryYear": "1913",
       "discoveredBy": "Fajans & Göhring",
       "namedBy": "Greek protos (first) + actinium"
     },
     "stse": [
-      "Radiometric dating (Protactinium-Thorium dating)"
+      "Radiometrisk datering (protaktinium-thorium-datering)"
     ],
     "uses": [
-      "Research only"
+      "Kun forskning"
     ],
     "hazards": [
-      "Highly toxic and radioactive"
+      "Svært giftig og radioaktiv"
     ]
   },
   "92": {
-    "ions": "U³⁺ (Uranium(III)), U⁴⁺ (Uranium(IV))",
+    "ions": "U³⁺ (Uran(III)), U⁴⁺ (Uran(IV))",
     "history": {
       "discoveryYear": "1789",
       "discoveredBy": "Martin Heinrich Klaproth",
       "namedBy": "Planet Uranus"
     },
     "stse": [
-      "Nuclear Age (Fission power, Atomic weapons)",
-      "Geothermal heat (Earth's core)"
+      "Atomalderen (fisjonskraft, atomvåpen)",
+      "Geotermisk varme (jordas kjerne)"
     ],
     "uses": [
-      "Nuclear fuel",
-      "Armor plating (Depleted U)",
-      "Yellow glass (historical)"
+      "Kjernebrensel",
+      "Panserplater (utarmet U)",
+      "Gult glass (historisk)"
     ],
     "hazards": [
-      "Radiotoxic and chemotoxic (kidney damage)"
+      "Radiotoksisk og kjemisk giftig (nyreskade)"
     ]
   },
   "93": {
-    "ions": "No common ions",
+    "ions": "Ingen vanlige ioner",
     "history": {
       "discoveryYear": "1940",
       "discoveredBy": "McMillan & Abelson",
       "namedBy": "Planet Neptune"
     },
     "stse": [
-      "First transuranic element"
+      "Første transuranske grunnstoff"
     ],
     "uses": [
-      "Precursor to Pu-238 production; Neutron detectors"
+      "Forløper til Pu-238-produksjon; nøytrondetektorer"
     ],
     "hazards": [
-      "Radioactive"
+      "Radioaktiv"
     ]
   },
   "94": {
-    "ions": "No common ions",
+    "ions": "Ingen vanlige ioner",
     "history": {
       "discoveryYear": "1940",
       "discoveredBy": "Seaborg, McMillan, Kennedy, Wahl",
       "namedBy": "Planet Pluto"
     },
     "stse": [
-      "Global Security (Nuclear non-proliferation)",
-      "Space Exploration (RTG batteries)"
+      "Global sikkerhet (ikke-spredning av kjernevåpen)",
+      "Romforskning (RTG-batterier)"
     ],
     "uses": [
-      "Nuclear weapons",
-      "RTG power for spacecraft (Voyager/Mars rovers)"
+      "Kjernevåpen",
+      "RTG-strømforsyning for romfartøyer (Voyager/Mars-rovere)"
     ],
     "hazards": [
-      "Extremely radiotoxic",
-      "criticality hazard"
+      "Ekstremt radiotoksisk",
+      "kritikalitetsfare"
     ]
   },
   "95": {
-    "ions": "No common ions",
+    "ions": "Ingen vanlige ioner",
     "history": {
       "discoveryYear": "1944",
       "discoveredBy": "Glenn T. Seaborg et al.",
       "namedBy": "The Americas"
     },
     "stse": [
-      "Domestic Safety (Ionization smoke detectors)"
+      "Sikkerhet i hjemmet (ionisasjonsrøykvarslere)"
     ],
     "uses": [
-      "Smoke detectors (Am-241)",
-      "Neutron sources"
+      "Røykvarslere (Am-241)",
+      "Nøytronkilder"
     ],
     "hazards": [
-      "Radioactive (accumulates in bones)"
+      "Radioaktiv (akkumuleres i bein)"
     ]
   },
   "96": {
-    "ions": "No common ions",
+    "ions": "Ingen vanlige ioner",
     "history": {
       "discoveryYear": "1944",
       "discoveredBy": "Seaborg, James, Ghiorso",
       "namedBy": "Marie & Pierre Curie"
     },
     "stse": [
-      "Space Exploration (Alpha particle X-ray Spectrometers)"
+      "Romforskning (alfapartikkel-røntgenspektrometre)"
     ],
     "uses": [
-      "Alpha source in Mars Rovers (APXS)"
+      "Alfakilde i Mars-rovere (APXS)"
     ],
     "hazards": [
-      "Highly radioactive"
+      "Svært radioaktiv"
     ]
   },
   "97": {
-    "ions": "No common ions",
+    "ions": "Ingen vanlige ioner",
     "history": {
       "discoveryYear": "1949",
       "discoveredBy": "Thompson, Ghiorso, Seaborg",
       "namedBy": "Berkeley, California"
     },
     "stse": [
-      "Heavy Element Synthesis (Target material)"
+      "Tunggrunnstoffsyntese (målmateriale)"
     ],
     "uses": [
-      "Synthesizing Tennessine (Element 117)"
+      "Syntese av tennessine (grunnstoff 117)"
     ],
     "hazards": [
-      "Highly radioactive"
+      "Svært radioaktiv"
     ]
   },
   "98": {
-    "ions": "No common ions",
+    "ions": "Ingen vanlige ioner",
     "history": {
       "discoveryYear": "1950",
       "discoveredBy": "Thompson, Street, Ghiorso, Seaborg",
       "namedBy": "State of California"
     },
     "stse": [
-      "Industrial Sensing (Neutron moisture gauges)"
+      "Industriell sensing (nøytronfuktighetsmålere)"
     ],
     "uses": [
-      "Neutron startup source for reactors",
-      "Gold/Oil prospecting"
+      "Nøytronoppstartkilde for reaktorer",
+      "Gull-/oljeleting"
     ],
     "hazards": [
-      "Intense neutron emitter"
+      "Intens nøytronstråler"
     ]
   },
   "99": {
-    "ions": "No common ions",
+    "ions": "Ingen vanlige ioner",
     "history": {
       "discoveryYear": "1952",
       "discoveredBy": "Albert Ghiorso et al.",
       "namedBy": "Albert Einstein"
     },
     "stse": [
-      "Cold War Science (Discovered in \"Ivy Mike\" H-bomb debris)"
+      "Kald krig-vitenskap (oppdaget i restene etter «Ivy Mike»-hydrogenbomben)"
     ],
     "uses": [
-      "Research only"
+      "Kun forskning"
     ],
     "hazards": [
-      "Highly radioactive"
+      "Svært radioaktiv"
     ]
   },
   "100": {
-    "ions": "No common ions",
+    "ions": "Ingen vanlige ioner",
     "history": {
       "discoveryYear": "1952",
       "discoveredBy": "Albert Ghiorso et al.",
       "namedBy": "Enrico Fermi"
     },
     "stse": [
-      "Limit of neutron capture (Heaviest element formable by bombardment)"
+      "Grensen for nøytronfangst (tyngste grunnstoff som kan dannes ved bombardement)"
     ],
     "uses": [
-      "Research only"
+      "Kun forskning"
     ],
     "hazards": [
-      "Highly radioactive"
+      "Svært radioaktiv"
     ]
   },
   "101": {
-    "ions": "No common ions",
+    "ions": "Ingen vanlige ioner",
     "history": {
       "discoveryYear": "1955",
       "discoveredBy": "Ghiorso, Harvey, Choppin, Thompson, Seaborg",
       "namedBy": "Dmitri Mendeleev"
     },
     "stse": [
-      "\"Atom-at-a-time\" synthesis (First element made this way)"
+      "«Atom-for-atom»-syntese (første grunnstoff laget på denne måten)"
     ],
     "uses": [
-      "Research only"
+      "Kun forskning"
     ],
     "hazards": [
-      "Radioactive"
+      "Radioaktiv"
     ]
   },
   "102": {
-    "ions": "No common ions",
+    "ions": "Ingen vanlige ioner",
     "history": {
       "discoveryYear": "1966",
       "discoveredBy": "JINR (Russia)",
       "namedBy": "Alfred Nobel"
     },
     "stse": [
-      "Naming controversy (Disputed between USA, Sweden, USSR)"
+      "Navnekontroverser (omstridt mellom USA, Sverige og Sovjetunionen)"
     ],
     "uses": [
-      "Research only"
+      "Kun forskning"
     ],
     "hazards": [
-      "Radioactive"
+      "Radioaktiv"
     ]
   },
   "103": {
-    "ions": "No common ions",
+    "ions": "Ingen vanlige ioner",
     "history": {
       "discoveryYear": "1961",
       "discoveredBy": "Ghiorso et al.",
       "namedBy": "Ernest Lawrence"
     },
     "stse": [
-      "Periodicity Debate (Placement in d-block vs f-block)"
+      "Periodisitetsdebatt (plassering i d-blokk vs. f-blokk)"
     ],
     "uses": [
-      "Research only"
+      "Kun forskning"
     ],
     "hazards": [
-      "Radioactive"
+      "Radioaktiv"
     ]
   },
   "104": {
-    "ions": "No common ions",
+    "ions": "Ingen vanlige ioner",
     "history": {
       "discoveryYear": "1964",
       "discoveredBy": "Dubna (USSR) / Berkeley (USA)",
       "namedBy": "Ernest Rutherford"
     },
     "stse": [
-      "Cold War Science (Transfermium Wars)"
+      "Kald krig-vitenskap (Transfermium-krigene)"
     ],
     "uses": [
-      "Research only"
+      "Kun forskning"
     ],
     "hazards": [
-      "Radioactive"
+      "Radioaktiv"
     ]
   },
   "105": {
-    "ions": "No common ions",
+    "ions": "Ingen vanlige ioner",
     "history": {
       "discoveryYear": "1968",
       "discoveredBy": "Dubna (USSR) / Berkeley (USA)",
       "namedBy": "Dubna, Russia"
     },
     "stse": [
-      "International cooperation (IUPAC naming resolution)"
+      "Internasjonalt samarbeid (IUPACs navnevedtak)"
     ],
     "uses": [
-      "Research only"
+      "Kun forskning"
     ],
     "hazards": [
-      "Radioactive"
+      "Radioaktiv"
     ]
   },
   "106": {
-    "ions": "No common ions",
+    "ions": "Ingen vanlige ioner",
     "history": {
       "discoveryYear": "1974",
       "discoveredBy": "Lawrence Berkeley Lab",
       "namedBy": "Glenn T. Seaborg"
     },
     "stse": [
-      "Naming Controversy (First element named after a living person)"
+      "Navnekontroverser (første grunnstoff oppkalt etter en levende person)"
     ],
     "uses": [
-      "Research only"
+      "Kun forskning"
     ],
     "hazards": [
-      "Radioactive"
+      "Radioaktiv"
     ]
   },
   "107": {
-    "ions": "No common ions",
+    "ions": "Ingen vanlige ioner",
     "history": {
       "discoveryYear": "1981",
       "discoveredBy": "GSI Helmholtz Centre (Germany)",
       "namedBy": "Niels Bohr"
     },
     "stse": [
-      "Heavy Ion Research"
+      "Tungioneforskning"
     ],
     "uses": [
-      "Research only"
+      "Kun forskning"
     ],
     "hazards": [
-      "Radioactive"
+      "Radioaktiv"
     ]
   },
   "108": {
-    "ions": "No common ions",
+    "ions": "Ingen vanlige ioner",
     "history": {
       "discoveryYear": "1984",
       "discoveredBy": "GSI Helmholtz Centre (Germany)",
       "namedBy": "State of Hesse (Hassia)"
     },
     "stse": [
-      "Superheavy Chemistry (Proven to form volatile tetroxide HsO₄)"
+      "Supertung kjemi (bevist å danne flyktig tetroksid HsO₄)"
     ],
     "uses": [
-      "Research only"
+      "Kun forskning"
     ],
     "hazards": [
-      "Radioactive"
+      "Radioaktiv"
     ]
   },
   "109": {
-    "ions": "No common ions",
+    "ions": "Ingen vanlige ioner",
     "history": {
       "discoveryYear": "1982",
       "discoveredBy": "GSI Helmholtz Centre (Germany)",
       "namedBy": "Lise Meitner"
     },
     "stse": [
-      "Women in Science (Meitner discovered fission but was overlooked for Nobel)"
+      "Kvinner i vitenskap (Meitner oppdaget fisjon, men ble oversett for Nobelprisen)"
     ],
     "uses": [
-      "Research only"
+      "Kun forskning"
     ],
     "hazards": [
-      "Radioactive"
+      "Radioaktiv"
     ]
   },
   "110": {
-    "ions": "No common ions",
+    "ions": "Ingen vanlige ioner",
     "history": {
       "discoveryYear": "1994",
       "discoveredBy": "GSI Helmholtz Centre (Germany)",
       "namedBy": "Darmstadt, Germany"
     },
     "stse": [
-      "Ion Beam Technology"
+      "Ionestråle-teknologi"
     ],
     "uses": [
-      "Research only"
+      "Kun forskning"
     ],
     "hazards": [
-      "Radioactive"
+      "Radioaktiv"
     ]
   },
   "111": {
-    "ions": "No common ions",
+    "ions": "Ingen vanlige ioner",
     "history": {
       "discoveryYear": "1994",
       "discoveredBy": "GSI Helmholtz Centre (Germany)",
       "namedBy": "Wilhelm Röntgen"
     },
     "stse": [
-      "History of X-rays"
+      "Røntgenhistorie"
     ],
     "uses": [
-      "Research only"
+      "Kun forskning"
     ],
     "hazards": [
-      "Radioactive"
+      "Radioaktiv"
     ]
   },
   "112": {
-    "ions": "No common ions",
+    "ions": "Ingen vanlige ioner",
     "history": {
       "discoveryYear": "1996",
       "discoveredBy": "GSI Helmholtz Centre (Germany)",
       "namedBy": "Nicolaus Copernicus"
     },
     "stse": [
-      "Relativistic Chemistry (Acts more like a noble gas than a metal)"
+      "Relativistisk kjemi (oppfører seg mer som en edelgass enn et metall)"
     ],
     "uses": [
-      "Research only"
+      "Kun forskning"
     ],
     "hazards": [
-      "Radioactive"
+      "Radioaktiv"
     ]
   },
   "113": {
-    "ions": "No common ions",
+    "ions": "Ingen vanlige ioner",
     "history": {
       "discoveryYear": "2003",
       "discoveredBy": "RIKEN (Japan)",
       "namedBy": "From Nihon (Japan)"
     },
     "stse": [
-      "First element discovered in Asia"
+      "Første grunnstoff oppdaget i Asia"
     ],
     "uses": [
-      "Research only"
+      "Kun forskning"
     ],
     "hazards": [
-      "Radioactive"
+      "Radioaktiv"
     ]
   },
   "114": {
-    "ions": "No common ions",
+    "ions": "Ingen vanlige ioner",
     "history": {
       "discoveryYear": "1998",
       "discoveredBy": "JINR (Russia)",
       "namedBy": "Flerov Laboratory"
     },
     "stse": [
-      "\"Island of Stability\" research"
+      "Forskning på «stabilitetens øy»"
     ],
     "uses": [
-      "Research only"
+      "Kun forskning"
     ],
     "hazards": [
-      "Radioactive"
+      "Radioaktiv"
     ]
   },
   "115": {
-    "ions": "No common ions",
+    "ions": "Ingen vanlige ioner",
     "history": {
       "discoveryYear": "2003",
       "discoveredBy": "JINR (Russia) & Vanderbilt/LLNL (USA)",
       "namedBy": "Moscow Region"
     },
     "stse": [
-      "Extreme matter synthesis"
+      "Ekstrem stoffsyntese"
     ],
     "uses": [
-      "Research only"
+      "Kun forskning"
     ],
     "hazards": [
-      "Highly radioactive"
+      "Svært radioaktiv"
     ]
   },
   "116": {
-    "ions": "No common ions",
+    "ions": "Ingen vanlige ioner",
     "history": {
       "discoveryYear": "2000",
       "discoveredBy": "LLNL (USA) & JINR (Russia)",
       "namedBy": "Lawrence Livermore National Laboratory"
     },
     "stse": [
-      "International Science Collaboration"
+      "Internasjonalt vitenskapelig samarbeid"
     ],
     "uses": [
-      "Research only"
+      "Kun forskning"
     ],
     "hazards": [
-      "Highly radioactive"
+      "Svært radioaktiv"
     ]
   },
   "117": {
-    "ions": "No common ions",
+    "ions": "Ingen vanlige ioner",
     "history": {
       "discoveryYear": "2010",
       "discoveredBy": "JINR (Russia), ORNL/Vanderbilt (USA)",
       "namedBy": "State of Tennessee (Oak Ridge Lab)"
     },
     "stse": [
-      "Synthesis required Berkelium target"
+      "Syntesen krevde berkelium som målmateriale"
     ],
     "uses": [
-      "Research only"
+      "Kun forskning"
     ],
     "hazards": [
-      "Highly radioactive"
+      "Svært radioaktiv"
     ]
   },
   "118": {
-    "ions": "No common ions",
+    "ions": "Ingen vanlige ioner",
     "history": {
       "discoveryYear": "2002",
       "discoveredBy": "JINR (Russia) & LLNL (USA)",
       "namedBy": "Yuri Oganessian"
     },
     "stse": [
-      "Relativistic Effects (Predicted to be solid, not gas)"
+      "Relativistiske effekter (forutsagt å være fast stoff, ikke gass)"
     ],
     "uses": [
-      "Research only"
+      "Kun forskning"
     ],
     "hazards": [
-      "Radioactive"
+      "Radioaktiv"
     ]
   }
 }

@@ -7,12 +7,12 @@ export const finallyData = {
     "symbol": "H",
     "name": "Hydrogen",
     "level1_basic": {
-      "type": "Other nonmetal",
+      "type": "Ikke-metall",
       "group": 1,
       "period": "1",
-      "phaseAtSTP": "Gas",
+      "phaseAtSTP": "Gass",
       "valenceElectrons": "1",
-      "commonIons": "H⁺ (Hydrogen ion), H⁻ (Hydride)"
+      "commonIons": "H⁺ (Hydrogenion), H⁻ (Hydrid)"
     },
     "level2_atomic": {
       "mass": {
@@ -71,17 +71,17 @@ export const finallyData = {
         "namedBy": "Antoine Lavoisier"
       },
       "stseContext": [
-        "Energy transition (Fuel Cells)",
-        "Hydrogen as energy carrier",
-        "Heavy Water (D₂O) in CANDU reactors"
+        "Energiomstilling (brenselceller)",
+        "Hydrogen som energibærer",
+        "Tungtvann (D₂O) i CANDU-reaktorer"
       ],
       "commonUses": [
-        "Ammonia Production",
-        "Hydrogenation"
+        "Ammoniakkproduksjon",
+        "Hydrogenering"
       ],
       "hazards": [
-        "Highly flammable",
-        "Explosion risk"
+        "Svært brannfarlig",
+        "Eksplosjonsfare"
       ]
     }
   },
@@ -90,12 +90,12 @@ export const finallyData = {
     "symbol": "He",
     "name": "Helium",
     "level1_basic": {
-      "type": "Noble Gas",
+      "type": "Edelgass",
       "group": 18,
       "period": "1",
-      "phaseAtSTP": "Gas",
+      "phaseAtSTP": "Gass",
       "valenceElectrons": "2",
-      "commonIons": "No common ions",
+      "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "0"
     },
     "level2_atomic": {
@@ -163,14 +163,14 @@ export const finallyData = {
   "3": {
     "id": 3,
     "symbol": "Li",
-    "name": "Lithium",
+    "name": "Litium",
     "level1_basic": {
-      "type": "Alkali Metal",
+      "type": "Alkalimetall",
       "group": 1,
       "period": "2",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "1",
-      "commonIons": "Li⁺ (Lithium)"
+      "commonIons": "Li⁺ (Litium)"
     },
     "level2_atomic": {
       "mass": {
@@ -240,10 +240,10 @@ export const finallyData = {
     "symbol": "Be",
     "name": "Beryllium",
     "level1_basic": {
-      "type": "Alkaline Earth Metal",
+      "type": "Jordalkalimetall",
       "group": 2,
       "period": "2",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "2",
       "commonIons": "Be²⁺ (Beryllium)"
     },
@@ -307,14 +307,14 @@ export const finallyData = {
   "5": {
     "id": 5,
     "symbol": "B",
-    "name": "Boron",
+    "name": "Bor",
     "level1_basic": {
-      "type": "Metalloid",
+      "type": "Halvmetall",
       "group": 13,
       "period": "2",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "3",
-      "commonIons": "No common ions",
+      "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "+3"
     },
     "level2_atomic": {
@@ -387,14 +387,14 @@ export const finallyData = {
   "6": {
     "id": 6,
     "symbol": "C",
-    "name": "Carbon",
+    "name": "Karbon",
     "level1_basic": {
-      "type": "Other nonmetal",
+      "type": "Ikke-metall",
       "group": 14,
       "period": "2",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "4",
-      "commonIons": "No common ions",
+      "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "-4, +4"
     },
     "level2_atomic": {
@@ -481,12 +481,12 @@ export const finallyData = {
     "symbol": "N",
     "name": "Nitrogen",
     "level1_basic": {
-      "type": "Other nonmetal",
+      "type": "Ikke-metall",
       "group": 15,
       "period": "2",
-      "phaseAtSTP": "Gas",
+      "phaseAtSTP": "Gass",
       "valenceElectrons": "5",
-      "commonIons": "N³⁻ (Nitride)"
+      "commonIons": "N³⁻ (Nitrid)"
     },
     "level2_atomic": {
       "mass": {
@@ -559,14 +559,14 @@ export const finallyData = {
   "8": {
     "id": 8,
     "symbol": "O",
-    "name": "Oxygen",
+    "name": "Oksygen",
     "level1_basic": {
-      "type": "Other nonmetal",
+      "type": "Ikke-metall",
       "group": 16,
       "period": "2",
-      "phaseAtSTP": "Gas",
+      "phaseAtSTP": "Gass",
       "valenceElectrons": "6",
-      "commonIons": "O²⁻ (Oxide)"
+      "commonIons": "O²⁻ (Oksid)"
     },
     "level2_atomic": {
       "mass": {
@@ -644,14 +644,14 @@ export const finallyData = {
   "9": {
     "id": 9,
     "symbol": "F",
-    "name": "Fluorine",
+    "name": "Fluor",
     "level1_basic": {
       "type": "Halogen",
       "group": 17,
       "period": "2",
-      "phaseAtSTP": "Gas",
+      "phaseAtSTP": "Gass",
       "valenceElectrons": "7",
-      "commonIons": "F⁻ (Fluoride)"
+      "commonIons": "F⁻ (Fluorid)"
     },
     "level2_atomic": {
       "mass": {
@@ -717,12 +717,12 @@ export const finallyData = {
     "symbol": "Ne",
     "name": "Neon",
     "level1_basic": {
-      "type": "Noble Gas",
+      "type": "Edelgass",
       "group": 18,
       "period": "2",
-      "phaseAtSTP": "Gas",
+      "phaseAtSTP": "Gass",
       "valenceElectrons": "8",
-      "commonIons": "No common ions",
+      "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "0"
     },
     "level2_atomic": {
@@ -795,14 +795,14 @@ export const finallyData = {
   "11": {
     "id": 11,
     "symbol": "Na",
-    "name": "Sodium",
+    "name": "Natrium",
     "level1_basic": {
-      "type": "Alkali Metal",
+      "type": "Alkalimetall",
       "group": 1,
       "period": "3",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "1",
-      "commonIons": "Na⁺ (Sodium)"
+      "commonIons": "Na⁺ (Natrium)"
     },
     "level2_atomic": {
       "mass": {
@@ -866,10 +866,10 @@ export const finallyData = {
     "symbol": "Mg",
     "name": "Magnesium",
     "level1_basic": {
-      "type": "Alkaline Earth Metal",
+      "type": "Jordalkalimetall",
       "group": 2,
       "period": "3",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "2",
       "commonIons": "Mg²⁺ (Magnesium)"
     },
@@ -943,14 +943,14 @@ export const finallyData = {
   "13": {
     "id": 13,
     "symbol": "Al",
-    "name": "Aluminum",
+    "name": "Aluminium",
     "level1_basic": {
-      "type": "Post-transition Metal",
+      "type": "Ettovergangsmetall",
       "group": 13,
       "period": "3",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "3",
-      "commonIons": "Al³⁺ (Aluminum)"
+      "commonIons": "Al³⁺ (Aluminium)"
     },
     "level2_atomic": {
       "mass": {
@@ -1014,14 +1014,14 @@ export const finallyData = {
   "14": {
     "id": 14,
     "symbol": "Si",
-    "name": "Silicon",
+    "name": "Silisium",
     "level1_basic": {
-      "type": "Metalloid",
+      "type": "Halvmetall",
       "group": 14,
       "period": "3",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "4",
-      "commonIons": "No common ions",
+      "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "-4, +4"
     },
     "level2_atomic": {
@@ -1098,14 +1098,14 @@ export const finallyData = {
   "15": {
     "id": 15,
     "symbol": "P",
-    "name": "Phosphorus",
+    "name": "Fosfor",
     "level1_basic": {
-      "type": "Other nonmetal",
+      "type": "Ikke-metall",
       "group": 15,
       "period": "3",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "5",
-      "commonIons": "P³⁻ (Phosphide)"
+      "commonIons": "P³⁻ (Fosfid)"
     },
     "level2_atomic": {
       "mass": {
@@ -1170,14 +1170,14 @@ export const finallyData = {
   "16": {
     "id": 16,
     "symbol": "S",
-    "name": "Sulfur",
+    "name": "Svovel",
     "level1_basic": {
-      "type": "Other nonmetal",
+      "type": "Ikke-metall",
       "group": 16,
       "period": "3",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "6",
-      "commonIons": "S²⁻ (Sulfide)"
+      "commonIons": "S²⁻ (Sulfid)"
     },
     "level2_atomic": {
       "mass": {
@@ -1258,14 +1258,14 @@ export const finallyData = {
   "17": {
     "id": 17,
     "symbol": "Cl",
-    "name": "Chlorine",
+    "name": "Klor",
     "level1_basic": {
       "type": "Halogen",
       "group": 17,
       "period": "3",
-      "phaseAtSTP": "Gas",
+      "phaseAtSTP": "Gass",
       "valenceElectrons": "7",
-      "commonIons": "Cl⁻ (Chloride)"
+      "commonIons": "Cl⁻ (Klorid)"
     },
     "level2_atomic": {
       "mass": {
@@ -1340,12 +1340,12 @@ export const finallyData = {
     "symbol": "Ar",
     "name": "Argon",
     "level1_basic": {
-      "type": "Noble Gas",
+      "type": "Edelgass",
       "group": 18,
       "period": "3",
-      "phaseAtSTP": "Gas",
+      "phaseAtSTP": "Gass",
       "valenceElectrons": "8",
-      "commonIons": "No common ions",
+      "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "0"
     },
     "level2_atomic": {
@@ -1418,14 +1418,14 @@ export const finallyData = {
   "19": {
     "id": 19,
     "symbol": "K",
-    "name": "Potassium",
+    "name": "Kalium",
     "level1_basic": {
-      "type": "Alkali Metal",
+      "type": "Alkalimetall",
       "group": 1,
       "period": "4",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "1",
-      "commonIons": "K⁺ (Potassium)"
+      "commonIons": "K⁺ (Kalium)"
     },
     "level2_atomic": {
       "mass": {
@@ -1498,14 +1498,14 @@ export const finallyData = {
   "20": {
     "id": 20,
     "symbol": "Ca",
-    "name": "Calcium",
+    "name": "Kalsium",
     "level1_basic": {
-      "type": "Alkaline Earth Metal",
+      "type": "Jordalkalimetall",
       "group": 2,
       "period": "4",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "2",
-      "commonIons": "Ca²⁺ (Calcium)"
+      "commonIons": "Ca²⁺ (Kalsium)"
     },
     "level2_atomic": {
       "mass": {
@@ -1587,14 +1587,14 @@ export const finallyData = {
   "21": {
     "id": 21,
     "symbol": "Sc",
-    "name": "Scandium",
+    "name": "Skandium",
     "level1_basic": {
-      "type": "Transition Metal",
+      "type": "Overgangsmetall",
       "group": 3,
       "period": "4",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "Variable (outer s + d)",
-      "commonIons": "Sc³⁺ (Scandium)"
+      "commonIons": "Sc³⁺ (Skandium)"
     },
     "level2_atomic": {
       "mass": {
@@ -1657,14 +1657,14 @@ export const finallyData = {
   "22": {
     "id": 22,
     "symbol": "Ti",
-    "name": "Titanium",
+    "name": "Titan",
     "level1_basic": {
-      "type": "Transition Metal",
+      "type": "Overgangsmetall",
       "group": 4,
       "period": "4",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "Variable (outer s + d)",
-      "commonIons": "Ti³⁺ (Titanium(III)), Ti⁴⁺ (Titanium(IV))"
+      "commonIons": "Ti³⁺ (Titan(III)), Ti⁴⁺ (Titan(IV))"
     },
     "level2_atomic": {
       "mass": {
@@ -1751,10 +1751,10 @@ export const finallyData = {
     "symbol": "V",
     "name": "Vanadium",
     "level1_basic": {
-      "type": "Transition Metal",
+      "type": "Overgangsmetall",
       "group": 5,
       "period": "4",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "Variable (outer s + d)",
       "commonIons": "V²⁺ (Vanadium(II)), V³⁺ (Vanadium(III))"
     },
@@ -1825,14 +1825,14 @@ export const finallyData = {
   "24": {
     "id": 24,
     "symbol": "Cr",
-    "name": "Chromium",
+    "name": "Krom",
     "level1_basic": {
-      "type": "Transition Metal",
+      "type": "Overgangsmetall",
       "group": 6,
       "period": "4",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "Variable (outer s + d)",
-      "commonIons": "Cr²⁺ (Chromium(II)), Cr³⁺ (Chromium(III))"
+      "commonIons": "Cr²⁺ (Krom(II)), Cr³⁺ (Krom(III))"
     },
     "level2_atomic": {
       "mass": {
@@ -1918,14 +1918,14 @@ export const finallyData = {
   "25": {
     "id": 25,
     "symbol": "Mn",
-    "name": "Manganese",
+    "name": "Mangan",
     "level1_basic": {
-      "type": "Transition Metal",
+      "type": "Overgangsmetall",
       "group": 7,
       "period": "4",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "Variable (outer s + d)",
-      "commonIons": "Mn²⁺ (Manganese(II)), Mn³⁺ (Manganese(III))"
+      "commonIons": "Mn²⁺ (Mangan(II)), Mn³⁺ (Mangan(III))"
     },
     "level2_atomic": {
       "mass": {
@@ -1994,14 +1994,14 @@ export const finallyData = {
   "26": {
     "id": 26,
     "symbol": "Fe",
-    "name": "Iron",
+    "name": "Jern",
     "level1_basic": {
-      "type": "Transition Metal",
+      "type": "Overgangsmetall",
       "group": 8,
       "period": "4",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "Variable (outer s + d)",
-      "commonIons": "Fe²⁺ (Iron(II)), Fe³⁺ (Iron(III))"
+      "commonIons": "Fe²⁺ (Jern(II)), Fe³⁺ (Jern(III))"
     },
     "level2_atomic": {
       "mass": {
@@ -2082,14 +2082,14 @@ export const finallyData = {
   "27": {
     "id": 27,
     "symbol": "Co",
-    "name": "Cobalt",
+    "name": "Kobolt",
     "level1_basic": {
-      "type": "Transition Metal",
+      "type": "Overgangsmetall",
       "group": 9,
       "period": "4",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "Variable (outer s + d)",
-      "commonIons": "Co²⁺ (Cobalt(II)), Co³⁺ (Cobalt(III))"
+      "commonIons": "Co²⁺ (Kobolt(II)), Co³⁺ (Kobolt(III))"
     },
     "level2_atomic": {
       "mass": {
@@ -2157,14 +2157,14 @@ export const finallyData = {
   "28": {
     "id": 28,
     "symbol": "Ni",
-    "name": "Nickel",
+    "name": "Nikkel",
     "level1_basic": {
-      "type": "Transition Metal",
+      "type": "Overgangsmetall",
       "group": 10,
       "period": "4",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "Variable (outer s + d)",
-      "commonIons": "Ni²⁺ (Nickel(II)), Ni³⁺ (Nickel(III))"
+      "commonIons": "Ni²⁺ (Nikkel(II)), Ni³⁺ (Nikkel(III))"
     },
     "level2_atomic": {
       "mass": {
@@ -2251,14 +2251,14 @@ export const finallyData = {
   "29": {
     "id": 29,
     "symbol": "Cu",
-    "name": "Copper",
+    "name": "Kopper",
     "level1_basic": {
-      "type": "Transition Metal",
+      "type": "Overgangsmetall",
       "group": 11,
       "period": "4",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "Variable (outer s + d)",
-      "commonIons": "Cu⁺ (Copper(I)), Cu²⁺ (Copper(II))"
+      "commonIons": "Cu⁺ (Kopper(I)), Cu²⁺ (Kopper(II))"
     },
     "level2_atomic": {
       "mass": {
@@ -2329,14 +2329,14 @@ export const finallyData = {
   "30": {
     "id": 30,
     "symbol": "Zn",
-    "name": "Zinc",
+    "name": "Sink",
     "level1_basic": {
-      "type": "Transition Metal",
+      "type": "Overgangsmetall",
       "group": 12,
       "period": "4",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "2 (d-subshell is full)",
-      "commonIons": "Zn²⁺ (Zinc)"
+      "commonIons": "Zn²⁺ (Sink)"
     },
     "level2_atomic": {
       "mass": {
@@ -2422,10 +2422,10 @@ export const finallyData = {
     "symbol": "Ga",
     "name": "Gallium",
     "level1_basic": {
-      "type": "Post-transition Metal",
+      "type": "Ettovergangsmetall",
       "group": 13,
       "period": "4",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "3",
       "commonIons": "Ga³⁺ (Gallium)"
     },
@@ -2499,12 +2499,12 @@ export const finallyData = {
     "symbol": "Ge",
     "name": "Germanium",
     "level1_basic": {
-      "type": "Metalloid",
+      "type": "Halvmetall",
       "group": 14,
       "period": "4",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "4",
-      "commonIons": "No common ions",
+      "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "+4, +2"
     },
     "level2_atomic": {
@@ -2585,14 +2585,14 @@ export const finallyData = {
   "33": {
     "id": 33,
     "symbol": "As",
-    "name": "Arsenic",
+    "name": "Arsen",
     "level1_basic": {
-      "type": "Metalloid",
+      "type": "Halvmetall",
       "group": 15,
       "period": "4",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "5",
-      "commonIons": "No common ions",
+      "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "-3, +3, +5"
     },
     "level2_atomic": {
@@ -2660,14 +2660,14 @@ export const finallyData = {
   "34": {
     "id": 34,
     "symbol": "Se",
-    "name": "Selenium",
+    "name": "Selen",
     "level1_basic": {
-      "type": "Other nonmetal",
+      "type": "Ikke-metall",
       "group": 16,
       "period": "4",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "6",
-      "commonIons": "No common ions",
+      "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "-2, +4, +6"
     },
     "level2_atomic": {
@@ -2760,14 +2760,14 @@ export const finallyData = {
   "35": {
     "id": 35,
     "symbol": "Br",
-    "name": "Bromine",
+    "name": "Brom",
     "level1_basic": {
       "type": "Halogen",
       "group": 17,
       "period": "4",
-      "phaseAtSTP": "Liquid",
+      "phaseAtSTP": "Væske",
       "valenceElectrons": "7",
-      "commonIons": "Br⁻ (Bromide)"
+      "commonIons": "Br⁻ (Bromid)"
     },
     "level2_atomic": {
       "mass": {
@@ -2842,12 +2842,12 @@ export const finallyData = {
     "symbol": "Kr",
     "name": "Krypton",
     "level1_basic": {
-      "type": "Noble Gas",
+      "type": "Edelgass",
       "group": 18,
       "period": "4",
-      "phaseAtSTP": "Gas",
+      "phaseAtSTP": "Gass",
       "valenceElectrons": "8",
-      "commonIons": "No common ions",
+      "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "0"
     },
     "level2_atomic": {
@@ -2939,10 +2939,10 @@ export const finallyData = {
     "symbol": "Rb",
     "name": "Rubidium",
     "level1_basic": {
-      "type": "Alkali Metal",
+      "type": "Alkalimetall",
       "group": 1,
       "period": "5",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "1",
       "commonIons": "Rb⁺ (Rubidium)"
     },
@@ -3013,10 +3013,10 @@ export const finallyData = {
     "symbol": "Sr",
     "name": "Strontium",
     "level1_basic": {
-      "type": "Alkaline Earth Metal",
+      "type": "Jordalkalimetall",
       "group": 2,
       "period": "5",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "2",
       "commonIons": "Sr²⁺ (Strontium)"
     },
@@ -3097,10 +3097,10 @@ export const finallyData = {
     "symbol": "Y",
     "name": "Yttrium",
     "level1_basic": {
-      "type": "Transition Metal",
+      "type": "Overgangsmetall",
       "group": 3,
       "period": "5",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "Variable (outer s + d)",
       "commonIons": "Y³⁺ (Yttrium)"
     },
@@ -3168,14 +3168,14 @@ export const finallyData = {
   "40": {
     "id": 40,
     "symbol": "Zr",
-    "name": "Zirconium",
+    "name": "Zirkonium",
     "level1_basic": {
-      "type": "Transition Metal",
+      "type": "Overgangsmetall",
       "group": 4,
       "period": "5",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "Variable (outer s + d)",
-      "commonIons": "No common ions",
+      "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "+4"
     },
     "level2_atomic": {
@@ -3257,14 +3257,14 @@ export const finallyData = {
   "41": {
     "id": 41,
     "symbol": "Nb",
-    "name": "Niobium",
+    "name": "Niob",
     "level1_basic": {
-      "type": "Transition Metal",
+      "type": "Overgangsmetall",
       "group": 5,
       "period": "5",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "Variable (outer s + d)",
-      "commonIons": "No common ions",
+      "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "+5"
     },
     "level2_atomic": {
@@ -3331,14 +3331,14 @@ export const finallyData = {
   "42": {
     "id": 42,
     "symbol": "Mo",
-    "name": "Molybdenum",
+    "name": "Molybden",
     "level1_basic": {
-      "type": "Transition Metal",
+      "type": "Overgangsmetall",
       "group": 6,
       "period": "5",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "Variable (outer s + d)",
-      "commonIons": "No common ions",
+      "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "+6"
     },
     "level2_atomic": {
@@ -3436,14 +3436,14 @@ export const finallyData = {
   "43": {
     "id": 43,
     "symbol": "Tc",
-    "name": "Technetium",
+    "name": "Teknetium",
     "level1_basic": {
-      "type": "Transition Metal",
+      "type": "Overgangsmetall",
       "group": 7,
       "period": "5",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "Variable (outer s + d)",
-      "commonIons": "No common ions",
+      "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "+7"
     },
     "level2_atomic": {
@@ -3519,14 +3519,14 @@ export const finallyData = {
   "44": {
     "id": 44,
     "symbol": "Ru",
-    "name": "Ruthenium",
+    "name": "Rutenium",
     "level1_basic": {
-      "type": "Transition Metal",
+      "type": "Overgangsmetall",
       "group": 8,
       "period": "5",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "Variable (outer s + d)",
-      "commonIons": "No common ions",
+      "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "+3, +4"
     },
     "level2_atomic": {
@@ -3625,14 +3625,14 @@ export const finallyData = {
   "45": {
     "id": 45,
     "symbol": "Rh",
-    "name": "Rhodium",
+    "name": "Rodium",
     "level1_basic": {
-      "type": "Transition Metal",
+      "type": "Overgangsmetall",
       "group": 9,
       "period": "5",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "Variable (outer s + d)",
-      "commonIons": "No common ions",
+      "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "+3"
     },
     "level2_atomic": {
@@ -3702,12 +3702,12 @@ export const finallyData = {
     "symbol": "Pd",
     "name": "Palladium",
     "level1_basic": {
-      "type": "Transition Metal",
+      "type": "Overgangsmetall",
       "group": 10,
       "period": "5",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "Variable (outer d only here)",
-      "commonIons": "No common ions",
+      "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "+2"
     },
     "level2_atomic": {
@@ -3802,14 +3802,14 @@ export const finallyData = {
   "47": {
     "id": 47,
     "symbol": "Ag",
-    "name": "Silver",
+    "name": "Sølv",
     "level1_basic": {
-      "type": "Transition Metal",
+      "type": "Overgangsmetall",
       "group": 11,
       "period": "5",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "Variable (outer s + d)",
-      "commonIons": "Ag⁺ (Silver)"
+      "commonIons": "Ag⁺ (Sølv)"
     },
     "level2_atomic": {
       "mass": {
@@ -3881,14 +3881,14 @@ export const finallyData = {
   "48": {
     "id": 48,
     "symbol": "Cd",
-    "name": "Cadmium",
+    "name": "Kadmium",
     "level1_basic": {
-      "type": "Transition Metal",
+      "type": "Overgangsmetall",
       "group": 12,
       "period": "5",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "2 (d-subshell is full)",
-      "commonIons": "Cd²⁺ (Cadmium)"
+      "commonIons": "Cd²⁺ (Kadmium)"
     },
     "level2_atomic": {
       "mass": {
@@ -3981,10 +3981,10 @@ export const finallyData = {
     "symbol": "In",
     "name": "Indium",
     "level1_basic": {
-      "type": "Post-transition Metal",
+      "type": "Ettovergangsmetall",
       "group": 13,
       "period": "5",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "3",
       "commonIons": "In³⁺ (Indium)"
     },
@@ -4056,14 +4056,14 @@ export const finallyData = {
   "50": {
     "id": 50,
     "symbol": "Sn",
-    "name": "Tin",
+    "name": "Tinn",
     "level1_basic": {
-      "type": "Post-transition Metal",
+      "type": "Ettovergangsmetall",
       "group": 14,
       "period": "5",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "4",
-      "commonIons": "Sn²⁺ (Tin(II)), Sn⁴⁺ (Tin(IV))"
+      "commonIons": "Sn²⁺ (Tinn(II)), Sn⁴⁺ (Tinn(IV))"
     },
     "level2_atomic": {
       "mass": {
@@ -4174,14 +4174,14 @@ export const finallyData = {
   "51": {
     "id": 51,
     "symbol": "Sb",
-    "name": "Antimony",
+    "name": "Antimon",
     "level1_basic": {
-      "type": "Metalloid",
+      "type": "Halvmetall",
       "group": 15,
       "period": "5",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "5",
-      "commonIons": "Sb³⁻ (Antimonide), Sb³⁺ (Antimony(III))"
+      "commonIons": "Sb³⁻ (Antimonid), Sb³⁺ (Antimon(III))"
     },
     "level2_atomic": {
       "mass": {
@@ -4253,14 +4253,14 @@ export const finallyData = {
   "52": {
     "id": 52,
     "symbol": "Te",
-    "name": "Tellurium",
+    "name": "Tellur",
     "level1_basic": {
-      "type": "Metalloid",
+      "type": "Halvmetall",
       "group": 16,
       "period": "5",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "6",
-      "commonIons": "Te²⁻ (Telluride)"
+      "commonIons": "Te²⁻ (Tellurid)"
     },
     "level2_atomic": {
       "mass": {
@@ -4342,14 +4342,14 @@ export const finallyData = {
   "53": {
     "id": 53,
     "symbol": "I",
-    "name": "Iodine",
+    "name": "Jod",
     "level1_basic": {
       "type": "Halogen",
       "group": 17,
       "period": "5",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "7",
-      "commonIons": "I⁻ (Iodide)"
+      "commonIons": "I⁻ (Jodid)"
     },
     "level2_atomic": {
       "mass": {
@@ -4419,12 +4419,12 @@ export const finallyData = {
     "symbol": "Xe",
     "name": "Xenon",
     "level1_basic": {
-      "type": "Noble Gas",
+      "type": "Edelgass",
       "group": 18,
       "period": "5",
-      "phaseAtSTP": "Gas",
+      "phaseAtSTP": "Gass",
       "valenceElectrons": "8",
-      "commonIons": "No common ions",
+      "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "0"
     },
     "level2_atomic": {
@@ -4535,10 +4535,10 @@ export const finallyData = {
     "symbol": "Cs",
     "name": "Cesium",
     "level1_basic": {
-      "type": "Alkali Metal",
+      "type": "Alkalimetall",
       "group": 1,
       "period": "6",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "1",
       "commonIons": "Cs⁺ (Cesium)"
     },
@@ -4603,10 +4603,10 @@ export const finallyData = {
     "symbol": "Ba",
     "name": "Barium",
     "level1_basic": {
-      "type": "Alkaline Earth Metal",
+      "type": "Jordalkalimetall",
       "group": 2,
       "period": "6",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "2",
       "commonIons": "Ba²⁺ (Barium)"
     },
@@ -4691,14 +4691,14 @@ export const finallyData = {
   "57": {
     "id": 57,
     "symbol": "La",
-    "name": "Lanthanum",
+    "name": "Lantan",
     "level1_basic": {
-      "type": "Lanthanide",
+      "type": "Lantanoid",
       "group": null,
       "period": "6",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "Variable (outer s + d)",
-      "commonIons": "La³⁺ (Lanthanum)",
+      "commonIons": "La³⁺ (Lantan)",
       "block": "f",
       "series": "Lanthanide"
     },
@@ -4778,10 +4778,10 @@ export const finallyData = {
     "symbol": "Ce",
     "name": "Cerium",
     "level1_basic": {
-      "type": "Lanthanide",
+      "type": "Lantanoid",
       "group": null,
       "period": "6",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "Variable (outer s + f)",
       "commonIons": "Ce³⁺ (Cerium(III)), Ce⁴⁺ (Cerium(IV))",
       "block": "f",
@@ -4873,14 +4873,14 @@ export const finallyData = {
   "59": {
     "id": 59,
     "symbol": "Pr",
-    "name": "Praseodymium",
+    "name": "Praseodym",
     "level1_basic": {
-      "type": "Lanthanide",
+      "type": "Lantanoid",
       "group": null,
       "period": "6",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "Variable (outer s + f)",
-      "commonIons": "Pr³⁺ (Praseodymium(III))",
+      "commonIons": "Pr³⁺ (Praseodym(III))",
       "block": "f",
       "series": "Lanthanide"
     },
@@ -4954,14 +4954,14 @@ export const finallyData = {
   "60": {
     "id": 60,
     "symbol": "Nd",
-    "name": "Neodymium",
+    "name": "Neodym",
     "level1_basic": {
-      "type": "Lanthanide",
+      "type": "Lantanoid",
       "group": null,
       "period": "6",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "Variable (outer s + f)",
-      "commonIons": "Nd³⁺ (Neodymium(III))",
+      "commonIons": "Nd³⁺ (Neodym(III))",
       "block": "f",
       "series": "Lanthanide"
     },
@@ -5059,14 +5059,14 @@ export const finallyData = {
   "61": {
     "id": 61,
     "symbol": "Pm",
-    "name": "Promethium",
+    "name": "Prometium",
     "level1_basic": {
-      "type": "Lanthanide",
+      "type": "Lantanoid",
       "group": null,
       "period": "6",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "Variable (outer s + f)",
-      "commonIons": "Pm³⁺ (Promethium(III))",
+      "commonIons": "Pm³⁺ (Prometium(III))",
       "block": "f",
       "series": "Lanthanide"
     },
@@ -5145,10 +5145,10 @@ export const finallyData = {
     "symbol": "Sm",
     "name": "Samarium",
     "level1_basic": {
-      "type": "Lanthanide",
+      "type": "Lantanoid",
       "group": null,
       "period": "6",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "Variable (outer s + f)",
       "commonIons": "Sm²⁺ (Samarium(II)), Sm³⁺ (Samarium(III))",
       "block": "f",
@@ -5248,10 +5248,10 @@ export const finallyData = {
     "symbol": "Eu",
     "name": "Europium",
     "level1_basic": {
-      "type": "Lanthanide",
+      "type": "Lantanoid",
       "group": null,
       "period": "6",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "Variable (outer s + f)",
       "commonIons": "Eu²⁺ (Europium(II)), Eu³⁺ (Europium(III))",
       "block": "f",
@@ -5331,10 +5331,10 @@ export const finallyData = {
     "symbol": "Gd",
     "name": "Gadolinium",
     "level1_basic": {
-      "type": "Lanthanide",
+      "type": "Lantanoid",
       "group": null,
       "period": "6",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "Variable (outer s + d + f)",
       "commonIons": "Gd³⁺ (Gadolinium(III))",
       "block": "f",
@@ -5437,10 +5437,10 @@ export const finallyData = {
     "symbol": "Tb",
     "name": "Terbium",
     "level1_basic": {
-      "type": "Lanthanide",
+      "type": "Lantanoid",
       "group": null,
       "period": "6",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "Variable (outer s + f)",
       "commonIons": "Tb³⁺ (Terbium(III))",
       "block": "f",
@@ -5516,10 +5516,10 @@ export const finallyData = {
     "symbol": "Dy",
     "name": "Dysprosium",
     "level1_basic": {
-      "type": "Lanthanide",
+      "type": "Lantanoid",
       "group": null,
       "period": "6",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "Variable (outer s + f)",
       "commonIons": "Dy³⁺ (Dysprosium(III))",
       "block": "f",
@@ -5625,10 +5625,10 @@ export const finallyData = {
     "symbol": "Ho",
     "name": "Holmium",
     "level1_basic": {
-      "type": "Lanthanide",
+      "type": "Lantanoid",
       "group": null,
       "period": "6",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "Variable (outer s + f)",
       "commonIons": "Ho³⁺ (Holmium(III))",
       "block": "f",
@@ -5703,10 +5703,10 @@ export const finallyData = {
     "symbol": "Er",
     "name": "Erbium",
     "level1_basic": {
-      "type": "Lanthanide",
+      "type": "Lantanoid",
       "group": null,
       "period": "6",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "Variable (outer s + f)",
       "commonIons": "Er³⁺ (Erbium(III))",
       "block": "f",
@@ -5807,10 +5807,10 @@ export const finallyData = {
     "symbol": "Tm",
     "name": "Thulium",
     "level1_basic": {
-      "type": "Lanthanide",
+      "type": "Lantanoid",
       "group": null,
       "period": "6",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "Variable (outer s + f)",
       "commonIons": "Tm³⁺ (Thulium(III))",
       "block": "f",
@@ -5886,10 +5886,10 @@ export const finallyData = {
     "symbol": "Yb",
     "name": "Ytterbium",
     "level1_basic": {
-      "type": "Lanthanide",
+      "type": "Lantanoid",
       "group": null,
       "period": "6",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "Variable (outer s + f)",
       "commonIons": "Yb²⁺ (Ytterbium(II)), Yb³⁺ (Ytterbium(III))",
       "block": "f",
@@ -5994,10 +5994,10 @@ export const finallyData = {
     "symbol": "Lu",
     "name": "Lutetium",
     "level1_basic": {
-      "type": "Lanthanide",
+      "type": "Lantanoid",
       "group": null,
       "period": "6",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "Variable (outer s + d)",
       "commonIons": "Lu³⁺ (Lutetium)",
       "block": "f",
@@ -6079,12 +6079,12 @@ export const finallyData = {
     "symbol": "Hf",
     "name": "Hafnium",
     "level1_basic": {
-      "type": "Transition Metal",
+      "type": "Overgangsmetall",
       "group": 4,
       "period": "6",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "Variable (outer s + d)",
-      "commonIons": "No common ions",
+      "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "+4"
     },
     "level2_atomic": {
@@ -6170,14 +6170,14 @@ export const finallyData = {
   "73": {
     "id": 73,
     "symbol": "Ta",
-    "name": "Tantalum",
+    "name": "Tantal",
     "level1_basic": {
-      "type": "Transition Metal",
+      "type": "Overgangsmetall",
       "group": 5,
       "period": "6",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "Variable (outer s + d)",
-      "commonIons": "No common ions",
+      "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "+5"
     },
     "level2_atomic": {
@@ -6250,14 +6250,14 @@ export const finallyData = {
   "74": {
     "id": 74,
     "symbol": "W",
-    "name": "Tungsten",
+    "name": "Wolfram",
     "level1_basic": {
-      "type": "Transition Metal",
+      "type": "Overgangsmetall",
       "group": 6,
       "period": "6",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "Variable (outer s + d)",
-      "commonIons": "No common ions",
+      "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "+6, +5, +4"
     },
     "level2_atomic": {
@@ -6350,12 +6350,12 @@ export const finallyData = {
     "symbol": "Re",
     "name": "Rhenium",
     "level1_basic": {
-      "type": "Transition Metal",
+      "type": "Overgangsmetall",
       "group": 7,
       "period": "6",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "Variable (outer s + d)",
-      "commonIons": "No common ions",
+      "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "+7"
     },
     "level2_atomic": {
@@ -6430,12 +6430,12 @@ export const finallyData = {
     "symbol": "Os",
     "name": "Osmium",
     "level1_basic": {
-      "type": "Transition Metal",
+      "type": "Overgangsmetall",
       "group": 8,
       "period": "6",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "Variable (outer s + d)",
-      "commonIons": "No common ions",
+      "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "+4, +8"
     },
     "level2_atomic": {
@@ -6530,12 +6530,12 @@ export const finallyData = {
     "symbol": "Ir",
     "name": "Iridium",
     "level1_basic": {
-      "type": "Transition Metal",
+      "type": "Overgangsmetall",
       "group": 9,
       "period": "6",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "Variable (outer s + d)",
-      "commonIons": "No common ions",
+      "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "+3, +4"
     },
     "level2_atomic": {
@@ -6609,14 +6609,14 @@ export const finallyData = {
   "78": {
     "id": 78,
     "symbol": "Pt",
-    "name": "Platinum",
+    "name": "Platina",
     "level1_basic": {
-      "type": "Transition Metal",
+      "type": "Overgangsmetall",
       "group": 10,
       "period": "6",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "Variable (outer s + d)",
-      "commonIons": "No common ions",
+      "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "+2, +4"
     },
     "level2_atomic": {
@@ -6712,14 +6712,14 @@ export const finallyData = {
   "79": {
     "id": 79,
     "symbol": "Au",
-    "name": "Gold",
+    "name": "Gull",
     "level1_basic": {
-      "type": "Transition Metal",
+      "type": "Overgangsmetall",
       "group": 11,
       "period": "6",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "Variable (outer s + d)",
-      "commonIons": "Au⁺ (Gold(I)), Au³⁺ (Gold(III))"
+      "commonIons": "Au⁺ (Gull(I)), Au³⁺ (Gull(III))"
     },
     "level2_atomic": {
       "mass": {
@@ -6785,14 +6785,14 @@ export const finallyData = {
   "80": {
     "id": 80,
     "symbol": "Hg",
-    "name": "Mercury",
+    "name": "Kvikksølv",
     "level1_basic": {
-      "type": "Transition Metal",
+      "type": "Overgangsmetall",
       "group": 12,
       "period": "6",
-      "phaseAtSTP": "Liquid",
+      "phaseAtSTP": "Væske",
       "valenceElectrons": "2",
-      "commonIons": "Hg₂²⁺ (Mercury(I)), Hg²⁺ (Mercury(II))"
+      "commonIons": "Hg₂²⁺ (Kvikksølv(I)), Hg²⁺ (Kvikksølv(II))"
     },
     "level2_atomic": {
       "mass": {
@@ -6887,10 +6887,10 @@ export const finallyData = {
     "symbol": "Tl",
     "name": "Thallium",
     "level1_basic": {
-      "type": "Post-transition Metal",
+      "type": "Ettovergangsmetall",
       "group": 13,
       "period": "6",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "3 (acts like 1)",
       "commonIons": "Tl⁺ (Thallium(I)), Tl³⁺ (Thallium(III))"
     },
@@ -6960,14 +6960,14 @@ export const finallyData = {
   "82": {
     "id": 82,
     "symbol": "Pb",
-    "name": "Lead",
+    "name": "Bly",
     "level1_basic": {
-      "type": "Post-transition Metal",
+      "type": "Ettovergangsmetall",
       "group": 14,
       "period": "6",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "4",
-      "commonIons": "Pb²⁺ (Lead(II)), Pb⁴⁺ (Lead(IV))"
+      "commonIons": "Pb²⁺ (Bly(II)), Pb⁴⁺ (Bly(IV))"
     },
     "level2_atomic": {
       "mass": {
@@ -7046,14 +7046,14 @@ export const finallyData = {
   "83": {
     "id": 83,
     "symbol": "Bi",
-    "name": "Bismuth",
+    "name": "Vismut",
     "level1_basic": {
-      "type": "Post-transition Metal",
+      "type": "Ettovergangsmetall",
       "group": 15,
       "period": "6",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "5",
-      "commonIons": "Bi³⁺ (Bismuth(III))"
+      "commonIons": "Bi³⁺ (Vismut(III))"
     },
     "level2_atomic": {
       "mass": {
@@ -7118,10 +7118,10 @@ export const finallyData = {
     "symbol": "Po",
     "name": "Polonium",
     "level1_basic": {
-      "type": "Post-transition Metal",
+      "type": "Ettovergangsmetall",
       "group": 16,
       "period": "6",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "6",
       "commonIons": "Po²⁺ (Polonium(II)), Po⁴⁺ (Polonium(IV))"
     },
@@ -7194,14 +7194,14 @@ export const finallyData = {
   "85": {
     "id": 85,
     "symbol": "At",
-    "name": "Astatine",
+    "name": "Astat",
     "level1_basic": {
       "type": "Halogen",
       "group": 17,
       "period": "6",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "7",
-      "commonIons": "At⁻ (Astatide, predicted)"
+      "commonIons": "At⁻ (Astatid, antatt)"
     },
     "level2_atomic": {
       "mass": {
@@ -7276,12 +7276,12 @@ export const finallyData = {
     "symbol": "Rn",
     "name": "Radon",
     "level1_basic": {
-      "type": "Noble Gas",
+      "type": "Edelgass",
       "group": 18,
       "period": "6",
-      "phaseAtSTP": "Gas",
+      "phaseAtSTP": "Gass",
       "valenceElectrons": "8",
-      "commonIons": "No common ions",
+      "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "0"
     },
     "level2_atomic": {
@@ -7358,10 +7358,10 @@ export const finallyData = {
     "symbol": "Fr",
     "name": "Francium",
     "level1_basic": {
-      "type": "Alkali Metal",
+      "type": "Alkalimetall",
       "group": 1,
       "period": "7",
-      "phaseAtSTP": "Liquid (predicted)",
+      "phaseAtSTP": "Væske (antatt)",
       "valenceElectrons": "1",
       "commonIons": "Fr⁺ (Francium)"
     },
@@ -7427,10 +7427,10 @@ export const finallyData = {
     "symbol": "Ra",
     "name": "Radium",
     "level1_basic": {
-      "type": "Alkaline Earth Metal",
+      "type": "Jordalkalimetall",
       "group": 2,
       "period": "7",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "2",
       "commonIons": "Ra²⁺ (Radium)"
     },
@@ -7508,14 +7508,14 @@ export const finallyData = {
   "89": {
     "id": 89,
     "symbol": "Ac",
-    "name": "Actinium",
+    "name": "Aktinium",
     "level1_basic": {
-      "type": "Actinide",
+      "type": "Aktinoid",
       "group": null,
       "period": "7",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "Variable (outer s + d)",
-      "commonIons": "Ac³⁺ (Actinium)",
+      "commonIons": "Ac³⁺ (Aktinium)",
       "block": "f",
       "series": "Actinide"
     },
@@ -7587,10 +7587,10 @@ export const finallyData = {
     "symbol": "Th",
     "name": "Thorium",
     "level1_basic": {
-      "type": "Actinide",
+      "type": "Aktinoid",
       "group": null,
       "period": "7",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "Variable (outer s + d + f)",
       "commonIons": "Th⁴⁺ (Thorium(IV))",
       "block": "f",
@@ -7665,14 +7665,14 @@ export const finallyData = {
   "91": {
     "id": 91,
     "symbol": "Pa",
-    "name": "Protactinium",
+    "name": "Protaktinium",
     "level1_basic": {
-      "type": "Actinide",
+      "type": "Aktinoid",
       "group": null,
       "period": "7",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "Variable (outer s + d + f)",
-      "commonIons": "Pa⁴⁺ (Protactinium(IV))",
+      "commonIons": "Pa⁴⁺ (Protaktinium(IV))",
       "block": "f",
       "series": "Actinide"
     },
@@ -7743,14 +7743,14 @@ export const finallyData = {
   "92": {
     "id": 92,
     "symbol": "U",
-    "name": "Uranium",
+    "name": "Uran",
     "level1_basic": {
-      "type": "Actinide",
+      "type": "Aktinoid",
       "group": null,
       "period": "7",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "Variable (outer s + d + f)",
-      "commonIons": "U³⁺ (Uranium(III)), U⁴⁺ (Uranium(IV))",
+      "commonIons": "U³⁺ (Uran(III)), U⁴⁺ (Uran(IV))",
       "block": "f",
       "series": "Actinide"
     },
@@ -7832,12 +7832,12 @@ export const finallyData = {
     "symbol": "Np",
     "name": "Neptunium",
     "level1_basic": {
-      "type": "Actinide",
+      "type": "Aktinoid",
       "group": null,
       "period": "7",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "Variable (outer s + d + f)",
-      "commonIons": "No common ions",
+      "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "+5",
       "block": "f",
       "series": "Actinide"
@@ -7914,12 +7914,12 @@ export const finallyData = {
     "symbol": "Pu",
     "name": "Plutonium",
     "level1_basic": {
-      "type": "Actinide",
+      "type": "Aktinoid",
       "group": null,
       "period": "7",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "Variable (outer s + f)",
-      "commonIons": "No common ions",
+      "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "+4",
       "block": "f",
       "series": "Actinide"
@@ -8004,12 +8004,12 @@ export const finallyData = {
     "symbol": "Am",
     "name": "Americium",
     "level1_basic": {
-      "type": "Actinide",
+      "type": "Aktinoid",
       "group": null,
       "period": "7",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "Variable (outer s + f)",
-      "commonIons": "No common ions",
+      "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "+3",
       "block": "f",
       "series": "Actinide"
@@ -8092,12 +8092,12 @@ export const finallyData = {
     "symbol": "Cm",
     "name": "Curium",
     "level1_basic": {
-      "type": "Actinide",
+      "type": "Aktinoid",
       "group": null,
       "period": "7",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "Variable (outer s + d + f)",
-      "commonIons": "No common ions",
+      "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "+3",
       "block": "f",
       "series": "Actinide"
@@ -8172,12 +8172,12 @@ export const finallyData = {
     "symbol": "Bk",
     "name": "Berkelium",
     "level1_basic": {
-      "type": "Actinide",
+      "type": "Aktinoid",
       "group": null,
       "period": "7",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "Variable (outer s + f)",
-      "commonIons": "No common ions",
+      "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "+3",
       "block": "f",
       "series": "Actinide"
@@ -8252,12 +8252,12 @@ export const finallyData = {
     "symbol": "Cf",
     "name": "Californium",
     "level1_basic": {
-      "type": "Actinide",
+      "type": "Aktinoid",
       "group": null,
       "period": "7",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "Variable (outer s + f)",
-      "commonIons": "No common ions",
+      "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "+3",
       "block": "f",
       "series": "Actinide"
@@ -8333,12 +8333,12 @@ export const finallyData = {
     "symbol": "Es",
     "name": "Einsteinium",
     "level1_basic": {
-      "type": "Actinide",
+      "type": "Aktinoid",
       "group": null,
       "period": "7",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "Variable (outer s + f)",
-      "commonIons": "No common ions",
+      "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "+3",
       "block": "f",
       "series": "Actinide"
@@ -8412,12 +8412,12 @@ export const finallyData = {
     "symbol": "Fm",
     "name": "Fermium",
     "level1_basic": {
-      "type": "Actinide",
+      "type": "Aktinoid",
       "group": null,
       "period": "7",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "Variable (outer s + f)",
-      "commonIons": "No common ions",
+      "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "+3",
       "block": "f",
       "series": "Actinide"
@@ -8491,12 +8491,12 @@ export const finallyData = {
     "symbol": "Md",
     "name": "Mendelevium",
     "level1_basic": {
-      "type": "Actinide",
+      "type": "Aktinoid",
       "group": null,
       "period": "7",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "Variable (outer s + f)",
-      "commonIons": "No common ions",
+      "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "+3",
       "block": "f",
       "series": "Actinide"
@@ -8570,12 +8570,12 @@ export const finallyData = {
     "symbol": "No",
     "name": "Nobelium",
     "level1_basic": {
-      "type": "Actinide",
+      "type": "Aktinoid",
       "group": null,
       "period": "7",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "Variable (outer s + f)",
-      "commonIons": "No common ions",
+      "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "+2",
       "block": "f",
       "series": "Actinide"
@@ -8649,12 +8649,12 @@ export const finallyData = {
     "symbol": "Lr",
     "name": "Lawrencium",
     "level1_basic": {
-      "type": "Actinide",
+      "type": "Aktinoid",
       "group": null,
       "period": "7",
-      "phaseAtSTP": "Solid",
+      "phaseAtSTP": "Fast stoff",
       "valenceElectrons": "3",
-      "commonIons": "No common ions",
+      "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "+3",
       "block": "f",
       "series": "Actinide"
@@ -8727,12 +8727,12 @@ export const finallyData = {
     "symbol": "Rf",
     "name": "Rutherfordium",
     "level1_basic": {
-      "type": "Transition Metal",
+      "type": "Overgangsmetall",
       "group": 4,
       "period": "7",
-      "phaseAtSTP": "Unknown",
+      "phaseAtSTP": "Ukjent",
       "valenceElectrons": "Variable (outer s + d)",
-      "commonIons": "No common ions",
+      "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "+4"
     },
     "level2_atomic": {
@@ -8798,12 +8798,12 @@ export const finallyData = {
     "symbol": "Db",
     "name": "Dubnium",
     "level1_basic": {
-      "type": "Transition Metal",
+      "type": "Overgangsmetall",
       "group": 5,
       "period": "7",
-      "phaseAtSTP": "Unknown",
+      "phaseAtSTP": "Ukjent",
       "valenceElectrons": "Variable (outer s + d)",
-      "commonIons": "No common ions",
+      "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "+5"
     },
     "level2_atomic": {
@@ -8869,12 +8869,12 @@ export const finallyData = {
     "symbol": "Sg",
     "name": "Seaborgium",
     "level1_basic": {
-      "type": "Transition Metal",
+      "type": "Overgangsmetall",
       "group": 6,
       "period": "7",
-      "phaseAtSTP": "Unknown",
+      "phaseAtSTP": "Ukjent",
       "valenceElectrons": "Variable (outer s + d)",
-      "commonIons": "No common ions",
+      "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "+6"
     },
     "level2_atomic": {
@@ -8940,12 +8940,12 @@ export const finallyData = {
     "symbol": "Bh",
     "name": "Bohrium",
     "level1_basic": {
-      "type": "Transition Metal",
+      "type": "Overgangsmetall",
       "group": 7,
       "period": "7",
-      "phaseAtSTP": "Unknown",
+      "phaseAtSTP": "Ukjent",
       "valenceElectrons": "Variable (outer s + d)",
-      "commonIons": "No common ions",
+      "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "+7"
     },
     "level2_atomic": {
@@ -9012,12 +9012,12 @@ export const finallyData = {
     "symbol": "Hs",
     "name": "Hassium",
     "level1_basic": {
-      "type": "Transition Metal",
+      "type": "Overgangsmetall",
       "group": 8,
       "period": "7",
-      "phaseAtSTP": "Unknown",
+      "phaseAtSTP": "Ukjent",
       "valenceElectrons": "Variable (outer s + d)",
-      "commonIons": "No common ions",
+      "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "+8"
     },
     "level2_atomic": {
@@ -9084,12 +9084,12 @@ export const finallyData = {
     "symbol": "Mt",
     "name": "Meitnerium",
     "level1_basic": {
-      "type": "Unknown",
+      "type": "Ukjent",
       "group": 9,
       "period": "7",
-      "phaseAtSTP": "Unknown",
+      "phaseAtSTP": "Ukjent",
       "valenceElectrons": "Variable (outer s + d)",
-      "commonIons": "No common ions",
+      "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "+3"
     },
     "level2_atomic": {
@@ -9157,12 +9157,12 @@ export const finallyData = {
     "symbol": "Ds",
     "name": "Darmstadtium",
     "level1_basic": {
-      "type": "Unknown",
+      "type": "Ukjent",
       "group": 10,
       "period": "7",
-      "phaseAtSTP": "Unknown",
+      "phaseAtSTP": "Ukjent",
       "valenceElectrons": "Variable (outer s + d)",
-      "commonIons": "No common ions",
+      "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "+2"
     },
     "level2_atomic": {
@@ -9228,12 +9228,12 @@ export const finallyData = {
     "symbol": "Rg",
     "name": "Roentgenium",
     "level1_basic": {
-      "type": "Unknown",
+      "type": "Ukjent",
       "group": 11,
       "period": "7",
-      "phaseAtSTP": "Unknown",
+      "phaseAtSTP": "Ukjent",
       "valenceElectrons": "Variable (outer s + d)",
-      "commonIons": "No common ions",
+      "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "+1"
     },
     "level2_atomic": {
@@ -9299,12 +9299,12 @@ export const finallyData = {
     "symbol": "Cn",
     "name": "Copernicium",
     "level1_basic": {
-      "type": "Transition Metal",
+      "type": "Overgangsmetall",
       "group": 12,
       "period": "7",
-      "phaseAtSTP": "Unknown",
+      "phaseAtSTP": "Ukjent",
       "valenceElectrons": "2",
-      "commonIons": "No common ions",
+      "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "+2"
     },
     "level2_atomic": {
@@ -9370,12 +9370,12 @@ export const finallyData = {
     "symbol": "Nh",
     "name": "Nihonium",
     "level1_basic": {
-      "type": "Post-transition Metal",
+      "type": "Ettovergangsmetall",
       "group": 13,
       "period": "7",
-      "phaseAtSTP": "Unknown",
+      "phaseAtSTP": "Ukjent",
       "valenceElectrons": "3",
-      "commonIons": "No common ions",
+      "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "+1"
     },
     "level2_atomic": {
@@ -9440,12 +9440,12 @@ export const finallyData = {
     "symbol": "Fl",
     "name": "Flerovium",
     "level1_basic": {
-      "type": "Post-transition Metal",
+      "type": "Ettovergangsmetall",
       "group": 14,
       "period": "7",
-      "phaseAtSTP": "Unknown",
+      "phaseAtSTP": "Ukjent",
       "valenceElectrons": "4",
-      "commonIons": "No common ions",
+      "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "+2"
     },
     "level2_atomic": {
@@ -9510,12 +9510,12 @@ export const finallyData = {
     "symbol": "Mc",
     "name": "Moscovium",
     "level1_basic": {
-      "type": "Unknown",
+      "type": "Ukjent",
       "group": 15,
       "period": "7",
-      "phaseAtSTP": "Unknown",
+      "phaseAtSTP": "Ukjent",
       "valenceElectrons": "5",
-      "commonIons": "No common ions",
+      "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "+1"
     },
     "level2_atomic": {
@@ -9581,12 +9581,12 @@ export const finallyData = {
     "symbol": "Lv",
     "name": "Livermorium",
     "level1_basic": {
-      "type": "Unknown",
+      "type": "Ukjent",
       "group": 16,
       "period": "7",
-      "phaseAtSTP": "Unknown",
+      "phaseAtSTP": "Ukjent",
       "valenceElectrons": "6",
-      "commonIons": "No common ions",
+      "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "+2"
     },
     "level2_atomic": {
@@ -9652,12 +9652,12 @@ export const finallyData = {
     "symbol": "Ts",
     "name": "Tennessine",
     "level1_basic": {
-      "type": "Unknown",
+      "type": "Ukjent",
       "group": 17,
       "period": "7",
-      "phaseAtSTP": "Unknown",
+      "phaseAtSTP": "Ukjent",
       "valenceElectrons": "7",
-      "commonIons": "No common ions",
+      "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "-1"
     },
     "level2_atomic": {
@@ -9725,12 +9725,12 @@ export const finallyData = {
     "symbol": "Og",
     "name": "Oganesson",
     "level1_basic": {
-      "type": "Unknown",
+      "type": "Ukjent",
       "group": 18,
       "period": "7",
-      "phaseAtSTP": "Unknown",
+      "phaseAtSTP": "Ukjent",
       "valenceElectrons": "8",
-      "commonIons": "No common ions",
+      "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "0"
     },
     "level2_atomic": {
@@ -9799,7 +9799,7 @@ export const elements = [
     "name": "Hydrogen",
     "row": 1,
     "column": 1,
-    "category": "Other nonmetal"
+    "category": "Ikke-metall"
   },
   {
     "number": 2,
@@ -9807,15 +9807,15 @@ export const elements = [
     "name": "Helium",
     "row": 1,
     "column": 18,
-    "category": "Noble Gas"
+    "category": "Edelgass"
   },
   {
     "number": 3,
     "symbol": "Li",
-    "name": "Lithium",
+    "name": "Litium",
     "row": 2,
     "column": 1,
-    "category": "Alkali Metal"
+    "category": "Alkalimetall"
   },
   {
     "number": 4,
@@ -9823,23 +9823,23 @@ export const elements = [
     "name": "Beryllium",
     "row": 2,
     "column": 2,
-    "category": "Alkaline Earth Metal"
+    "category": "Jordalkalimetall"
   },
   {
     "number": 5,
     "symbol": "B",
-    "name": "Boron",
+    "name": "Bor",
     "row": 2,
     "column": 13,
-    "category": "Metalloid"
+    "category": "Halvmetall"
   },
   {
     "number": 6,
     "symbol": "C",
-    "name": "Carbon",
+    "name": "Karbon",
     "row": 2,
     "column": 14,
-    "category": "Other nonmetal"
+    "category": "Ikke-metall"
   },
   {
     "number": 7,
@@ -9847,20 +9847,20 @@ export const elements = [
     "name": "Nitrogen",
     "row": 2,
     "column": 15,
-    "category": "Other nonmetal"
+    "category": "Ikke-metall"
   },
   {
     "number": 8,
     "symbol": "O",
-    "name": "Oxygen",
+    "name": "Oksygen",
     "row": 2,
     "column": 16,
-    "category": "Other nonmetal"
+    "category": "Ikke-metall"
   },
   {
     "number": 9,
     "symbol": "F",
-    "name": "Fluorine",
+    "name": "Fluor",
     "row": 2,
     "column": 17,
     "category": "Halogen"
@@ -9871,15 +9871,15 @@ export const elements = [
     "name": "Neon",
     "row": 2,
     "column": 18,
-    "category": "Noble Gas"
+    "category": "Edelgass"
   },
   {
     "number": 11,
     "symbol": "Na",
-    "name": "Sodium",
+    "name": "Natrium",
     "row": 3,
     "column": 1,
-    "category": "Alkali Metal"
+    "category": "Alkalimetall"
   },
   {
     "number": 12,
@@ -9887,44 +9887,44 @@ export const elements = [
     "name": "Magnesium",
     "row": 3,
     "column": 2,
-    "category": "Alkaline Earth Metal"
+    "category": "Jordalkalimetall"
   },
   {
     "number": 13,
     "symbol": "Al",
-    "name": "Aluminum",
+    "name": "Aluminium",
     "row": 3,
     "column": 13,
-    "category": "Post-transition Metal"
+    "category": "Ettovergangsmetall"
   },
   {
     "number": 14,
     "symbol": "Si",
-    "name": "Silicon",
+    "name": "Silisium",
     "row": 3,
     "column": 14,
-    "category": "Metalloid"
+    "category": "Halvmetall"
   },
   {
     "number": 15,
     "symbol": "P",
-    "name": "Phosphorus",
+    "name": "Fosfor",
     "row": 3,
     "column": 15,
-    "category": "Other nonmetal"
+    "category": "Ikke-metall"
   },
   {
     "number": 16,
     "symbol": "S",
-    "name": "Sulfur",
+    "name": "Svovel",
     "row": 3,
     "column": 16,
-    "category": "Other nonmetal"
+    "category": "Ikke-metall"
   },
   {
     "number": 17,
     "symbol": "Cl",
-    "name": "Chlorine",
+    "name": "Klor",
     "row": 3,
     "column": 17,
     "category": "Halogen"
@@ -9935,39 +9935,39 @@ export const elements = [
     "name": "Argon",
     "row": 3,
     "column": 18,
-    "category": "Noble Gas"
+    "category": "Edelgass"
   },
   {
     "number": 19,
     "symbol": "K",
-    "name": "Potassium",
+    "name": "Kalium",
     "row": 4,
     "column": 1,
-    "category": "Alkali Metal"
+    "category": "Alkalimetall"
   },
   {
     "number": 20,
     "symbol": "Ca",
-    "name": "Calcium",
+    "name": "Kalsium",
     "row": 4,
     "column": 2,
-    "category": "Alkaline Earth Metal"
+    "category": "Jordalkalimetall"
   },
   {
     "number": 21,
     "symbol": "Sc",
-    "name": "Scandium",
+    "name": "Skandium",
     "row": 4,
     "column": 3,
-    "category": "Transition Metal"
+    "category": "Overgangsmetall"
   },
   {
     "number": 22,
     "symbol": "Ti",
-    "name": "Titanium",
+    "name": "Titan",
     "row": 4,
     "column": 4,
-    "category": "Transition Metal"
+    "category": "Overgangsmetall"
   },
   {
     "number": 23,
@@ -9975,63 +9975,63 @@ export const elements = [
     "name": "Vanadium",
     "row": 4,
     "column": 5,
-    "category": "Transition Metal"
+    "category": "Overgangsmetall"
   },
   {
     "number": 24,
     "symbol": "Cr",
-    "name": "Chromium",
+    "name": "Krom",
     "row": 4,
     "column": 6,
-    "category": "Transition Metal"
+    "category": "Overgangsmetall"
   },
   {
     "number": 25,
     "symbol": "Mn",
-    "name": "Manganese",
+    "name": "Mangan",
     "row": 4,
     "column": 7,
-    "category": "Transition Metal"
+    "category": "Overgangsmetall"
   },
   {
     "number": 26,
     "symbol": "Fe",
-    "name": "Iron",
+    "name": "Jern",
     "row": 4,
     "column": 8,
-    "category": "Transition Metal"
+    "category": "Overgangsmetall"
   },
   {
     "number": 27,
     "symbol": "Co",
-    "name": "Cobalt",
+    "name": "Kobolt",
     "row": 4,
     "column": 9,
-    "category": "Transition Metal"
+    "category": "Overgangsmetall"
   },
   {
     "number": 28,
     "symbol": "Ni",
-    "name": "Nickel",
+    "name": "Nikkel",
     "row": 4,
     "column": 10,
-    "category": "Transition Metal"
+    "category": "Overgangsmetall"
   },
   {
     "number": 29,
     "symbol": "Cu",
-    "name": "Copper",
+    "name": "Kopper",
     "row": 4,
     "column": 11,
-    "category": "Transition Metal"
+    "category": "Overgangsmetall"
   },
   {
     "number": 30,
     "symbol": "Zn",
-    "name": "Zinc",
+    "name": "Sink",
     "row": 4,
     "column": 12,
-    "category": "Transition Metal"
+    "category": "Overgangsmetall"
   },
   {
     "number": 31,
@@ -10039,7 +10039,7 @@ export const elements = [
     "name": "Gallium",
     "row": 4,
     "column": 13,
-    "category": "Post-transition Metal"
+    "category": "Ettovergangsmetall"
   },
   {
     "number": 32,
@@ -10047,28 +10047,28 @@ export const elements = [
     "name": "Germanium",
     "row": 4,
     "column": 14,
-    "category": "Metalloid"
+    "category": "Halvmetall"
   },
   {
     "number": 33,
     "symbol": "As",
-    "name": "Arsenic",
+    "name": "Arsen",
     "row": 4,
     "column": 15,
-    "category": "Metalloid"
+    "category": "Halvmetall"
   },
   {
     "number": 34,
     "symbol": "Se",
-    "name": "Selenium",
+    "name": "Selen",
     "row": 4,
     "column": 16,
-    "category": "Other nonmetal"
+    "category": "Ikke-metall"
   },
   {
     "number": 35,
     "symbol": "Br",
-    "name": "Bromine",
+    "name": "Brom",
     "row": 4,
     "column": 17,
     "category": "Halogen"
@@ -10079,7 +10079,7 @@ export const elements = [
     "name": "Krypton",
     "row": 4,
     "column": 18,
-    "category": "Noble Gas"
+    "category": "Edelgass"
   },
   {
     "number": 37,
@@ -10087,7 +10087,7 @@ export const elements = [
     "name": "Rubidium",
     "row": 5,
     "column": 1,
-    "category": "Alkali Metal"
+    "category": "Alkalimetall"
   },
   {
     "number": 38,
@@ -10095,7 +10095,7 @@ export const elements = [
     "name": "Strontium",
     "row": 5,
     "column": 2,
-    "category": "Alkaline Earth Metal"
+    "category": "Jordalkalimetall"
   },
   {
     "number": 39,
@@ -10103,55 +10103,55 @@ export const elements = [
     "name": "Yttrium",
     "row": 5,
     "column": 3,
-    "category": "Transition Metal"
+    "category": "Overgangsmetall"
   },
   {
     "number": 40,
     "symbol": "Zr",
-    "name": "Zirconium",
+    "name": "Zirkonium",
     "row": 5,
     "column": 4,
-    "category": "Transition Metal"
+    "category": "Overgangsmetall"
   },
   {
     "number": 41,
     "symbol": "Nb",
-    "name": "Niobium",
+    "name": "Niob",
     "row": 5,
     "column": 5,
-    "category": "Transition Metal"
+    "category": "Overgangsmetall"
   },
   {
     "number": 42,
     "symbol": "Mo",
-    "name": "Molybdenum",
+    "name": "Molybden",
     "row": 5,
     "column": 6,
-    "category": "Transition Metal"
+    "category": "Overgangsmetall"
   },
   {
     "number": 43,
     "symbol": "Tc",
-    "name": "Technetium",
+    "name": "Teknetium",
     "row": 5,
     "column": 7,
-    "category": "Transition Metal"
+    "category": "Overgangsmetall"
   },
   {
     "number": 44,
     "symbol": "Ru",
-    "name": "Ruthenium",
+    "name": "Rutenium",
     "row": 5,
     "column": 8,
-    "category": "Transition Metal"
+    "category": "Overgangsmetall"
   },
   {
     "number": 45,
     "symbol": "Rh",
-    "name": "Rhodium",
+    "name": "Rodium",
     "row": 5,
     "column": 9,
-    "category": "Transition Metal"
+    "category": "Overgangsmetall"
   },
   {
     "number": 46,
@@ -10159,23 +10159,23 @@ export const elements = [
     "name": "Palladium",
     "row": 5,
     "column": 10,
-    "category": "Transition Metal"
+    "category": "Overgangsmetall"
   },
   {
     "number": 47,
     "symbol": "Ag",
-    "name": "Silver",
+    "name": "Sølv",
     "row": 5,
     "column": 11,
-    "category": "Transition Metal"
+    "category": "Overgangsmetall"
   },
   {
     "number": 48,
     "symbol": "Cd",
-    "name": "Cadmium",
+    "name": "Kadmium",
     "row": 5,
     "column": 12,
-    "category": "Transition Metal"
+    "category": "Overgangsmetall"
   },
   {
     "number": 49,
@@ -10183,36 +10183,36 @@ export const elements = [
     "name": "Indium",
     "row": 5,
     "column": 13,
-    "category": "Post-transition Metal"
+    "category": "Ettovergangsmetall"
   },
   {
     "number": 50,
     "symbol": "Sn",
-    "name": "Tin",
+    "name": "Tinn",
     "row": 5,
     "column": 14,
-    "category": "Post-transition Metal"
+    "category": "Ettovergangsmetall"
   },
   {
     "number": 51,
     "symbol": "Sb",
-    "name": "Antimony",
+    "name": "Antimon",
     "row": 5,
     "column": 15,
-    "category": "Metalloid"
+    "category": "Halvmetall"
   },
   {
     "number": 52,
     "symbol": "Te",
-    "name": "Tellurium",
+    "name": "Tellur",
     "row": 5,
     "column": 16,
-    "category": "Metalloid"
+    "category": "Halvmetall"
   },
   {
     "number": 53,
     "symbol": "I",
-    "name": "Iodine",
+    "name": "Jod",
     "row": 5,
     "column": 17,
     "category": "Halogen"
@@ -10223,7 +10223,7 @@ export const elements = [
     "name": "Xenon",
     "row": 5,
     "column": 18,
-    "category": "Noble Gas"
+    "category": "Edelgass"
   },
   {
     "number": 55,
@@ -10231,7 +10231,7 @@ export const elements = [
     "name": "Cesium",
     "row": 6,
     "column": 1,
-    "category": "Alkali Metal"
+    "category": "Alkalimetall"
   },
   {
     "number": 56,
@@ -10239,15 +10239,15 @@ export const elements = [
     "name": "Barium",
     "row": 6,
     "column": 2,
-    "category": "Alkaline Earth Metal"
+    "category": "Jordalkalimetall"
   },
   {
     "number": "57-71",
     "symbol": "La-Lu",
-    "name": "Lanthanides",
+    "name": "Lantanoider",
     "row": 6,
     "column": 3,
-    "category": "Lanthanide",
+    "category": "Lantanoid",
     "series": "lanthanide"
   },
   {
@@ -10256,23 +10256,23 @@ export const elements = [
     "name": "Hafnium",
     "row": 6,
     "column": 4,
-    "category": "Transition Metal"
+    "category": "Overgangsmetall"
   },
   {
     "number": 73,
     "symbol": "Ta",
-    "name": "Tantalum",
+    "name": "Tantal",
     "row": 6,
     "column": 5,
-    "category": "Transition Metal"
+    "category": "Overgangsmetall"
   },
   {
     "number": 74,
     "symbol": "W",
-    "name": "Tungsten",
+    "name": "Wolfram",
     "row": 6,
     "column": 6,
-    "category": "Transition Metal"
+    "category": "Overgangsmetall"
   },
   {
     "number": 75,
@@ -10280,7 +10280,7 @@ export const elements = [
     "name": "Rhenium",
     "row": 6,
     "column": 7,
-    "category": "Transition Metal"
+    "category": "Overgangsmetall"
   },
   {
     "number": 76,
@@ -10288,7 +10288,7 @@ export const elements = [
     "name": "Osmium",
     "row": 6,
     "column": 8,
-    "category": "Transition Metal"
+    "category": "Overgangsmetall"
   },
   {
     "number": 77,
@@ -10296,31 +10296,31 @@ export const elements = [
     "name": "Iridium",
     "row": 6,
     "column": 9,
-    "category": "Transition Metal"
+    "category": "Overgangsmetall"
   },
   {
     "number": 78,
     "symbol": "Pt",
-    "name": "Platinum",
+    "name": "Platina",
     "row": 6,
     "column": 10,
-    "category": "Transition Metal"
+    "category": "Overgangsmetall"
   },
   {
     "number": 79,
     "symbol": "Au",
-    "name": "Gold",
+    "name": "Gull",
     "row": 6,
     "column": 11,
-    "category": "Transition Metal"
+    "category": "Overgangsmetall"
   },
   {
     "number": 80,
     "symbol": "Hg",
-    "name": "Mercury",
+    "name": "Kvikksølv",
     "row": 6,
     "column": 12,
-    "category": "Transition Metal"
+    "category": "Overgangsmetall"
   },
   {
     "number": 81,
@@ -10328,23 +10328,23 @@ export const elements = [
     "name": "Thallium",
     "row": 6,
     "column": 13,
-    "category": "Post-transition Metal"
+    "category": "Ettovergangsmetall"
   },
   {
     "number": 82,
     "symbol": "Pb",
-    "name": "Lead",
+    "name": "Bly",
     "row": 6,
     "column": 14,
-    "category": "Post-transition Metal"
+    "category": "Ettovergangsmetall"
   },
   {
     "number": 83,
     "symbol": "Bi",
-    "name": "Bismuth",
+    "name": "Vismut",
     "row": 6,
     "column": 15,
-    "category": "Post-transition Metal"
+    "category": "Ettovergangsmetall"
   },
   {
     "number": 84,
@@ -10352,12 +10352,12 @@ export const elements = [
     "name": "Polonium",
     "row": 6,
     "column": 16,
-    "category": "Post-transition Metal"
+    "category": "Ettovergangsmetall"
   },
   {
     "number": 85,
     "symbol": "At",
-    "name": "Astatine",
+    "name": "Astat",
     "row": 6,
     "column": 17,
     "category": "Halogen"
@@ -10368,7 +10368,7 @@ export const elements = [
     "name": "Radon",
     "row": 6,
     "column": 18,
-    "category": "Noble Gas"
+    "category": "Edelgass"
   },
   {
     "number": 87,
@@ -10376,7 +10376,7 @@ export const elements = [
     "name": "Francium",
     "row": 7,
     "column": 1,
-    "category": "Alkali Metal"
+    "category": "Alkalimetall"
   },
   {
     "number": 88,
@@ -10384,15 +10384,15 @@ export const elements = [
     "name": "Radium",
     "row": 7,
     "column": 2,
-    "category": "Alkaline Earth Metal"
+    "category": "Jordalkalimetall"
   },
   {
     "number": "89-103",
     "symbol": "Ac-Lr",
-    "name": "Actinides",
+    "name": "Aktinoider",
     "row": 7,
     "column": 3,
-    "category": "Actinide",
+    "category": "Aktinoid",
     "series": "actinide"
   },
   {
@@ -10401,7 +10401,7 @@ export const elements = [
     "name": "Rutherfordium",
     "row": 7,
     "column": 4,
-    "category": "Transition Metal"
+    "category": "Overgangsmetall"
   },
   {
     "number": 105,
@@ -10409,7 +10409,7 @@ export const elements = [
     "name": "Dubnium",
     "row": 7,
     "column": 5,
-    "category": "Transition Metal"
+    "category": "Overgangsmetall"
   },
   {
     "number": 106,
@@ -10417,7 +10417,7 @@ export const elements = [
     "name": "Seaborgium",
     "row": 7,
     "column": 6,
-    "category": "Transition Metal"
+    "category": "Overgangsmetall"
   },
   {
     "number": 107,
@@ -10425,7 +10425,7 @@ export const elements = [
     "name": "Bohrium",
     "row": 7,
     "column": 7,
-    "category": "Transition Metal"
+    "category": "Overgangsmetall"
   },
   {
     "number": 108,
@@ -10433,7 +10433,7 @@ export const elements = [
     "name": "Hassium",
     "row": 7,
     "column": 8,
-    "category": "Transition Metal"
+    "category": "Overgangsmetall"
   },
   {
     "number": 109,
@@ -10441,7 +10441,7 @@ export const elements = [
     "name": "Meitnerium",
     "row": 7,
     "column": 9,
-    "category": "Unknown"
+    "category": "Ukjent"
   },
   {
     "number": 110,
@@ -10449,7 +10449,7 @@ export const elements = [
     "name": "Darmstadtium",
     "row": 7,
     "column": 10,
-    "category": "Unknown"
+    "category": "Ukjent"
   },
   {
     "number": 111,
@@ -10457,7 +10457,7 @@ export const elements = [
     "name": "Roentgenium",
     "row": 7,
     "column": 11,
-    "category": "Unknown"
+    "category": "Ukjent"
   },
   {
     "number": 112,
@@ -10465,7 +10465,7 @@ export const elements = [
     "name": "Copernicium",
     "row": 7,
     "column": 12,
-    "category": "Transition Metal"
+    "category": "Overgangsmetall"
   },
   {
     "number": 113,
@@ -10473,7 +10473,7 @@ export const elements = [
     "name": "Nihonium",
     "row": 7,
     "column": 13,
-    "category": "Post-transition Metal"
+    "category": "Ettovergangsmetall"
   },
   {
     "number": 114,
@@ -10481,7 +10481,7 @@ export const elements = [
     "name": "Flerovium",
     "row": 7,
     "column": 14,
-    "category": "Post-transition Metal"
+    "category": "Ettovergangsmetall"
   },
   {
     "number": 115,
@@ -10489,7 +10489,7 @@ export const elements = [
     "name": "Moscovium",
     "row": 7,
     "column": 15,
-    "category": "Unknown"
+    "category": "Ukjent"
   },
   {
     "number": 116,
@@ -10497,7 +10497,7 @@ export const elements = [
     "name": "Livermorium",
     "row": 7,
     "column": 16,
-    "category": "Unknown"
+    "category": "Ukjent"
   },
   {
     "number": 117,
@@ -10505,7 +10505,7 @@ export const elements = [
     "name": "Tennessine",
     "row": 7,
     "column": 17,
-    "category": "Unknown"
+    "category": "Ukjent"
   },
   {
     "number": 118,
@@ -10513,15 +10513,15 @@ export const elements = [
     "name": "Oganesson",
     "row": 7,
     "column": 18,
-    "category": "Unknown"
+    "category": "Ukjent"
   },
   {
     "number": 57,
     "symbol": "La",
-    "name": "Lanthanum",
+    "name": "Lantan",
     "row": 9,
     "column": 3,
-    "category": "Lanthanide",
+    "category": "Lantanoid",
     "series": "lanthanide"
   },
   {
@@ -10530,34 +10530,34 @@ export const elements = [
     "name": "Cerium",
     "row": 9,
     "column": 4,
-    "category": "Lanthanide",
+    "category": "Lantanoid",
     "series": "lanthanide"
   },
   {
     "number": 59,
     "symbol": "Pr",
-    "name": "Praseodymium",
+    "name": "Praseodym",
     "row": 9,
     "column": 5,
-    "category": "Lanthanide",
+    "category": "Lantanoid",
     "series": "lanthanide"
   },
   {
     "number": 60,
     "symbol": "Nd",
-    "name": "Neodymium",
+    "name": "Neodym",
     "row": 9,
     "column": 6,
-    "category": "Lanthanide",
+    "category": "Lantanoid",
     "series": "lanthanide"
   },
   {
     "number": 61,
     "symbol": "Pm",
-    "name": "Promethium",
+    "name": "Prometium",
     "row": 9,
     "column": 7,
-    "category": "Lanthanide",
+    "category": "Lantanoid",
     "series": "lanthanide"
   },
   {
@@ -10566,7 +10566,7 @@ export const elements = [
     "name": "Samarium",
     "row": 9,
     "column": 8,
-    "category": "Lanthanide",
+    "category": "Lantanoid",
     "series": "lanthanide"
   },
   {
@@ -10575,7 +10575,7 @@ export const elements = [
     "name": "Europium",
     "row": 9,
     "column": 9,
-    "category": "Lanthanide",
+    "category": "Lantanoid",
     "series": "lanthanide"
   },
   {
@@ -10584,7 +10584,7 @@ export const elements = [
     "name": "Gadolinium",
     "row": 9,
     "column": 10,
-    "category": "Lanthanide",
+    "category": "Lantanoid",
     "series": "lanthanide"
   },
   {
@@ -10593,7 +10593,7 @@ export const elements = [
     "name": "Terbium",
     "row": 9,
     "column": 11,
-    "category": "Lanthanide",
+    "category": "Lantanoid",
     "series": "lanthanide"
   },
   {
@@ -10602,7 +10602,7 @@ export const elements = [
     "name": "Dysprosium",
     "row": 9,
     "column": 12,
-    "category": "Lanthanide",
+    "category": "Lantanoid",
     "series": "lanthanide"
   },
   {
@@ -10611,7 +10611,7 @@ export const elements = [
     "name": "Holmium",
     "row": 9,
     "column": 13,
-    "category": "Lanthanide",
+    "category": "Lantanoid",
     "series": "lanthanide"
   },
   {
@@ -10620,7 +10620,7 @@ export const elements = [
     "name": "Erbium",
     "row": 9,
     "column": 14,
-    "category": "Lanthanide",
+    "category": "Lantanoid",
     "series": "lanthanide"
   },
   {
@@ -10629,7 +10629,7 @@ export const elements = [
     "name": "Thulium",
     "row": 9,
     "column": 15,
-    "category": "Lanthanide",
+    "category": "Lantanoid",
     "series": "lanthanide"
   },
   {
@@ -10638,7 +10638,7 @@ export const elements = [
     "name": "Ytterbium",
     "row": 9,
     "column": 16,
-    "category": "Lanthanide",
+    "category": "Lantanoid",
     "series": "lanthanide"
   },
   {
@@ -10647,16 +10647,16 @@ export const elements = [
     "name": "Lutetium",
     "row": 9,
     "column": 17,
-    "category": "Lanthanide",
+    "category": "Lantanoid",
     "series": "lanthanide"
   },
   {
     "number": 89,
     "symbol": "Ac",
-    "name": "Actinium",
+    "name": "Aktinium",
     "row": 10,
     "column": 3,
-    "category": "Actinide",
+    "category": "Aktinoid",
     "series": "actinide"
   },
   {
@@ -10665,25 +10665,25 @@ export const elements = [
     "name": "Thorium",
     "row": 10,
     "column": 4,
-    "category": "Actinide",
+    "category": "Aktinoid",
     "series": "actinide"
   },
   {
     "number": 91,
     "symbol": "Pa",
-    "name": "Protactinium",
+    "name": "Protaktinium",
     "row": 10,
     "column": 5,
-    "category": "Actinide",
+    "category": "Aktinoid",
     "series": "actinide"
   },
   {
     "number": 92,
     "symbol": "U",
-    "name": "Uranium",
+    "name": "Uran",
     "row": 10,
     "column": 6,
-    "category": "Actinide",
+    "category": "Aktinoid",
     "series": "actinide"
   },
   {
@@ -10692,7 +10692,7 @@ export const elements = [
     "name": "Neptunium",
     "row": 10,
     "column": 7,
-    "category": "Actinide",
+    "category": "Aktinoid",
     "series": "actinide"
   },
   {
@@ -10701,7 +10701,7 @@ export const elements = [
     "name": "Plutonium",
     "row": 10,
     "column": 8,
-    "category": "Actinide",
+    "category": "Aktinoid",
     "series": "actinide"
   },
   {
@@ -10710,7 +10710,7 @@ export const elements = [
     "name": "Americium",
     "row": 10,
     "column": 9,
-    "category": "Actinide",
+    "category": "Aktinoid",
     "series": "actinide"
   },
   {
@@ -10719,7 +10719,7 @@ export const elements = [
     "name": "Curium",
     "row": 10,
     "column": 10,
-    "category": "Actinide",
+    "category": "Aktinoid",
     "series": "actinide"
   },
   {
@@ -10728,7 +10728,7 @@ export const elements = [
     "name": "Berkelium",
     "row": 10,
     "column": 11,
-    "category": "Actinide",
+    "category": "Aktinoid",
     "series": "actinide"
   },
   {
@@ -10737,7 +10737,7 @@ export const elements = [
     "name": "Californium",
     "row": 10,
     "column": 12,
-    "category": "Actinide",
+    "category": "Aktinoid",
     "series": "actinide"
   },
   {
@@ -10746,7 +10746,7 @@ export const elements = [
     "name": "Einsteinium",
     "row": 10,
     "column": 13,
-    "category": "Actinide",
+    "category": "Aktinoid",
     "series": "actinide"
   },
   {
@@ -10755,7 +10755,7 @@ export const elements = [
     "name": "Fermium",
     "row": 10,
     "column": 14,
-    "category": "Actinide",
+    "category": "Aktinoid",
     "series": "actinide"
   },
   {
@@ -10764,7 +10764,7 @@ export const elements = [
     "name": "Mendelevium",
     "row": 10,
     "column": 15,
-    "category": "Actinide",
+    "category": "Aktinoid",
     "series": "actinide"
   },
   {
@@ -10773,7 +10773,7 @@ export const elements = [
     "name": "Nobelium",
     "row": 10,
     "column": 16,
-    "category": "Actinide",
+    "category": "Aktinoid",
     "series": "actinide"
   },
   {
@@ -10782,7 +10782,7 @@ export const elements = [
     "name": "Lawrencium",
     "row": 10,
     "column": 17,
-    "category": "Actinide",
+    "category": "Aktinoid",
     "series": "actinide"
   }
 ];

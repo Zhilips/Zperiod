@@ -370,7 +370,7 @@ function splitEquation(rawEquation) {
   const products = splitSide(parts[1], "product");
 
   if (reactants.length === 0 || products.length === 0) {
-    throw new EquationError(`Equation must have at least one reactant and one product.`);
+    throw new EquationError(`Likningen må ha minst én reaktant og ett produkt.`);
   }
 
   return { reactants, products };
@@ -592,7 +592,7 @@ export function balanceEquation(input, options = {}) {
     products = input.products.map(x => String(x).trim()).filter(Boolean);
 
     if (reactants.length === 0 || products.length === 0) {
-      throw new EquationError("Both reactants and products must be non-empty arrays.");
+      throw new EquationError("Både reaktanter og produkter må fylles ut.");
     }
   } else {
     throw new EquationError(
@@ -705,13 +705,13 @@ export function demoChemistryValidator(formula, atomCounts) {
 }
 export function formatReactionError(errorMessage) {
   if (!errorMessage || typeof errorMessage !== 'string') {
-    return "We couldn't parse this formula. Please double-check your spelling and formatting.";
+    return "Vi klarte ikke å tolke denne formelen. Dobbeltsjekk stavemåten og formateringen.";
   }
 
   // 1. 全小写 / 自然语言误触 (例: "asdfg" 或 "Water")
   // 底层特征: 报 "Invalid character: [小写字母]"
   if (/Invalid character:\s*[a-z]/.test(errorMessage)) {
-    return "Unrecognized element symbol. Remember that chemical elements must start with a capital letter (e.g., 'Na' instead of 'na', 'H2O' instead of 'Water').";
+    return "Ukjent grunnstoffsymbol. Husk at kjemiske symboler starter med stor bokstav (f.eks. 'Na' i stedet for 'na', 'H2O' i stedet for 'Vann').";
   }
 
   // 2. 括号不匹配 (例: "Ca(OH", "(PO4)3)")
@@ -719,7 +719,7 @@ export function formatReactionError(errorMessage) {
   if (/(unmatched|mismatched).*parenthes/i.test(errorMessage) || 
       /(unmatched|mismatched).*bracket/i.test(errorMessage) || 
       /unclosed/i.test(errorMessage)) {
-    return "Mismatched brackets. Please check your formula and make sure all parentheses are closed properly (e.g., 'Ca(OH)2').";
+    return "Parentesene stemmer ikke. Sjekk formelen og pass på at alle parenteser er lukket riktig (f.eks. 'Ca(OH)2').";
   }
 
   // 3. 非法特殊符号 (例: "H2O @ CO2", "NaCl!")
@@ -732,7 +732,7 @@ export function formatReactionError(errorMessage) {
 
   // 4. 兜底错误 (Fallback)
   if (/Invalid|Parse|Syntax|undefined/i.test(errorMessage) || errorMessage.length < 25) {
-    return "We couldn't parse this formula. Please double-check your spelling and formatting.";
+    return "Vi klarte ikke å tolke denne formelen. Dobbeltsjekk stavemåten og formateringen.";
   }
 
   return errorMessage;

@@ -26,17 +26,17 @@ export const finallyData = {
         {
           "name": "H-1",
           "neutron": "0n",
-          "percent": "Stable (99.98%)"
+          "percent": "Stabil (99.98%)"
         },
         {
           "name": "H-2",
           "neutron": "1n",
-          "percent": "Stable (0.02%)"
+          "percent": "Stabil (0.02%)"
         },
         {
           "name": "H-3",
           "neutron": "2n",
-          "percent": "Radioactive (trace)"
+          "percent": "Radioaktiv (spormengde)"
         }
       ]
     },
@@ -110,12 +110,12 @@ export const finallyData = {
         {
           "name": "He-3",
           "neutron": "1n",
-          "percent": "Stable (0.0001%)"
+          "percent": "Stabil (0.0001%)"
         },
         {
           "name": "He-4",
           "neutron": "2n",
-          "percent": "Stable (99.9999%)"
+          "percent": "Stabil (99.9999%)"
         }
       ]
     },
@@ -142,21 +142,21 @@ export const finallyData = {
     },
     "level4_history_stse": {
       "history": {
-        "discoveryYear": "1868 (spectral); 1895 (isolated)",
+        "discoveryYear": "1868 (spektroskopisk); 1895 (isolert)",
         "discoveredBy": "William Ramsay, Per Teodor Cleve",
         "namedBy": "Lockyer & Frankland"
       },
       "stseContext": [
-        "Cryogenics (MRI supermagnets)",
-        "Non-renewable resource conservation"
+        "Kryoteknikk (supermagneter i MR)",
+        "Bevaring av ikke-fornybare ressurser"
       ],
       "commonUses": [
-        "MRI cooling",
-        "Lifting gas (balloons)",
-        "Shielding gas (welding)"
+        "Kjøling av MR-maskiner",
+        "Løftegass (ballonger)",
+        "Dekkgass (sveising)"
       ],
       "hazards": [
-        "Asphyxiant in confined spaces"
+        "Kvelningsfare i trange rom"
       ]
     }
   },
@@ -184,12 +184,12 @@ export const finallyData = {
         {
           "name": "Li-6",
           "neutron": "3n",
-          "percent": "Stable (7.6%)"
+          "percent": "Stabil (7.6%)"
         },
         {
           "name": "Li-7",
           "neutron": "4n",
-          "percent": "Stable (92.4%)"
+          "percent": "Stabil (92.4%)"
         }
       ]
     },
@@ -221,17 +221,17 @@ export const finallyData = {
         "namedBy": "Jöns Jakob Berzelius"
       },
       "stseContext": [
-        "Battery technology (EV revolution)",
-        "Mental health (Mood stabilizers)"
+        "Batteriteknologi (elbilrevolusjonen)",
+        "Psykisk helse (stemningsstabiliserende medisin)"
       ],
       "commonUses": [
-        "Li-ion batteries",
-        "Ceramics",
-        "Lubricants"
+        "Litiumionbatterier",
+        "Keramikk",
+        "Smøremidler"
       ],
       "hazards": [
-        "Reacts vigorously with water",
-        "Corrosive"
+        "Reagerer kraftig med vann",
+        "Etsende"
       ]
     }
   },
@@ -259,7 +259,7 @@ export const finallyData = {
         {
           "name": "Be-9",
           "neutron": "5n",
-          "percent": "Stable"
+          "percent": "Stabil"
         }
       ]
     },
@@ -291,16 +291,16 @@ export const finallyData = {
         "namedBy": "Friedrich Wöhler"
       },
       "stseContext": [
-        "Aerospace engineering (James Webb Telescope mirrors)",
-        "Nuclear physics (Neutron reflector)"
+        "Romfartsteknologi (speilene i James Webb-teleskopet)",
+        "Kjernefysikk (nøytronreflektor)"
       ],
       "commonUses": [
-        "X-ray windows",
-        "Non-sparking tools (alloys)"
+        "Røntgenvinduer",
+        "Gnistfrie verktøy (legeringer)"
       ],
       "hazards": [
-        "Highly toxic (Berylliosis)",
-        "Carcinogenic"
+        "Svært giftig (berylliose)",
+        "Kreftframkallende"
       ]
     }
   },
@@ -329,12 +329,12 @@ export const finallyData = {
         {
           "name": "B-10",
           "neutron": "5n",
-          "percent": "Stable (19.9%)"
+          "percent": "Stabil (19.9%)"
         },
         {
           "name": "B-11",
           "neutron": "6n",
-          "percent": "Stable (80.1%)"
+          "percent": "Stabil (80.1%)"
         }
       ]
     },
@@ -365,24 +365,24 @@ export const finallyData = {
     "level4_history_stse": {
       "history": {
         "discoveryYear": "1808",
-        "discoveredBy": "Gay-Lussac & Thénard (and Davy)",
-        "namedBy": "Derived from \"Borax\""
+        "discoveredBy": "Gay-Lussac & Thénard (og Davy)",
+        "namedBy": "Avledet av «boraks»"
       },
       "stseContext": [
-        "Agriculture (Essential plant nutrient)",
-        "Nuclear safety (Control rods)"
+        "Landbruk (viktig plantenæringsstoff)",
+        "Atomsikkerhet (kontrollstaver)"
       ],
       "commonUses": [
-        "Pyrex glass (Borosilicate)",
-        "Fiberglass",
-        "Detergents"
+        "Pyrex-glass (borosilikat)",
+        "Glassfiber",
+        "Vaskemidler"
       ],
       "hazards": [
-        "Low toxicity as element",
-        "some compounds toxic"
+        "Lav giftighet som rent grunnstoff",
+        "noen forbindelser er giftige"
       ]
     },
-    "chemistryNotes": "Boron does not form a simple B³⁺ ion in solution. Its chemistry is dominated by covalent bonding, particularly in borates (BO₃³⁻, B₄O₇²⁻) and boron hydrides."
+    "chemistryNotes": "Bor danner ikke et enkelt B³⁺-ion i løsning. Kjemien domineres av kovalente bindinger, særlig i borater (BO₃³⁻, B₄O₇²⁻) og borhydrider."
   },
   "6": {
     "id": 6,
@@ -409,17 +409,17 @@ export const finallyData = {
         {
           "name": "C-12",
           "neutron": "6n",
-          "percent": "Stable (98.9%)"
+          "percent": "Stabil (98.9%)"
         },
         {
           "name": "C-13",
           "neutron": "7n",
-          "percent": "Stable (1.1%)"
+          "percent": "Stabil (1.1%)"
         },
         {
           "name": "C-14",
           "neutron": "8n",
-          "percent": "Radioactive (trace)"
+          "percent": "Radioaktiv (spormengde)"
         }
       ]
     },
@@ -444,8 +444,8 @@ export const finallyData = {
       "physical": {
         "electronegativity": 2.55,
         "firstIonization": "1086 kJ/mol",
-        "density": "2.26 g/cm³ (graphite)",
-        "meltingPoint": "~3642°C (sublimes)",
+        "density": "2.26 g/cm³ (grafitt)",
+        "meltingPoint": "~3642°C (sublimerer)",
         "boilingPoint": "N/A",
         "electronAffinity": "153.9 kJ/mol",
         "atomicRadius": "67 pm",
@@ -454,27 +454,27 @@ export const finallyData = {
     },
     "level4_history_stse": {
       "history": {
-        "discoveryYear": "Prehistoric",
-        "discoveredBy": "Ancient Civilizations",
+        "discoveryYear": "Forhistorisk",
+        "discoveredBy": "Oldtidssivilisasjoner",
         "namedBy": "Antoine Lavoisier"
       },
       "stseContext": [
-        "Climate Change (Carbon Cycle)",
-        "Organic Chemistry (Basis of Life)",
-        "Radiocarbon dating"
+        "Klimaendringer (karbonkretsløpet)",
+        "Organisk kjemi (grunnlaget for alt liv)",
+        "Karbondatering"
       ],
       "commonUses": [
-        "Steel manufacturing",
-        "Filters",
-        "Gemstones",
-        "Fuels"
+        "Stålproduksjon",
+        "Filtre",
+        "Edelstener",
+        "Drivstoff"
       ],
       "hazards": [
-        "CO/CO₂ from combustion",
-        "dust inhalation"
+        "CO/CO₂ fra forbrenning",
+        "innånding av støv"
       ]
     },
-    "chemistryNotes": "Carbon does not form simple monatomic ions. C⁴⁻ (methanide) occurs only in a few ionic carbides (e.g., Al₄C₃). Carbon chemistry is overwhelmingly covalent."
+    "chemistryNotes": "Karbon danner ikke enkle enatomige ioner. C⁴⁻ (metanid) finnes bare i noen få ioniske karbider (f.eks. Al₄C₃). Karbonkjemien er nesten helt kovalent."
   },
   "7": {
     "id": 7,
@@ -500,12 +500,12 @@ export const finallyData = {
         {
           "name": "N-14",
           "neutron": "7n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "N-15",
           "neutron": "8n",
-          "percent": "Stable"
+          "percent": "Stabil"
         }
       ]
     },
@@ -543,16 +543,16 @@ export const finallyData = {
         "namedBy": "Jean-Antoine Chaptal"
       },
       "stseContext": [
-        "Agriculture (Haber-Bosch Process/Fertilizers)",
-        "Cryogenics (Liquid N₂)"
+        "Landbruk (Haber-Bosch-prosessen/gjødsel)",
+        "Kryoteknikk (flytende N₂)"
       ],
       "commonUses": [
-        "Fertilizers",
-        "Explosives",
-        "Food packaging (inert atmosphere)"
+        "Gjødsel",
+        "Sprengstoff",
+        "Matemballasje (inert atmosfære)"
       ],
       "hazards": [
-        "Asphyxiant (displaces oxygen)"
+        "Kvelende (fortrenger oksygen)"
       ]
     }
   },
@@ -580,17 +580,17 @@ export const finallyData = {
         {
           "name": "O-16",
           "neutron": "8n",
-          "percent": "Stable (99.76%)"
+          "percent": "Stabil (99.76%)"
         },
         {
           "name": "O-17",
           "neutron": "9n",
-          "percent": "Stable (0.04%)"
+          "percent": "Stabil (0.04%)"
         },
         {
           "name": "O-18",
           "neutron": "10n",
-          "percent": "Stable (0.20%)"
+          "percent": "Stabil (0.20%)"
         }
       ]
     },
@@ -627,17 +627,17 @@ export const finallyData = {
         "namedBy": "Antoine Lavoisier"
       },
       "stseContext": [
-        "Biological respiration",
-        "Combustion engines",
-        "Ozone layer protection"
+        "Celleånding",
+        "Forbrenningsmotorer",
+        "Beskyttelse av ozonlaget"
       ],
       "commonUses": [
-        "Steel making",
-        "Medical life support",
-        "Water treatment"
+        "Stålproduksjon",
+        "Livsstøttende medisinsk utstyr",
+        "Vannbehandling"
       ],
       "hazards": [
-        "Oxidizer (accelerates fire)"
+        "Oksidasjonsmiddel (får branner til å blusse opp)"
       ]
     }
   },
@@ -665,7 +665,7 @@ export const finallyData = {
         {
           "name": "F-19",
           "neutron": "10n",
-          "percent": "Stable"
+          "percent": "Stabil"
         }
       ]
     },
@@ -694,21 +694,21 @@ export const finallyData = {
       "history": {
         "discoveryYear": "1886",
         "discoveredBy": "Henri Moissan",
-        "namedBy": "Humphry Davy (suggested)"
+        "namedBy": "Humphry Davy (foreslo navnet)"
       },
       "stseContext": [
-        "Dental health (Water fluoridation)",
-        "Nuclear fuel (UF₆ enrichment)"
+        "Tannhelse (fluor i drikkevann)",
+        "Kjernebrensel (anriking med UF₆)"
       ],
       "commonUses": [
         "Teflon (PTFE)",
-        "Toothpaste",
-        "Refrigerants"
+        "Tannkrem",
+        "Kjølemidler"
       ],
       "hazards": [
-        "Highly toxic",
-        "Corrosive",
-        "Reacts with almost everything"
+        "Svært giftig",
+        "Etsende",
+        "Reagerer med nesten alt"
       ]
     }
   },
@@ -737,17 +737,17 @@ export const finallyData = {
         {
           "name": "Ne-20",
           "neutron": "10n",
-          "percent": "Stable (90.5%)"
+          "percent": "Stabil (90.5%)"
         },
         {
           "name": "Ne-21",
           "neutron": "11n",
-          "percent": "Stable (0.27%)"
+          "percent": "Stabil (0.27%)"
         },
         {
           "name": "Ne-22",
           "neutron": "12n",
-          "percent": "Stable (9.25%)"
+          "percent": "Stabil (9.25%)"
         }
       ]
     },
@@ -776,19 +776,19 @@ export const finallyData = {
       "history": {
         "discoveryYear": "1898",
         "discoveredBy": "William Ramsay & Morris Travers",
-        "namedBy": "Ramsay (from Greek neos)"
+        "namedBy": "Ramsay (fra gresk neos)"
       },
       "stseContext": [
-        "Lighting technology",
-        "Lasers"
+        "Lysteknologi",
+        "Lasere"
       ],
       "commonUses": [
-        "Neon signs",
-        "High-voltage indicators",
-        "Cryogenics"
+        "Neonskilt",
+        "Høyspenningsindikatorer",
+        "Kryoteknikk"
       ],
       "hazards": [
-        "Asphyxiant"
+        "Kvelende gass"
       ]
     }
   },
@@ -816,7 +816,7 @@ export const finallyData = {
         {
           "name": "Na-23",
           "neutron": "12n",
-          "percent": "Stable"
+          "percent": "Stabil"
         }
       ]
     },
@@ -848,16 +848,16 @@ export const finallyData = {
         "namedBy": "Humphry Davy"
       },
       "stseContext": [
-        "Human biology (Nerve impulses)",
-        "Nuclear reactors (Coolant in fast breeders)"
+        "Menneskets biologi (nerveimpulser)",
+        "Kjernereaktorer (kjølemiddel i hurtigreaktorer)"
       ],
       "commonUses": [
-        "Table salt (NaCl)",
-        "Street lights",
-        "Soap making"
+        "Bordsalt (NaCl)",
+        "Gatelys",
+        "Såpeproduksjon"
       ],
       "hazards": [
-        "Reacts violently with water"
+        "Reagerer voldsomt med vann"
       ]
     }
   },
@@ -885,17 +885,17 @@ export const finallyData = {
         {
           "name": "Mg-24",
           "neutron": "12n",
-          "percent": "Stable (78.99%)"
+          "percent": "Stabil (78.99%)"
         },
         {
           "name": "Mg-25",
           "neutron": "13n",
-          "percent": "Stable (10.00%)"
+          "percent": "Stabil (10.00%)"
         },
         {
           "name": "Mg-26",
           "neutron": "14n",
-          "percent": "Stable (11.01%)"
+          "percent": "Stabil (11.01%)"
         }
       ]
     },
@@ -922,21 +922,21 @@ export const finallyData = {
     },
     "level4_history_stse": {
       "history": {
-        "discoveryYear": "1755 (Identified); 1808 (Isolated)",
-        "discoveredBy": "Joseph Black (Id.); Humphry Davy (Iso.)",
-        "namedBy": "Derived from Magnesia district"
+        "discoveryYear": "1755 (påvist); 1808 (isolert)",
+        "discoveredBy": "Joseph Black (påvist); Humphry Davy (isolert)",
+        "namedBy": "Avledet av distriktet Magnesia"
       },
       "stseContext": [
-        "Biological photosynthesis (Chlorophyll center)",
-        "Lightweight alloys"
+        "Fotosyntese (sentrum i klorofyll)",
+        "Lette legeringer"
       ],
       "commonUses": [
-        "Aerospace alloys",
-        "Flares/Fireworks",
-        "Antacids"
+        "Fly- og romfartslegeringer",
+        "Nødbluss/fyrverkeri",
+        "Syrenøytraliserende midler"
       ],
       "hazards": [
-        "Flammable (metal fire difficult to extinguish)"
+        "Brannfarlig (metallbrann er vanskelig å slukke)"
       ]
     }
   },
@@ -964,7 +964,7 @@ export const finallyData = {
         {
           "name": "Al-27",
           "neutron": "14n",
-          "percent": "Stable"
+          "percent": "Stabil"
         }
       ]
     },
@@ -998,16 +998,16 @@ export const finallyData = {
         "namedBy": "Humphry Davy"
       },
       "stseContext": [
-        "Recycling (Infinite recyclability)",
-        "Transportation efficiency (Lightweighting)"
+        "Gjenvinning (kan gjenvinnes i det uendelige)",
+        "Effektiv transport (vektreduksjon)"
       ],
       "commonUses": [
-        "Aircraft structures",
-        "Cans/Foil",
-        "Power lines"
+        "Flykonstruksjoner",
+        "Bokser/folie",
+        "Kraftledninger"
       ],
       "hazards": [
-        "Dust is flammable/explosive"
+        "Støv er brannfarlig/eksplosivt"
       ]
     }
   },
@@ -1036,17 +1036,17 @@ export const finallyData = {
         {
           "name": "Si-28",
           "neutron": "14n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Si-29",
           "neutron": "15n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Si-30",
           "neutron": "16n",
-          "percent": "Stable"
+          "percent": "Stabil"
         }
       ]
     },
@@ -1081,19 +1081,19 @@ export const finallyData = {
         "namedBy": "Thomas Thomson"
       },
       "stseContext": [
-        "The Digital Age (Semiconductors/Microchips)",
-        "Solar energy (Photovoltaics)"
+        "Den digitale tidsalderen (halvledere/mikrobrikker)",
+        "Solenergi (solceller)"
       ],
       "commonUses": [
-        "Electronics",
-        "Glass/Concrete (as Silicates)",
-        "Silicones"
+        "Elektronikk",
+        "Glass/betong (som silikater)",
+        "Silikoner"
       ],
       "hazards": [
-        "Silicosis (chronic dust inhalation)"
+        "Silikose (langvarig innånding av støv)"
       ]
     },
-    "chemistryNotes": "Silicon does not form simple Si⁴⁻ or Si⁴⁺ ions. Its chemistry is dominated by covalent bonds, especially in silicates (SiO₄⁴⁻) and silicones."
+    "chemistryNotes": "Silisium danner ikke enkle Si⁴⁻- eller Si⁴⁺-ioner. Kjemien domineres av kovalente bindinger, særlig i silikater (SiO₄⁴⁻) og silikoner."
   },
   "15": {
     "id": 15,
@@ -1119,7 +1119,7 @@ export const finallyData = {
         {
           "name": "P-31",
           "neutron": "16n",
-          "percent": "Stable"
+          "percent": "Stabil"
         }
       ]
     },
@@ -1138,9 +1138,9 @@ export const finallyData = {
       "physical": {
         "electronegativity": 2.19,
         "firstIonization": "1012 kJ/mol",
-        "density": "1.82 g/cm³ (phosphorus)",
-        "meltingPoint": "44.15°C (phosphorus)",
-        "boilingPoint": "280.5°C (phosphorus)",
+        "density": "1.82 g/cm³ (hvit fosfor)",
+        "meltingPoint": "44.15°C (hvit fosfor)",
+        "boilingPoint": "280.5°C (hvit fosfor)",
         "electronAffinity": "71 kJ/mol",
         "atomicRadius": "98 pm",
         "specificHeat": "0.7690 J/(g·°C)"
@@ -1150,20 +1150,20 @@ export const finallyData = {
       "history": {
         "discoveryYear": "1669",
         "discoveredBy": "Hennig Brand",
-        "namedBy": "Derived from Greek Light-bearing"
+        "namedBy": "Fra gresk for «lysbærer»"
       },
       "stseContext": [
-        "Agriculture (Essential fertilizer)",
-        "Biology (DNA backbone/ATP)",
-        "Eutrophication"
+        "Landbruk (viktig gjødsel)",
+        "Biologi (DNA-ryggraden/ATP)",
+        "Overgjødsling (eutrofiering)"
       ],
       "commonUses": [
-        "Fertilizers",
-        "Matchboxes (Red P)",
-        "Steel production"
+        "Gjødsel",
+        "Fyrstikkesker (rød fosfor)",
+        "Stålproduksjon"
       ],
       "hazards": [
-        "P allotrope is highly toxic and pyrophoric (ignites in air)"
+        "Hvit fosfor er svært giftig og selvantenner i luft"
       ]
     }
   },
@@ -1191,22 +1191,22 @@ export const finallyData = {
         {
           "name": "S-32",
           "neutron": "16n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "S-33",
           "neutron": "17n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "S-34",
           "neutron": "18n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "S-36",
           "neutron": "20n",
-          "percent": "Stable"
+          "percent": "Stabil"
         }
       ]
     },
@@ -1237,21 +1237,21 @@ export const finallyData = {
     },
     "level4_history_stse": {
       "history": {
-        "discoveryYear": "Prehistoric",
-        "discoveredBy": "Ancient Civilizations",
-        "namedBy": "Antoine Lavoisier (established as element)"
+        "discoveryYear": "Forhistorisk",
+        "discoveredBy": "Oldtidssivilisasjoner",
+        "namedBy": "Antoine Lavoisier (fastslo at det var et grunnstoff)"
       },
       "stseContext": [
-        "Industrial Chemistry (Sulfuric acid production)",
-        "Environmental Science (Acid Rain/SO₂)"
+        "Industrikjemi (produksjon av svovelsyre)",
+        "Miljøfag (sur nedbør/SO₂)"
       ],
       "commonUses": [
-        "Fertilizers",
-        "Gunpowder",
-        "Vulcanization of rubber"
+        "Gjødsel",
+        "Krutt",
+        "Vulkanisering av gummi"
       ],
       "hazards": [
-        "SO₂ gas is toxic and corrosive"
+        "SO₂-gass er giftig og etsende"
       ]
     }
   },
@@ -1279,12 +1279,12 @@ export const finallyData = {
         {
           "name": "Cl-35",
           "neutron": "18n",
-          "percent": "Stable (75.8%)"
+          "percent": "Stabil (75.8%)"
         },
         {
           "name": "Cl-37",
           "neutron": "20n",
-          "percent": "Stable (24.2%)"
+          "percent": "Stabil (24.2%)"
         }
       ]
     },
@@ -1318,20 +1318,20 @@ export const finallyData = {
       "history": {
         "discoveryYear": "1774",
         "discoveredBy": "Carl Wilhelm Scheele",
-        "namedBy": "Humphry Davy (from Greek chloros)"
+        "namedBy": "Humphry Davy (fra gresk chloros)"
       },
       "stseContext": [
-        "Public Health (Water chlorination/Disinfection)",
-        "Chemical Warfare (WWI Choking gas)"
+        "Folkehelse (klorering/desinfeksjon av vann)",
+        "Kjemisk krigføring (kvelende gass i første verdenskrig)"
       ],
       "commonUses": [
-        "PVC (Plastics)",
-        "Bleach",
-        "Water purification"
+        "PVC (plast)",
+        "Blekemiddel",
+        "Vannrensing"
       ],
       "hazards": [
-        "Highly toxic gas",
-        "Pulmonary irritant"
+        "Svært giftig gass",
+        "Irriterer luftveiene"
       ]
     }
   },
@@ -1360,17 +1360,17 @@ export const finallyData = {
         {
           "name": "Ar-36",
           "neutron": "18n",
-          "percent": "Stable (0.334%)"
+          "percent": "Stabil (0.334%)"
         },
         {
           "name": "Ar-38",
           "neutron": "20n",
-          "percent": "Stable (0.063%)"
+          "percent": "Stabil (0.063%)"
         },
         {
           "name": "Ar-40",
           "neutron": "22n",
-          "percent": "Stable (99.60%)"
+          "percent": "Stabil (99.60%)"
         }
       ]
     },
@@ -1399,19 +1399,19 @@ export const finallyData = {
       "history": {
         "discoveryYear": "1894",
         "discoveredBy": "Lord Rayleigh & William Ramsay",
-        "namedBy": "From Greek argos (lazy/inactive)"
+        "namedBy": "Fra gresk argos (lat/uvirksom)"
       },
       "stseContext": [
-        "Preservation (Museum documents stored in Ar)",
-        "Atmospheric science"
+        "Konservering (museumsdokumenter oppbevares i argon)",
+        "Atmosfæreforskning"
       ],
       "commonUses": [
-        "Welding (Shielding gas)",
-        "Incandescent light bulbs",
-        "Double-pane windows"
+        "Sveising (dekkgass)",
+        "Glødepærer",
+        "Isolerglassvinduer"
       ],
       "hazards": [
-        "Asphyxiant in confined spaces"
+        "Kvelningsfare i trange rom"
       ]
     }
   },
@@ -1439,17 +1439,17 @@ export const finallyData = {
         {
           "name": "K-39",
           "neutron": "20n",
-          "percent": "Stable (93.26%)"
+          "percent": "Stabil (93.26%)"
         },
         {
           "name": "K-40",
           "neutron": "21n",
-          "percent": "Radioactive (0.012%)"
+          "percent": "Radioaktiv (0.012%)"
         },
         {
           "name": "K-41",
           "neutron": "22n",
-          "percent": "Stable (6.73%)"
+          "percent": "Stabil (6.73%)"
         }
       ]
     },
@@ -1478,20 +1478,20 @@ export const finallyData = {
       "history": {
         "discoveryYear": "1807",
         "discoveredBy": "Humphry Davy",
-        "namedBy": "Humphry Davy (from 'Potash')"
+        "namedBy": "Humphry Davy (fra «pottaske»)"
       },
       "stseContext": [
-        "Agriculture (NPK Fertilizers)",
-        "Geology (K-Ar dating)",
-        "Biology (Nerve transmission)"
+        "Landbruk (NPK-gjødsel)",
+        "Geologi (K-Ar-datering)",
+        "Biologi (nervesignaler)"
       ],
       "commonUses": [
-        "Fertilizers",
-        "Soaps",
-        "Gunpowder (KNO₃)"
+        "Gjødsel",
+        "Såper",
+        "Krutt (KNO₃)"
       ],
       "hazards": [
-        "Reacts violently with water"
+        "Reagerer voldsomt med vann"
       ]
     }
   },
@@ -1519,27 +1519,27 @@ export const finallyData = {
         {
           "name": "Ca-40",
           "neutron": "20n",
-          "percent": "Stable (96.94%)"
+          "percent": "Stabil (96.94%)"
         },
         {
           "name": "Ca-42",
           "neutron": "22n",
-          "percent": "Stable (0.647%)"
+          "percent": "Stabil (0.647%)"
         },
         {
           "name": "Ca-43",
           "neutron": "23n",
-          "percent": "Stable (0.135%)"
+          "percent": "Stabil (0.135%)"
         },
         {
           "name": "Ca-44",
           "neutron": "24n",
-          "percent": "Stable (2.086%)"
+          "percent": "Stabil (2.086%)"
         },
         {
           "name": "Ca-48",
           "neutron": "28n",
-          "percent": "Radioactive (0.187%)"
+          "percent": "Radioaktiv (0.187%)"
         }
       ]
     },
@@ -1568,19 +1568,19 @@ export const finallyData = {
       "history": {
         "discoveryYear": "1808",
         "discoveredBy": "Humphry Davy",
-        "namedBy": "From Latin calx (lime)"
+        "namedBy": "Fra latin calx (kalk)"
       },
       "stseContext": [
-        "Construction (Concrete/Cement chemistry)",
-        "Human Anatomy (Bones/Teeth structure)"
+        "Byggebransjen (betong-/sementkjemi)",
+        "Menneskekroppen (bein og tenner)"
       ],
       "commonUses": [
-        "Cement",
-        "Steelmaking (Desulfurization)",
-        "Dietary supplements"
+        "Sement",
+        "Stålproduksjon (avsvovling)",
+        "Kosttilskudd"
       ],
       "hazards": [
-        "Reacts with water (slowly compared to Na/K)"
+        "Reagerer med vann (langsomt sammenlignet med Na/K)"
       ]
     }
   },
@@ -1593,7 +1593,7 @@ export const finallyData = {
       "group": 3,
       "period": "4",
       "phaseAtSTP": "Fast stoff",
-      "valenceElectrons": "Variable (outer s + d)",
+      "valenceElectrons": "Varierende (ytre s + d)",
       "commonIons": "Sc³⁺ (Skandium)"
     },
     "level2_atomic": {
@@ -1608,7 +1608,7 @@ export const finallyData = {
         {
           "name": "Sc-45",
           "neutron": "24n",
-          "percent": "Stable"
+          "percent": "Stabil"
         }
       ]
     },
@@ -1640,17 +1640,17 @@ export const finallyData = {
       "history": {
         "discoveryYear": "1879",
         "discoveredBy": "Lars Fredrik Nilson",
-        "namedBy": "From Latin Scandia (Scandinavia)"
+        "namedBy": "Fra latin Scandia (Skandinavia)"
       },
       "stseContext": [
-        "Prediction validation (Mendeleev predicted it as 'Eka-boron')"
+        "Bekreftet forutsigelse (Mendelejev forutsa det som «eka-bor»)"
       ],
       "commonUses": [
-        "Aerospace alloys (Aluminum-Scandium for MiG fighters)",
-        "Stadium lighting"
+        "Flylegeringer (aluminium-scandium i MiG-jagerfly)",
+        "Stadionbelysning"
       ],
       "hazards": [
-        "Elemental dust is flammable"
+        "Støv av grunnstoffet er brannfarlig"
       ]
     }
   },
@@ -1663,7 +1663,7 @@ export const finallyData = {
       "group": 4,
       "period": "4",
       "phaseAtSTP": "Fast stoff",
-      "valenceElectrons": "Variable (outer s + d)",
+      "valenceElectrons": "Varierende (ytre s + d)",
       "commonIons": "Ti³⁺ (Titan(III)), Ti⁴⁺ (Titan(IV))"
     },
     "level2_atomic": {
@@ -1678,27 +1678,27 @@ export const finallyData = {
         {
           "name": "Ti-46",
           "neutron": "24n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Ti-47",
           "neutron": "25n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Ti-48",
           "neutron": "26n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Ti-49",
           "neutron": "27n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Ti-50",
           "neutron": "28n",
-          "percent": "Stable"
+          "percent": "Stabil"
         }
       ]
     },
@@ -1730,19 +1730,19 @@ export const finallyData = {
       "history": {
         "discoveryYear": "1791",
         "discoveredBy": "William Gregor",
-        "namedBy": "Martin Heinrich Klaproth (Titans of mythology)"
+        "namedBy": "Martin Heinrich Klaproth (etter titanene i mytologien)"
       },
       "stseContext": [
-        "Medical Engineering (Biocompatible implants)",
-        "Aerospace (High strength-to-weight ratio)"
+        "Medisinsk teknologi (biokompatible implantater)",
+        "Fly og romfart (høy styrke i forhold til vekt)"
       ],
       "commonUses": [
-        "Joint replacements",
-        "Aircraft engines",
+        "Leddproteser",
+        "Flymotorer",
         "Pigment (TiO₂)"
       ],
       "hazards": [
-        "Nontoxic (biologically inert)"
+        "Ikke giftig (biologisk inert)"
       ]
     }
   },
@@ -1755,7 +1755,7 @@ export const finallyData = {
       "group": 5,
       "period": "4",
       "phaseAtSTP": "Fast stoff",
-      "valenceElectrons": "Variable (outer s + d)",
+      "valenceElectrons": "Varierende (ytre s + d)",
       "commonIons": "V²⁺ (Vanadium(II)), V³⁺ (Vanadium(III))"
     },
     "level2_atomic": {
@@ -1770,12 +1770,12 @@ export const finallyData = {
         {
           "name": "V-50",
           "neutron": "27n",
-          "percent": "Radioactive"
+          "percent": "Radioaktiv"
         },
         {
           "name": "V-51",
           "neutron": "28n",
-          "percent": "Stable"
+          "percent": "Stabil"
         }
       ]
     },
@@ -1808,17 +1808,17 @@ export const finallyData = {
       "history": {
         "discoveryYear": "1801",
         "discoveredBy": "Andrés Manuel del Río",
-        "namedBy": "Nils Gabriel Sefström (Vanadis, Norse goddess)"
+        "namedBy": "Nils Gabriel Sefström (Vanadis, norrøn gudinne)"
       },
       "stseContext": [
-        "Materials Science (High-speed steel tools)"
+        "Materialteknologi (hurtigstålverktøy)"
       ],
       "commonUses": [
         "Ferrovanadium alloys (Tools, Axles)",
-        "Sulfuric acid catalyst (V₂O₅)"
+        "Katalysator for svovelsyre (V₂O₅)"
       ],
       "hazards": [
-        "Compounds (especially V₂O₅) are toxic"
+        "Forbindelser (særlig V₂O₅) er giftige"
       ]
     }
   },
@@ -1831,7 +1831,7 @@ export const finallyData = {
       "group": 6,
       "period": "4",
       "phaseAtSTP": "Fast stoff",
-      "valenceElectrons": "Variable (outer s + d)",
+      "valenceElectrons": "Varierende (ytre s + d)",
       "commonIons": "Cr²⁺ (Krom(II)), Cr³⁺ (Krom(III))"
     },
     "level2_atomic": {
@@ -1846,22 +1846,22 @@ export const finallyData = {
         {
           "name": "Cr-50",
           "neutron": "26n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Cr-52",
           "neutron": "28n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Cr-53",
           "neutron": "29n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Cr-54",
           "neutron": "30n",
-          "percent": "Stable"
+          "percent": "Stabil"
         }
       ]
     },
@@ -1896,24 +1896,24 @@ export const finallyData = {
       "history": {
         "discoveryYear": "1797",
         "discoveredBy": "Louis-Nicolas Vauquelin",
-        "namedBy": "From Greek chroma (color)"
+        "namedBy": "Fra gresk chroma (farge)"
       },
       "stseContext": [
-        "Corrosion protection (Stainless steel passivation)",
-        "Environmental Toxicology (Hexavalent chromium)"
+        "Korrosjonsbeskyttelse (passivering av rustfritt stål)",
+        "Miljøtoksikologi (seksverdig krom)"
       ],
       "commonUses": [
-        "Stainless steel (minimum 10.5%)",
-        "Chrome plating",
-        "Pigments"
+        "Rustfritt stål (minst 10.5 %)",
+        "Forkromming",
+        "Pigmenter"
       ],
       "hazards": [
-        "Cr(VI) is carcinogenic and highly toxic",
-        "Cr(III) essentiality debated in modern literature"
+        "Cr(VI) er kreftframkallende og svært giftig",
+        "Om Cr(III) er essensielt, diskuteres i nyere forskning"
       ]
     },
-    "biologicalRole": "Cr(III) was traditionally considered an essential trace element, but modern reviews (EFSA 2014, NAS 2001) have questioned this; no clear biochemical function has been established.",
-    "chemistryNotes": "Cr(VI) compounds (chromates, dichromates) are strong oxidizers and known human carcinogens. Cr(III) is much less toxic."
+    "biologicalRole": "Cr(III) ble tradisjonelt regnet som et essensielt sporstoff, men nyere gjennomganger (EFSA 2014, NAS 2001) har sådd tvil om dette; ingen klar biokjemisk funksjon er påvist.",
+    "chemistryNotes": "Cr(VI)-forbindelser (kromater, dikromater) er sterke oksidasjonsmidler og kjente kreftframkallende stoffer. Cr(III) er langt mindre giftig."
   },
   "25": {
     "id": 25,
@@ -1924,7 +1924,7 @@ export const finallyData = {
       "group": 7,
       "period": "4",
       "phaseAtSTP": "Fast stoff",
-      "valenceElectrons": "Variable (outer s + d)",
+      "valenceElectrons": "Varierende (ytre s + d)",
       "commonIons": "Mn²⁺ (Mangan(II)), Mn³⁺ (Mangan(III))"
     },
     "level2_atomic": {
@@ -1939,7 +1939,7 @@ export const finallyData = {
         {
           "name": "Mn-55",
           "neutron": "30n",
-          "percent": "Stable"
+          "percent": "Stabil"
         }
       ]
     },
@@ -1975,19 +1975,19 @@ export const finallyData = {
       "history": {
         "discoveryYear": "1774",
         "discoveredBy": "Johan Gottlieb Gahn",
-        "namedBy": "Derived from Magnesia"
+        "namedBy": "Avledet av Magnesia"
       },
       "stseContext": [
-        "Metallurgy (Essential for steel strength)",
-        "Batteries (Alkaline cells)"
+        "Metallurgi (avgjørende for styrken i stål)",
+        "Batterier (alkaliske celler)"
       ],
       "commonUses": [
-        "Steel alloys",
-        "Aluminum beverage cans",
-        "Dry cell batteries (MnO₂)"
+        "Stållegeringer",
+        "Aluminiumsbokser",
+        "Tørrbatterier (MnO₂)"
       ],
       "hazards": [
-        "Manganism (neurotoxicity) from chronic dust inhalation"
+        "Manganisme (nerveskade) ved langvarig innånding av støv"
       ]
     }
   },
@@ -2000,7 +2000,7 @@ export const finallyData = {
       "group": 8,
       "period": "4",
       "phaseAtSTP": "Fast stoff",
-      "valenceElectrons": "Variable (outer s + d)",
+      "valenceElectrons": "Varierende (ytre s + d)",
       "commonIons": "Fe²⁺ (Jern(II)), Fe³⁺ (Jern(III))"
     },
     "level2_atomic": {
@@ -2015,22 +2015,22 @@ export const finallyData = {
         {
           "name": "Fe-54",
           "neutron": "28n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Fe-56",
           "neutron": "30n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Fe-57",
           "neutron": "31n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Fe-58",
           "neutron": "32n",
-          "percent": "Stable"
+          "percent": "Stabil"
         }
       ]
     },
@@ -2060,22 +2060,22 @@ export const finallyData = {
     },
     "level4_history_stse": {
       "history": {
-        "discoveryYear": "Prehistoric (~4000 BCE)",
-        "discoveredBy": "Ancient Civilizations (Iron Age)",
-        "namedBy": "From Anglo-Saxon iren (Symbol Fe from Latin ferrum)"
+        "discoveryYear": "Forhistorisk (~4000 f.Kr.)",
+        "discoveredBy": "Oldtidssivilisasjoner (jernalderen)",
+        "namedBy": "Fra gammelengelsk iren (symbolet Fe fra latin ferrum)"
       },
       "stseContext": [
-        "Civilization development (Steel infrastructure)",
-        "Biology (Hemoglobin/Oxygen transport)"
+        "Sivilisasjonsutvikling (infrastruktur av stål)",
+        "Biologi (hemoglobin/oksygentransport)"
       ],
       "commonUses": [
-        "Construction (Steel)",
-        "Vehicles",
-        "Machinery"
+        "Byggebransjen (stål)",
+        "Kjøretøy",
+        "Maskineri"
       ],
       "hazards": [
-        "Low toxicity",
-        "acute overdose toxic"
+        "Lav giftighet",
+        "giftig ved akutt overdose"
       ]
     }
   },
@@ -2088,7 +2088,7 @@ export const finallyData = {
       "group": 9,
       "period": "4",
       "phaseAtSTP": "Fast stoff",
-      "valenceElectrons": "Variable (outer s + d)",
+      "valenceElectrons": "Varierende (ytre s + d)",
       "commonIons": "Co²⁺ (Kobolt(II)), Co³⁺ (Kobolt(III))"
     },
     "level2_atomic": {
@@ -2103,7 +2103,7 @@ export const finallyData = {
         {
           "name": "Co-59",
           "neutron": "32n",
-          "percent": "Stable"
+          "percent": "Stabil"
         }
       ]
     },
@@ -2136,21 +2136,21 @@ export const finallyData = {
       "history": {
         "discoveryYear": "1735",
         "discoveredBy": "Georg Brandt",
-        "namedBy": "From German Kobold (goblin/spirit)"
+        "namedBy": "Fra tysk Kobold (nisse/ånd)"
       },
       "stseContext": [
-        "Renewable Energy (EV Batteries)",
-        "Medical (Radiation therapy Co-60)",
-        "Biology (Vitamin B12)"
+        "Fornybar energi (elbilbatterier)",
+        "Medisin (strålebehandling med Co-60)",
+        "Biologi (vitamin B12)"
       ],
       "commonUses": [
-        "Lithium-ion battery cathodes",
-        "Superalloys (Turbines)",
-        "Blue pigments"
+        "Katoder i litiumionbatterier",
+        "Superlegeringer (turbiner)",
+        "Blå pigmenter"
       ],
       "hazards": [
-        "Toxic",
-        "Skin sensitizer"
+        "Giftig",
+        "Kan gi hudallergi"
       ]
     }
   },
@@ -2163,7 +2163,7 @@ export const finallyData = {
       "group": 10,
       "period": "4",
       "phaseAtSTP": "Fast stoff",
-      "valenceElectrons": "Variable (outer s + d)",
+      "valenceElectrons": "Varierende (ytre s + d)",
       "commonIons": "Ni²⁺ (Nikkel(II)), Ni³⁺ (Nikkel(III))"
     },
     "level2_atomic": {
@@ -2178,27 +2178,27 @@ export const finallyData = {
         {
           "name": "Ni-58",
           "neutron": "30n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Ni-60",
           "neutron": "32n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Ni-61",
           "neutron": "33n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Ni-62",
           "neutron": "34n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Ni-64",
           "neutron": "36n",
-          "percent": "Stable"
+          "percent": "Stabil"
         }
       ]
     },
@@ -2230,21 +2230,21 @@ export const finallyData = {
       "history": {
         "discoveryYear": "1751",
         "discoveredBy": "Axel Fredrik Cronstedt",
-        "namedBy": "From Kupfernickel (Devil's copper)"
+        "namedBy": "Fra Kupfernickel («djevelens kopper»)"
       },
       "stseContext": [
-        "Currency (Coins)",
-        "Alloys (Stainless steel)",
-        "Catalysis (Hydrogenation)"
+        "Penger (mynter)",
+        "Legeringer (rustfritt stål)",
+        "Katalyse (hydrogenering)"
       ],
       "commonUses": [
-        "Stainless steel",
-        "Batteries",
-        "Plating",
-        "Coins"
+        "Rustfritt stål",
+        "Batterier",
+        "Overflatebelegg",
+        "Mynter"
       ],
       "hazards": [
-        "Common allergen (contact dermatitis)"
+        "Vanlig allergen (kontakteksem)"
       ]
     }
   },
@@ -2257,7 +2257,7 @@ export const finallyData = {
       "group": 11,
       "period": "4",
       "phaseAtSTP": "Fast stoff",
-      "valenceElectrons": "Variable (outer s + d)",
+      "valenceElectrons": "Varierende (ytre s + d)",
       "commonIons": "Cu⁺ (Kopper(I)), Cu²⁺ (Kopper(II))"
     },
     "level2_atomic": {
@@ -2272,12 +2272,12 @@ export const finallyData = {
         {
           "name": "Cu-63",
           "neutron": "34n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Cu-65",
           "neutron": "36n",
-          "percent": "Stable"
+          "percent": "Stabil"
         }
       ]
     },
@@ -2307,22 +2307,22 @@ export const finallyData = {
     },
     "level4_history_stse": {
       "history": {
-        "discoveryYear": "Prehistoric (~9000 BCE)",
-        "discoveredBy": "Middle Eastern Civilizations",
-        "namedBy": "From Latin Cyprium (Metal of Cyprus)"
+        "discoveryYear": "Forhistorisk (~9000 f.Kr.)",
+        "discoveredBy": "Sivilisasjoner i Midtøsten",
+        "namedBy": "Fra latin Cyprium («metallet fra Kypros»)"
       },
       "stseContext": [
-        "Electrification (Global grid)",
-        "Antimicrobial properties (Hospital surfaces)"
+        "Elektrifisering (strømnett verden over)",
+        "Antibakterielle egenskaper (sykehusoverflater)"
       ],
       "commonUses": [
-        "Wiring",
-        "Plumbing",
-        "Alloys (Bronze/Brass)"
+        "Ledninger",
+        "Rørleggerarbeid",
+        "Legeringer (bronse/messing)"
       ],
       "hazards": [
-        "Toxic to invertebrates/aquatic life",
-        "essential for humans"
+        "Giftig for virvelløse dyr og vannlevende organismer",
+        "essensielt for mennesker"
       ]
     }
   },
@@ -2335,7 +2335,7 @@ export const finallyData = {
       "group": 12,
       "period": "4",
       "phaseAtSTP": "Fast stoff",
-      "valenceElectrons": "2 (d-subshell is full)",
+      "valenceElectrons": "2 (d-underskallet er fullt)",
       "commonIons": "Zn²⁺ (Sink)"
     },
     "level2_atomic": {
@@ -2350,27 +2350,27 @@ export const finallyData = {
         {
           "name": "Zn-64",
           "neutron": "34n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Zn-66",
           "neutron": "36n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Zn-67",
           "neutron": "37n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Zn-68",
           "neutron": "38n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Zn-70",
           "neutron": "40n",
-          "percent": "Stable"
+          "percent": "Stabil"
         }
       ]
     },
@@ -2399,21 +2399,21 @@ export const finallyData = {
     },
     "level4_history_stse": {
       "history": {
-        "discoveryYear": "~1000 CE (India); 1746 (Europe isolation)",
-        "discoveredBy": "Indian metallurgists; Andreas Sigismund Marggraf",
-        "namedBy": "Paracelsus (from German Zinke)"
+        "discoveryYear": "~1000 e.Kr. (India); 1746 (isolert i Europa)",
+        "discoveredBy": "Indiske metallurger; Andreas Sigismund Marggraf",
+        "namedBy": "Paracelsus (fra tysk Zinke)"
       },
       "stseContext": [
-        "Corrosion protection (Sacrificial anode)",
-        "Biochemistry (Enzyme cofactor)"
+        "Korrosjonsbeskyttelse (offeranode)",
+        "Biokjemi (enzymkofaktor)"
       ],
       "commonUses": [
-        "Galvanizing steel",
-        "Die-casting",
-        "Brass alloy"
+        "Galvanisering av stål",
+        "Trykkstøping",
+        "Messinglegering"
       ],
       "hazards": [
-        "Metal fume fever (from welding)"
+        "Metallrøykfeber (fra sveising)"
       ]
     }
   },
@@ -2441,12 +2441,12 @@ export const finallyData = {
         {
           "name": "Ga-69",
           "neutron": "38n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Ga-71",
           "neutron": "40n",
-          "percent": "Stable"
+          "percent": "Stabil"
         }
       ]
     },
@@ -2478,19 +2478,19 @@ export const finallyData = {
       "history": {
         "discoveryYear": "1875",
         "discoveredBy": "Paul-Émile Lecoq de Boisbaudran",
-        "namedBy": "Lecoq de Boisbaudran (Gallia/France)"
+        "namedBy": "Lecoq de Boisbaudran (Gallia/Frankrike)"
       },
       "stseContext": [
-        "Semiconductor physics (LEDs/Lasers)",
-        "Mendeleev's 'Eka-aluminum'"
+        "Halvlederfysikk (LED/lasere)",
+        "Mendelejevs «eka-aluminium»"
       ],
       "commonUses": [
-        "Blue/Violet LEDs (GaN)",
-        "Integrated circuits",
-        "High-temp thermometers"
+        "Blå/fiolette LED-lys (GaN)",
+        "Integrerte kretser",
+        "Høytemperaturtermometre"
       ],
       "hazards": [
-        "Corrosive to aluminum (liquid metal embrittlement)"
+        "Tærer på aluminium (gjør metallet sprøtt)"
       ]
     }
   },
@@ -2519,22 +2519,22 @@ export const finallyData = {
         {
           "name": "Ge-70",
           "neutron": "38n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Ge-72",
           "neutron": "40n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Ge-73",
           "neutron": "41n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Ge-74",
           "neutron": "42n",
-          "percent": "Stable"
+          "percent": "Stabil"
         }
       ]
     },
@@ -2566,19 +2566,19 @@ export const finallyData = {
       "history": {
         "discoveryYear": "1886",
         "discoveredBy": "Clemens Winkler",
-        "namedBy": "Winkler (Germania/Germany)"
+        "namedBy": "Winkler (Germania/Tyskland)"
       },
       "stseContext": [
-        "Electronics history (First transistors were Ge)",
-        "Fiber optics"
+        "Elektronikkhistorie (de første transistorene var av germanium)",
+        "Fiberoptikk"
       ],
       "commonUses": [
-        "Fiber optics",
-        "Infrared optics",
-        "Polymerization catalysts"
+        "Fiberoptikk",
+        "Infrarød optikk",
+        "Polymeriseringskatalysatorer"
       ],
       "hazards": [
-        "Some organic compounds toxic"
+        "Noen organiske forbindelser er giftige"
       ]
     }
   },
@@ -2607,7 +2607,7 @@ export const finallyData = {
         {
           "name": "As-75",
           "neutron": "42n",
-          "percent": "Stable"
+          "percent": "Stabil"
         }
       ]
     },
@@ -2629,7 +2629,7 @@ export const finallyData = {
         "electronegativity": 2.18,
         "firstIonization": "947 kJ/mol",
         "density": "5.727 g/cm³",
-        "meltingPoint": "616°C (sublimes)",
+        "meltingPoint": "616°C (sublimerer)",
         "boilingPoint": "N/A",
         "electronAffinity": "78 kJ/mol",
         "atomicRadius": "114 pm",
@@ -2638,22 +2638,22 @@ export const finallyData = {
     },
     "level4_history_stse": {
       "history": {
-        "discoveryYear": "~1250 (Isolated)",
-        "discoveredBy": "Albertus Magnus (attributed)",
-        "namedBy": "From Persian zarnikh (yellow orpiment)"
+        "discoveryYear": "~1250 (isolert)",
+        "discoveredBy": "Albertus Magnus (tilskrevet)",
+        "namedBy": "Fra persisk zarnikh (gul auripigment)"
       },
       "stseContext": [
-        "Toxicology (Historical poison)",
-        "Semiconductor doping (n-type)"
+        "Toksikologi (historisk gift)",
+        "Doping av halvledere (n-type)"
       ],
       "commonUses": [
-        "Semiconductors (GaAs)",
-        "Wood preservatives (historical)",
-        "Alloys"
+        "Halvledere (GaAs)",
+        "Treimpregnering (historisk)",
+        "Legeringer"
       ],
       "hazards": [
-        "Highly toxic",
-        "Carcinogenic"
+        "Svært giftig",
+        "Kreftframkallende"
       ]
     }
   },
@@ -2682,32 +2682,32 @@ export const finallyData = {
         {
           "name": "Se-74",
           "neutron": "40n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Se-76",
           "neutron": "42n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Se-77",
           "neutron": "43n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Se-78",
           "neutron": "44n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Se-80",
           "neutron": "46n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Se-82",
           "neutron": "48n",
-          "percent": "Stable"
+          "percent": "Stabil"
         }
       ]
     },
@@ -2728,7 +2728,7 @@ export const finallyData = {
       "physical": {
         "electronegativity": 2.55,
         "firstIonization": "941 kJ/mol",
-        "density": "4.81 g/cm³ (gray)",
+        "density": "4.81 g/cm³ (grå)",
         "meltingPoint": "220.8°C",
         "boilingPoint": "685°C",
         "electronAffinity": "195 kJ/mol",
@@ -2740,20 +2740,20 @@ export const finallyData = {
       "history": {
         "discoveryYear": "1817",
         "discoveredBy": "Jöns Jakob Berzelius",
-        "namedBy": "From Greek selene (Moon)"
+        "namedBy": "Fra gresk selene (månen)"
       },
       "stseContext": [
-        "Xerox process (Photoconductivity)",
-        "Biological trace element"
+        "Xerox-prosessen (fotoledningsevne)",
+        "Biologisk sporstoff"
       ],
       "commonUses": [
-        "Photocopying",
-        "Glass decolorizing",
-        "Solar cells"
+        "Fotokopiering",
+        "Avfarging av glass",
+        "Solceller"
       ],
       "hazards": [
-        "Toxic in large amounts",
-        "essential in trace amounts"
+        "Giftig i store mengder",
+        "essensielt i spormengder"
       ]
     }
   },
@@ -2781,12 +2781,12 @@ export const finallyData = {
         {
           "name": "Br-79",
           "neutron": "44n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Br-81",
           "neutron": "46n",
-          "percent": "Stable"
+          "percent": "Stabil"
         }
       ]
     },
@@ -2808,7 +2808,7 @@ export const finallyData = {
       "physical": {
         "electronegativity": 2.96,
         "firstIonization": "1140 kJ/mol",
-        "density": "3.1028 g/cm³ (liquid)",
+        "density": "3.1028 g/cm³ (flytende)",
         "meltingPoint": "-7.2°C",
         "boilingPoint": "58.8°C",
         "electronAffinity": "324.6 kJ/mol",
@@ -2820,20 +2820,20 @@ export const finallyData = {
       "history": {
         "discoveryYear": "1826",
         "discoveredBy": "Antoine Jérôme Balard",
-        "namedBy": "From Greek bromos (stench)"
+        "namedBy": "Fra gresk bromos (stank)"
       },
       "stseContext": [
-        "Flame retardants",
-        "Ozone depletion"
+        "Flammehemmere",
+        "Nedbryting av ozonlaget"
       ],
       "commonUses": [
-        "Flame retardants",
-        "Drilling fluids",
-        "Photographic film (AgBr)"
+        "Flammehemmere",
+        "Borevæsker",
+        "Fotografisk film (AgBr)"
       ],
       "hazards": [
-        "Corrosive liquid",
-        "vapor is highly toxic"
+        "Etsende væske",
+        "dampen er svært giftig"
       ]
     }
   },
@@ -2862,32 +2862,32 @@ export const finallyData = {
         {
           "name": "Kr-78",
           "neutron": "42n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Kr-80",
           "neutron": "44n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Kr-82",
           "neutron": "46n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Kr-83",
           "neutron": "47n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Kr-84",
           "neutron": "48n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Kr-86",
           "neutron": "50n",
-          "percent": "Stable"
+          "percent": "Stabil"
         }
       ]
     },
@@ -2918,19 +2918,19 @@ export const finallyData = {
       "history": {
         "discoveryYear": "1898",
         "discoveredBy": "William Ramsay & Morris Travers",
-        "namedBy": "From Greek kryptos (hidden)"
+        "namedBy": "Fra gresk kryptos (skjult)"
       },
       "stseContext": [
-        "Measurement standards (Meter was defined by Kr-86 light 1960-1983)"
+        "Målestandarder (meteren ble definert med Kr-86-lys 1960-1983)"
       ],
       "commonUses": [
-        "High-speed photography flashes",
-        "Fluorescent bulbs",
-        "Double-pane windows"
+        "Blits for høyhastighetsfoto",
+        "Lysstoffrør",
+        "Isolerglassvinduer"
       ],
       "hazards": [
-        "Asphyxiant",
-        "Radioactive ⁸⁵Kr is a fission product"
+        "Kvelende gass",
+        "Radioaktiv ⁸⁵Kr er et fisjonsprodukt"
       ]
     }
   },
@@ -2958,12 +2958,12 @@ export const finallyData = {
         {
           "name": "Rb-85",
           "neutron": "48n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Rb-87",
           "neutron": "50n",
-          "percent": "Radioactive"
+          "percent": "Radioaktiv"
         }
       ]
     },
@@ -2992,19 +2992,19 @@ export const finallyData = {
       "history": {
         "discoveryYear": "1861",
         "discoveredBy": "Robert Bunsen & Gustav Kirchhoff",
-        "namedBy": "From Latin rubidius (deep red, from spectrum)"
+        "namedBy": "Fra latin rubidius (dyprød, etter spekteret)"
       },
       "stseContext": [
-        "Geochronology (Dating of rocks/minerals)",
-        "Atomic clocks"
+        "Geokronologi (datering av bergarter og mineraler)",
+        "Atomur"
       ],
       "commonUses": [
-        "Vacuum tube getters",
-        "Photocells",
-        "Atomic clocks"
+        "Gettere i vakuumrør",
+        "Fotoceller",
+        "Atomur"
       ],
       "hazards": [
-        "Reacts violently with water (ignites spontaneously)"
+        "Reagerer voldsomt med vann (selvantenner)"
       ]
     }
   },
@@ -3032,22 +3032,22 @@ export const finallyData = {
         {
           "name": "Sr-84",
           "neutron": "46n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Sr-86",
           "neutron": "48n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Sr-87",
           "neutron": "49n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Sr-88",
           "neutron": "50n",
-          "percent": "Stable"
+          "percent": "Stabil"
         }
       ]
     },
@@ -3074,21 +3074,21 @@ export const finallyData = {
     },
     "level4_history_stse": {
       "history": {
-        "discoveryYear": "1790 (identified); 1808 (isolated)",
-        "discoveredBy": "Adair Crawford (Id.); Humphry Davy (Iso.)",
-        "namedBy": "From Strontian, Scotland"
+        "discoveryYear": "1790 (påvist); 1808 (isolert)",
+        "discoveredBy": "Adair Crawford (påvist); Humphry Davy (isolert)",
+        "namedBy": "Fra Strontian i Skottland"
       },
       "stseContext": [
-        "Nuclear fallout tracking (Sr-90 mimics Calcium in bones)",
-        "Fireworks"
+        "Sporing av radioaktivt nedfall (Sr-90 etterligner kalsium i beinvev)",
+        "Fyrverkeri"
       ],
       "commonUses": [
-        "Red fireworks/flares",
-        "Glow-in-the-dark paints (SrAl₂O₄)"
+        "Rødt fyrverkeri/nødbluss",
+        "Selvlysende maling (SrAl₂O₄)"
       ],
       "hazards": [
-        "Sr-90 is a dangerous radiotoxin",
-        "elemental Sr reacts with water"
+        "Sr-90 er et farlig radioaktivt giftstoff",
+        "metallisk Sr reagerer med vann"
       ]
     }
   },
@@ -3101,7 +3101,7 @@ export const finallyData = {
       "group": 3,
       "period": "5",
       "phaseAtSTP": "Fast stoff",
-      "valenceElectrons": "Variable (outer s + d)",
+      "valenceElectrons": "Varierende (ytre s + d)",
       "commonIons": "Y³⁺ (Yttrium)"
     },
     "level2_atomic": {
@@ -3116,7 +3116,7 @@ export const finallyData = {
         {
           "name": "Y-89",
           "neutron": "50n",
-          "percent": "Stable"
+          "percent": "Stabil"
         }
       ]
     },
@@ -3148,20 +3148,20 @@ export const finallyData = {
       "history": {
         "discoveryYear": "1794",
         "discoveredBy": "Johan Gadolin",
-        "namedBy": "From Ytterby, Sweden"
+        "namedBy": "Fra Ytterby i Sverige"
       },
       "stseContext": [
-        "Superconductors (YBCO)",
+        "Superledere (YBCO)",
         "LEDs"
       ],
       "commonUses": [
-        "Red phosphors (CRTs/LEDs)",
-        "Laser crystals (Nd:YAG)",
-        "Superconductors"
+        "Røde fosforer (CRT-skjermer/LED)",
+        "Laserkrystaller (Nd:YAG)",
+        "Superledere"
       ],
       "hazards": [
-        "Compounds can be toxic",
-        "dust is flammable"
+        "Forbindelser kan være giftige",
+        "støv er brannfarlig"
       ]
     }
   },
@@ -3174,7 +3174,7 @@ export const finallyData = {
       "group": 4,
       "period": "5",
       "phaseAtSTP": "Fast stoff",
-      "valenceElectrons": "Variable (outer s + d)",
+      "valenceElectrons": "Varierende (ytre s + d)",
       "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "+4"
     },
@@ -3190,22 +3190,22 @@ export const finallyData = {
         {
           "name": "Zr-90",
           "neutron": "50n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Zr-91",
           "neutron": "51n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Zr-92",
           "neutron": "52n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Zr-94",
           "neutron": "54n",
-          "percent": "Stable"
+          "percent": "Stabil"
         }
       ]
     },
@@ -3237,20 +3237,20 @@ export const finallyData = {
       "history": {
         "discoveryYear": "1789",
         "discoveredBy": "Martin Heinrich Klaproth",
-        "namedBy": "From Persian zargun (gold-colored)"
+        "namedBy": "Fra persisk zargun (gullfarget)"
       },
       "stseContext": [
-        "Nuclear energy (Fuel rod cladding due to low neutron absorption)",
-        "Gemstones"
+        "Kjernekraft (kapsling av brenselstaver på grunn av lav nøytronabsorpsjon)",
+        "Edelstener"
       ],
       "commonUses": [
-        "Nuclear fuel cladding",
-        "Chemical piping",
-        "Fake diamonds (CZ)"
+        "Kapsling av kjernebrensel",
+        "Kjemikalierør",
+        "Falske diamanter (CZ)"
       ],
       "hazards": [
-        "Powder is highly flammable/explosive",
-        "biologically inert"
+        "Pulver er svært brannfarlig/eksplosivt",
+        "biologisk inert"
       ]
     }
   },
@@ -3263,7 +3263,7 @@ export const finallyData = {
       "group": 5,
       "period": "5",
       "phaseAtSTP": "Fast stoff",
-      "valenceElectrons": "Variable (outer s + d)",
+      "valenceElectrons": "Varierende (ytre s + d)",
       "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "+5"
     },
@@ -3279,7 +3279,7 @@ export const finallyData = {
         {
           "name": "Nb-93",
           "neutron": "52n",
-          "percent": "Stable"
+          "percent": "Stabil"
         }
       ]
     },
@@ -3312,19 +3312,19 @@ export const finallyData = {
       "history": {
         "discoveryYear": "1801",
         "discoveredBy": "Charles Hatchett",
-        "namedBy": "Niobe (daughter of Tantalus)"
+        "namedBy": "Niobe (datter av Tantalos)"
       },
       "stseContext": [
-        "MRI Technology (Superconducting magnets)",
-        "Steel production"
+        "MR-teknologi (superledende magneter)",
+        "Stålproduksjon"
       ],
       "commonUses": [
-        "Superconducting magnets (MRI)",
-        "Pipelines",
-        "Hypoallergenic jewelry"
+        "Superledende magneter (MR)",
+        "Rørledninger",
+        "Allergivennlige smykker"
       ],
       "hazards": [
-        "Dust causes eye/skin irritation"
+        "Støv irriterer øyne og hud"
       ]
     }
   },
@@ -3337,7 +3337,7 @@ export const finallyData = {
       "group": 6,
       "period": "5",
       "phaseAtSTP": "Fast stoff",
-      "valenceElectrons": "Variable (outer s + d)",
+      "valenceElectrons": "Varierende (ytre s + d)",
       "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "+6"
     },
@@ -3353,37 +3353,37 @@ export const finallyData = {
         {
           "name": "Mo-92",
           "neutron": "50n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Mo-94",
           "neutron": "52n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Mo-95",
           "neutron": "53n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Mo-96",
           "neutron": "54n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Mo-97",
           "neutron": "55n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Mo-98",
           "neutron": "56n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Mo-100",
           "neutron": "58n",
-          "percent": "Stable"
+          "percent": "Stabil"
         }
       ]
     },
@@ -3417,19 +3417,19 @@ export const finallyData = {
       "history": {
         "discoveryYear": "1778",
         "discoveredBy": "Carl Wilhelm Scheele",
-        "namedBy": "From Greek molybdos (lead-like)"
+        "namedBy": "Fra gresk molybdos (blylignende)"
       },
       "stseContext": [
-        "Enzymatic function (Essential for nitrogen fixation in plants)"
+        "Enzymfunksjon (nødvendig for nitrogenfiksering i planter)"
       ],
       "commonUses": [
-        "High-strength steel alloys",
-        "Lubricants (MoS₂)",
-        "Nuclear imaging (Mo-99 precursor)"
+        "Høyfaste stållegeringer",
+        "Smøremidler (MoS₂)",
+        "Nukleær bildediagnostikk (utgangsstoff for Mo-99)"
       ],
       "hazards": [
-        "Toxic in high doses",
-        "essential trace element"
+        "Giftig i høye doser",
+        "essensielt sporstoff"
       ]
     }
   },
@@ -3442,13 +3442,13 @@ export const finallyData = {
       "group": 7,
       "period": "5",
       "phaseAtSTP": "Fast stoff",
-      "valenceElectrons": "Variable (outer s + d)",
+      "valenceElectrons": "Varierende (ytre s + d)",
       "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "+7"
     },
     "level2_atomic": {
       "mass": {
-        "highSchool": "[98] (Radioactive)",
+        "highSchool": "[98] (radioaktiv)",
         "universityConventional": null,
         "universityInterval": null
       },
@@ -3458,17 +3458,17 @@ export const finallyData = {
         {
           "name": "Tc-97",
           "neutron": "54n",
-          "percent": "Radioactive"
+          "percent": "Radioaktiv"
         },
         {
           "name": "Tc-98",
           "neutron": "55n",
-          "percent": "Radioactive"
+          "percent": "Radioaktiv"
         },
         {
           "name": "Tc-99",
           "neutron": "56n",
-          "percent": "Radioactive"
+          "percent": "Radioaktiv"
         }
       ]
     },
@@ -3501,20 +3501,20 @@ export const finallyData = {
       "history": {
         "discoveryYear": "1937",
         "discoveredBy": "Carlo Perrier & Emilio Segrè",
-        "namedBy": "From Greek technetos (artificial)"
+        "namedBy": "Fra gresk technetos (kunstig)"
       },
       "stseContext": [
-        "Nuclear Medicine (Tc-99m is the world's most used medical radiotracer)"
+        "Nukleærmedisin (Tc-99m er verdens mest brukte medisinske sporstoff)"
       ],
       "commonUses": [
-        "Medical imaging (Bone scans, heart scans)",
-        "Research"
+        "Medisinsk bildediagnostikk (skjelett- og hjerteskanning)",
+        "Forskning"
       ],
       "hazards": [
-        "Radioactive (radiotoxicity depends on isotope)"
+        "Radioaktiv (radiotoksisiteten avhenger av isotopen)"
       ]
     },
-    "isotopeNotes": "Tc-97, Tc-98, and Tc-99 are the longest-lived. Tc-99m is widely used in medical imaging."
+    "isotopeNotes": "Tc-97, Tc-98 og Tc-99 er de mest langlivede. Tc-99m er mye brukt i medisinsk bildediagnostikk."
   },
   "44": {
     "id": 44,
@@ -3525,7 +3525,7 @@ export const finallyData = {
       "group": 8,
       "period": "5",
       "phaseAtSTP": "Fast stoff",
-      "valenceElectrons": "Variable (outer s + d)",
+      "valenceElectrons": "Varierende (ytre s + d)",
       "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "+3, +4"
     },
@@ -3541,37 +3541,37 @@ export const finallyData = {
         {
           "name": "Ru-96",
           "neutron": "52n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Ru-98",
           "neutron": "54n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Ru-99",
           "neutron": "55n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Ru-100",
           "neutron": "56n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Ru-101",
           "neutron": "57n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Ru-102",
           "neutron": "58n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Ru-104",
           "neutron": "60n",
-          "percent": "Stable"
+          "percent": "Stabil"
         }
       ]
     },
@@ -3606,19 +3606,19 @@ export const finallyData = {
       "history": {
         "discoveryYear": "1844",
         "discoveredBy": "Karl Ernst Claus",
-        "namedBy": "From Ruthenia (Latin for Russia)"
+        "namedBy": "Fra Ruthenia (latin for Russland)"
       },
       "stseContext": [
-        "Green Chemistry (Catalysts)",
-        "Electronics (Chip resistors)"
+        "Grønn kjemi (katalysatorer)",
+        "Elektronikk (chipmotstander)"
       ],
       "commonUses": [
-        "Electrical contacts",
-        "Hard disk drives",
-        "Solar energy"
+        "Elektriske kontakter",
+        "Harddisker",
+        "Solenergi"
       ],
       "hazards": [
-        "RuO₄ is highly toxic and volatile"
+        "RuO₄ er svært giftig og flyktig"
       ]
     }
   },
@@ -3631,7 +3631,7 @@ export const finallyData = {
       "group": 9,
       "period": "5",
       "phaseAtSTP": "Fast stoff",
-      "valenceElectrons": "Variable (outer s + d)",
+      "valenceElectrons": "Varierende (ytre s + d)",
       "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "+3"
     },
@@ -3647,14 +3647,14 @@ export const finallyData = {
         {
           "name": "Rh-103",
           "neutron": "58n",
-          "percent": "Stable"
+          "percent": "Stabil"
         }
       ]
     },
     "level3_properties": {
       "electronic": {
         "configuration": "[Kr] 4d⁸ 5s¹",
-        "configurationNote": "Observed anomalous ground-state configuration.",
+        "configurationNote": "Observert avvikende grunntilstandskonfigurasjon.",
         "oxidationStates": {
           "common": [
             "+3"
@@ -3682,18 +3682,18 @@ export const finallyData = {
       "history": {
         "discoveryYear": "1803",
         "discoveredBy": "William Hyde Wollaston",
-        "namedBy": "From Greek rhodon (rose, due to salt color)"
+        "namedBy": "Fra gresk rhodon (rose, på grunn av saltenes farge)"
       },
       "stseContext": [
-        "Automotive Industry (Catalytic converters for NOx reduction)"
+        "Bilindustri (katalysatorer som reduserer NOx)"
       ],
       "commonUses": [
-        "Catalytic converters (80% of use)",
-        "Jewelry plating (gold finish)"
+        "Katalysatorer i biler (80 % av bruken)",
+        "Smykkebelegg (gullfinish)"
       ],
       "hazards": [
-        "Compounds are toxic/carcinogenic",
-        "metal is inert"
+        "Forbindelsene er giftige/kreftframkallende",
+        "metallet er inert"
       ]
     }
   },
@@ -3706,7 +3706,7 @@ export const finallyData = {
       "group": 10,
       "period": "5",
       "phaseAtSTP": "Fast stoff",
-      "valenceElectrons": "Variable (outer d only here)",
+      "valenceElectrons": "Varierende (bare ytre d-elektroner her)",
       "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "+2"
     },
@@ -3722,32 +3722,32 @@ export const finallyData = {
         {
           "name": "Pd-102",
           "neutron": "56n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Pd-104",
           "neutron": "58n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Pd-105",
           "neutron": "59n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Pd-106",
           "neutron": "60n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Pd-108",
           "neutron": "62n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Pd-110",
           "neutron": "64n",
-          "percent": "Stable"
+          "percent": "Stabil"
         }
       ]
     },
@@ -3781,21 +3781,21 @@ export const finallyData = {
       "history": {
         "discoveryYear": "1803",
         "discoveredBy": "William Hyde Wollaston",
-        "namedBy": "From asteroid Pallas"
+        "namedBy": "Etter asteroiden Pallas"
       },
       "stseContext": [
-        "Hydrogen Economy (Can absorb 900x volume of H₂)",
-        "Catalytic converters"
+        "Hydrogenøkonomi (kan absorbere 900 ganger sitt eget volum H₂)",
+        "Katalysatorer i biler"
       ],
       "commonUses": [
-        "Catalytic converters",
-        "Dentistry",
-        "Fuel cells",
-        "Hydrogen purification"
+        "Katalysatorer i biler",
+        "Tannpleie",
+        "Brenselceller",
+        "Rensing av hydrogen"
       ],
       "hazards": [
-        "Low toxicity",
-        "but can cause allergic reactions"
+        "Lav giftighet",
+        "men kan gi allergiske reaksjoner"
       ]
     }
   },
@@ -3808,7 +3808,7 @@ export const finallyData = {
       "group": 11,
       "period": "5",
       "phaseAtSTP": "Fast stoff",
-      "valenceElectrons": "Variable (outer s + d)",
+      "valenceElectrons": "Varierende (ytre s + d)",
       "commonIons": "Ag⁺ (Sølv)"
     },
     "level2_atomic": {
@@ -3823,12 +3823,12 @@ export const finallyData = {
         {
           "name": "Ag-107",
           "neutron": "60n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Ag-109",
           "neutron": "62n",
-          "percent": "Stable"
+          "percent": "Stabil"
         }
       ]
     },
@@ -3858,23 +3858,23 @@ export const finallyData = {
     },
     "level4_history_stse": {
       "history": {
-        "discoveryYear": "Prehistoric (~3000 BCE)",
-        "discoveredBy": "Ancient Civilizations",
-        "namedBy": "Anglo-Saxon seolfor (Symbol Ag from Latin argentum)"
+        "discoveryYear": "Forhistorisk (~3000 f.Kr.)",
+        "discoveredBy": "Oldtidssivilisasjoner",
+        "namedBy": "Gammelengelsk seolfor (symbolet Ag fra latin argentum)"
       },
       "stseContext": [
-        "Medicine (Antibacterial properties)",
-        "Photography (Traditional film chemistry)"
+        "Medisin (antibakterielle egenskaper)",
+        "Fotografi (tradisjonell filmkjemi)"
       ],
       "commonUses": [
-        "Jewelry",
-        "Electronics (Best conductor)",
-        "Mirrors",
-        "Solar panels"
+        "Smykker",
+        "Elektronikk (den beste lederen)",
+        "Speil",
+        "Solcellepaneler"
       ],
       "hazards": [
-        "Argyria (skin turns blue from chronic exposure)",
-        "toxic to aquatic life"
+        "Argyri (huden blir blå ved langvarig eksponering)",
+        "giftig for vannlevende organismer"
       ]
     }
   },
@@ -3887,7 +3887,7 @@ export const finallyData = {
       "group": 12,
       "period": "5",
       "phaseAtSTP": "Fast stoff",
-      "valenceElectrons": "2 (d-subshell is full)",
+      "valenceElectrons": "2 (d-underskallet er fullt)",
       "commonIons": "Cd²⁺ (Kadmium)"
     },
     "level2_atomic": {
@@ -3902,32 +3902,32 @@ export const finallyData = {
         {
           "name": "Cd-110",
           "neutron": "62n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Cd-111",
           "neutron": "63n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Cd-112",
           "neutron": "64n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Cd-113",
           "neutron": "65n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Cd-114",
           "neutron": "66n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Cd-116",
           "neutron": "68n",
-          "percent": "Stable"
+          "percent": "Stabil"
         }
       ]
     },
@@ -3958,21 +3958,21 @@ export const finallyData = {
       "history": {
         "discoveryYear": "1817",
         "discoveredBy": "Friedrich Stromeyer",
-        "namedBy": "From Latin cadmia (calamine)"
+        "namedBy": "Fra latin cadmia (galmei)"
       },
       "stseContext": [
-        "Environmental Pollution (Ni-Cd battery disposal)",
-        "Pigments"
+        "Miljøforurensning (kassering av Ni-Cd-batterier)",
+        "Pigmenter"
       ],
       "commonUses": [
-        "Ni-Cd Batteries (being phased out)",
-        "Solar cells (CdTe)",
-        "Pigments"
+        "Ni-Cd-batterier (fases ut)",
+        "Solceller (CdTe)",
+        "Pigmenter"
       ],
       "hazards": [
-        "Highly toxic",
-        "Carcinogen",
-        "Accumulates in kidneys"
+        "Svært giftig",
+        "Kreftframkallende",
+        "Hoper seg opp i nyrene"
       ]
     }
   },
@@ -4000,12 +4000,12 @@ export const finallyData = {
         {
           "name": "In-113",
           "neutron": "64n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "In-115",
           "neutron": "66n",
-          "percent": "Radioactive"
+          "percent": "Radioaktiv"
         }
       ]
     },
@@ -4037,19 +4037,19 @@ export const finallyData = {
       "history": {
         "discoveryYear": "1863",
         "discoveredBy": "Ferdinand Reich & H.T. Richter",
-        "namedBy": "From Indigo spectrum line"
+        "namedBy": "Etter den indigoblå spektrallinjen"
       },
       "stseContext": [
-        "Touchscreen Technology (Indium Tin Oxide films)"
+        "Berøringsskjermer (indiumtinnoksid-filmer)"
       ],
       "commonUses": [
-        "LCD/OLED screens (ITO)",
-        "Solders",
-        "Semiconductors"
+        "LCD-/OLED-skjermer (ITO)",
+        "Loddemetaller",
+        "Halvledere"
       ],
       "hazards": [
-        "Compounds are toxic",
-        "damage lungs/kidneys"
+        "Forbindelsene er giftige",
+        "skader lunger/nyrer"
       ]
     }
   },
@@ -4077,52 +4077,52 @@ export const finallyData = {
         {
           "name": "Sn-112",
           "neutron": "62n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Sn-114",
           "neutron": "64n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Sn-115",
           "neutron": "65n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Sn-116",
           "neutron": "66n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Sn-117",
           "neutron": "67n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Sn-118",
           "neutron": "68n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Sn-119",
           "neutron": "69n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Sn-120",
           "neutron": "70n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Sn-122",
           "neutron": "72n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Sn-124",
           "neutron": "74n",
-          "percent": "Stable"
+          "percent": "Stabil"
         }
       ]
     },
@@ -4142,7 +4142,7 @@ export const finallyData = {
       "physical": {
         "electronegativity": 1.96,
         "firstIonization": "709 kJ/mol",
-        "density": "7.265 g/cm³ (tin)",
+        "density": "7.265 g/cm³ (hvitt tinn)",
         "meltingPoint": "231.9°C",
         "boilingPoint": "2602°C",
         "electronAffinity": "107.3 kJ/mol",
@@ -4152,22 +4152,22 @@ export const finallyData = {
     },
     "level4_history_stse": {
       "history": {
-        "discoveryYear": "Prehistoric (~3000 BCE)",
-        "discoveredBy": "Ancient Civilizations (Bronze Age)",
-        "namedBy": "Anglo-Saxon tin (Symbol Sn from Latin stannum)"
+        "discoveryYear": "Forhistorisk (~3000 f.Kr.)",
+        "discoveredBy": "Oldtidssivilisasjoner (bronsealderen)",
+        "namedBy": "Gammelengelsk tin (symbolet Sn fra latin stannum)"
       },
       "stseContext": [
-        "Food Safety (Tin cans)",
-        "Metallurgy (Bronze/Solder)"
+        "Mattrygghet (hermetikkbokser)",
+        "Metallurgi (bronse/loddetinn)"
       ],
       "commonUses": [
-        "Solder (electronics)",
-        "Plating (steel cans)",
-        "Bronze alloys"
+        "Loddetinn (elektronikk)",
+        "Belegg (hermetikkbokser av stål)",
+        "Bronselegeringer"
       ],
       "hazards": [
-        "Organic tin compounds are toxic",
-        "metal is non-toxic"
+        "Organiske tinnforbindelser er giftige",
+        "metallet er ikke giftig"
       ]
     }
   },
@@ -4195,12 +4195,12 @@ export const finallyData = {
         {
           "name": "Sb-121",
           "neutron": "70n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Sb-123",
           "neutron": "72n",
-          "percent": "Stable"
+          "percent": "Stabil"
         }
       ]
     },
@@ -4232,21 +4232,21 @@ export const finallyData = {
     "level4_history_stse": {
       "history": {
         "discoveryYear": "~3000 BCE",
-        "discoveredBy": "Ancient Civilizations",
-        "namedBy": "Symbol Sb from Latin stibium (eyeliner)"
+        "discoveredBy": "Oldtidssivilisasjoner",
+        "namedBy": "Symbolet Sb fra latin stibium (sminke)"
       },
       "stseContext": [
-        "Fire Safety (Flame retardants)",
-        "Lead-acid battery chemistry"
+        "Brannsikkerhet (flammehemmere)",
+        "Blybatterikjemi"
       ],
       "commonUses": [
-        "Flame retardants (Sb₂O₃)",
-        "Lead-acid battery hardening",
-        "Microelectronics"
+        "Flammehemmere (Sb₂O₃)",
+        "Herding av blybatterier",
+        "Mikroelektronikk"
       ],
       "hazards": [
-        "Toxic (similar to Arsenic)",
-        "causes poisoning"
+        "Giftig (ligner arsen)",
+        "gir forgiftning"
       ]
     }
   },
@@ -4274,22 +4274,22 @@ export const finallyData = {
         {
           "name": "Te-125",
           "neutron": "73n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Te-126",
           "neutron": "74n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Te-128",
           "neutron": "76n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Te-130",
           "neutron": "78n",
-          "percent": "Radioactive"
+          "percent": "Radioaktiv"
         }
       ]
     },
@@ -4322,20 +4322,20 @@ export const finallyData = {
       "history": {
         "discoveryYear": "1782",
         "discoveredBy": "Franz-Joseph Müller von Reichenstein",
-        "namedBy": "From Latin tellus (Earth)"
+        "namedBy": "Fra latin tellus (jorden)"
       },
       "stseContext": [
-        "Renewable Energy (CdTe Solar Panels)",
-        "Rewritable optical discs"
+        "Fornybar energi (CdTe-solcellepaneler)",
+        "Overskrivbare optiske plater"
       ],
       "commonUses": [
-        "Solar panels",
-        "Alloys (improve machinability)",
-        "Thermoelectric devices"
+        "Solcellepaneler",
+        "Legeringer (bedrer bearbeidbarheten)",
+        "Termoelektriske enheter"
       ],
       "hazards": [
-        "Toxic",
-        "ingestion causes garlic-like breath"
+        "Giftig",
+        "svelging gir hvitløksaktig ånde"
       ]
     }
   },
@@ -4363,7 +4363,7 @@ export const finallyData = {
         {
           "name": "I-127",
           "neutron": "74n",
-          "percent": "Stable"
+          "percent": "Stabil"
         }
       ]
     },
@@ -4397,20 +4397,20 @@ export const finallyData = {
       "history": {
         "discoveryYear": "1811",
         "discoveredBy": "Bernard Courtois",
-        "namedBy": "From Greek iodes (violet)"
+        "namedBy": "Fra gresk iodes (fiolett)"
       },
       "stseContext": [
-        "Public Health (Iodized salt prevents goiter)",
-        "Nuclear Safety (I-131 protection)"
+        "Folkehelse (jodert salt forebygger struma)",
+        "Atomsikkerhet (beskyttelse mot I-131)"
       ],
       "commonUses": [
-        "Disinfectant (Betadine)",
-        "Contrast media (X-ray)",
-        "Thyroid nutrient"
+        "Desinfeksjonsmiddel (Betadine)",
+        "Kontrastmiddel (røntgen)",
+        "Næringsstoff for skjoldbruskkjertelen"
       ],
       "hazards": [
-        "Vapors irritate eyes/lungs",
-        "stains skin"
+        "Damp irriterer øyne og lunger",
+        "misfarger huden"
       ]
     }
   },
@@ -4439,47 +4439,47 @@ export const finallyData = {
         {
           "name": "Xe-124",
           "neutron": "70n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Xe-126",
           "neutron": "72n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Xe-128",
           "neutron": "74n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Xe-129",
           "neutron": "75n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Xe-130",
           "neutron": "76n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Xe-131",
           "neutron": "77n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Xe-132",
           "neutron": "78n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Xe-134",
           "neutron": "80n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Xe-136",
           "neutron": "82n",
-          "percent": "Stable"
+          "percent": "Stabil"
         }
       ]
     },
@@ -4513,20 +4513,20 @@ export const finallyData = {
       "history": {
         "discoveryYear": "1898",
         "discoveredBy": "William Ramsay & Morris Travers",
-        "namedBy": "From Greek xenos (stranger)"
+        "namedBy": "Fra gresk xenos (fremmed)"
       },
       "stseContext": [
-        "Space Propulsion (Ion thrusters)",
-        "Medical Anesthesia"
+        "Romframdrift (ionemotorer)",
+        "Medisinsk anestesi"
       ],
       "commonUses": [
-        "Ion propulsion engines (satellites)",
-        "High-intensity strobe lights",
-        "General anesthetic"
+        "Ionemotorer (satellitter)",
+        "Kraftige blitslys",
+        "Narkosemiddel"
       ],
       "hazards": [
-        "Asphyxiant",
-        "compounds (e.g., oxides) can be explosive"
+        "Kvelende gass",
+        "forbindelser (f.eks. oksider) kan være eksplosive"
       ]
     }
   },
@@ -4554,7 +4554,7 @@ export const finallyData = {
         {
           "name": "Cs-133",
           "neutron": "78n",
-          "percent": "Stable"
+          "percent": "Stabil"
         }
       ]
     },
@@ -4583,18 +4583,18 @@ export const finallyData = {
       "history": {
         "discoveryYear": "1860",
         "discoveredBy": "Robert Bunsen & Gustav Kirchhoff",
-        "namedBy": "From Latin caesius (sky blue spectrum line)"
+        "namedBy": "Fra latin caesius (himmelblå spektrallinje)"
       },
       "stseContext": [
-        "Global Timekeeping (Definition of the Second based on Cs-133)"
+        "Global tidsmåling (sekundet er definert ut fra Cs-133)"
       ],
       "commonUses": [
-        "Atomic clocks (GPS standard)",
-        "Drilling fluids (Cesium formate)",
-        "Photoelectric cells"
+        "Atomur (GPS-standard)",
+        "Borevæsker (cesiumformiat)",
+        "Fotoelektriske celler"
       ],
       "hazards": [
-        "Reacts explosively with cold water"
+        "Reagerer eksplosivt med kaldt vann"
       ]
     }
   },
@@ -4622,27 +4622,27 @@ export const finallyData = {
         {
           "name": "Ba-134",
           "neutron": "78n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Ba-135",
           "neutron": "79n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Ba-136",
           "neutron": "80n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Ba-137",
           "neutron": "81n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Ba-138",
           "neutron": "82n",
-          "percent": "Stable"
+          "percent": "Stabil"
         }
       ]
     },
@@ -4671,20 +4671,20 @@ export const finallyData = {
       "history": {
         "discoveryYear": "1808",
         "discoveredBy": "Humphry Davy",
-        "namedBy": "From Greek barys (heavy)"
+        "namedBy": "Fra gresk barys (tung)"
       },
       "stseContext": [
-        "Medical Imaging (Barium swallow X-rays)",
-        "Oil Well Drilling"
+        "Medisinsk bildediagnostikk (røntgen med bariumkontrast)",
+        "Oljeboring"
       ],
       "commonUses": [
-        "Drilling muds (Barite)",
-        "Fireworks (Green color)",
-        "Medical contrast agent"
+        "Boreslam (baritt)",
+        "Fyrverkeri (grønn farge)",
+        "Medisinsk kontrastmiddel"
       ],
       "hazards": [
-        "Soluble compounds are toxic",
-        "BaSO₄ is safe (insoluble)"
+        "Løselige forbindelser er giftige",
+        "BaSO₄ er trygt (uløselig)"
       ]
     }
   },
@@ -4697,10 +4697,10 @@ export const finallyData = {
       "group": null,
       "period": "6",
       "phaseAtSTP": "Fast stoff",
-      "valenceElectrons": "Variable (outer s + d)",
+      "valenceElectrons": "Varierende (ytre s + d)",
       "commonIons": "La³⁺ (Lantan)",
       "block": "f",
-      "series": "Lanthanide"
+      "series": "Lantanoid"
     },
     "level2_atomic": {
       "mass": {
@@ -4714,12 +4714,12 @@ export const finallyData = {
         {
           "name": "La-138",
           "neutron": "81n",
-          "percent": "Radioactive"
+          "percent": "Radioaktiv"
         },
         {
           "name": "La-139",
           "neutron": "82n",
-          "percent": "Stable"
+          "percent": "Stabil"
         }
       ]
     },
@@ -4750,19 +4750,19 @@ export const finallyData = {
       "history": {
         "discoveryYear": "1839",
         "discoveredBy": "Carl Gustaf Mosander",
-        "namedBy": "From Greek lanthanein (to lie hidden)"
+        "namedBy": "Fra gresk lanthanein («å ligge skjult»)"
       },
       "stseContext": [
-        "Hybrid Vehicles (NiMH batteries)"
+        "Hybridbiler (NiMH-batterier)"
       ],
       "commonUses": [
-        "Camera lenses (High refractive index glass)",
-        "Hybrid car batteries",
-        "Lighter flints"
+        "Kameralinser (glass med høy brytningsindeks)",
+        "Hybridbilbatterier",
+        "Flint til lightere"
       ],
       "hazards": [
-        "Low toxicity",
-        "dust is flammable"
+        "Lav giftighet",
+        "støv er brannfarlig"
       ]
     },
     "uiLayout": {
@@ -4770,7 +4770,7 @@ export const finallyData = {
       "fallbackDisplayColumn": 3
     },
     "dataQualityNotes": [
-      "Group is null because f-block elements are typically separated from the 1-18 group numbering system."
+      "Gruppe er ikke angitt fordi f-blokkgrunnstoffene vanligvis holdes utenfor gruppenummereringen 1-18."
     ]
   },
   "58": {
@@ -4782,10 +4782,10 @@ export const finallyData = {
       "group": null,
       "period": "6",
       "phaseAtSTP": "Fast stoff",
-      "valenceElectrons": "Variable (outer s + f)",
+      "valenceElectrons": "Varierende (ytre s + f)",
       "commonIons": "Ce³⁺ (Cerium(III)), Ce⁴⁺ (Cerium(IV))",
       "block": "f",
-      "series": "Lanthanide"
+      "series": "Lantanoid"
     },
     "level2_atomic": {
       "mass": {
@@ -4799,22 +4799,22 @@ export const finallyData = {
         {
           "name": "Ce-136",
           "neutron": "78n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Ce-138",
           "neutron": "80n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Ce-140",
           "neutron": "82n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Ce-142",
           "neutron": "84n",
-          "percent": "Stable"
+          "percent": "Stabil"
         }
       ]
     },
@@ -4846,20 +4846,20 @@ export const finallyData = {
       "history": {
         "discoveryYear": "1803",
         "discoveredBy": "Martin Heinrich Klaproth, Jöns Jakob Berzelius",
-        "namedBy": "From asteroid Ceres"
+        "namedBy": "Etter asteroiden Ceres"
       },
       "stseContext": [
-        "Emissions Control (Diesel additives)",
-        "Self-cleaning ovens"
+        "Utslippskontroll (dieseltilsetninger)",
+        "Selvrensende ovner"
       ],
       "commonUses": [
-        "Catalytic converters",
-        "Mischmetal (lighter flints)",
-        "Glass polishing"
+        "Katalysatorer i biler",
+        "Mischmetall (flint til lightere)",
+        "Glasspolering"
       ],
       "hazards": [
-        "Pyrophoric (sparks when struck)",
-        "low toxicity"
+        "Pyrofor (gnistrer ved slag)",
+        "lav giftighet"
       ]
     },
     "uiLayout": {
@@ -4867,7 +4867,7 @@ export const finallyData = {
       "fallbackDisplayColumn": 4
     },
     "dataQualityNotes": [
-      "Group is null because f-block elements are typically separated from the 1-18 group numbering system."
+      "Gruppe er ikke angitt fordi f-blokkgrunnstoffene vanligvis holdes utenfor gruppenummereringen 1-18."
     ]
   },
   "59": {
@@ -4879,10 +4879,10 @@ export const finallyData = {
       "group": null,
       "period": "6",
       "phaseAtSTP": "Fast stoff",
-      "valenceElectrons": "Variable (outer s + f)",
+      "valenceElectrons": "Varierende (ytre s + f)",
       "commonIons": "Pr³⁺ (Praseodym(III))",
       "block": "f",
-      "series": "Lanthanide"
+      "series": "Lantanoid"
     },
     "level2_atomic": {
       "mass": {
@@ -4896,7 +4896,7 @@ export const finallyData = {
         {
           "name": "Pr-141",
           "neutron": "82n",
-          "percent": "Stable"
+          "percent": "Stabil"
         }
       ]
     },
@@ -4928,19 +4928,19 @@ export const finallyData = {
       "history": {
         "discoveryYear": "1885",
         "discoveredBy": "Carl Auer von Welsbach",
-        "namedBy": "From Greek prasios didymos (green twin)"
+        "namedBy": "Fra gresk prasios didymos (grønn tvilling)"
       },
       "stseContext": [
-        "Renewable Energy (Magnets in wind turbines)"
+        "Fornybar energi (magneter i vindturbiner)"
       ],
       "commonUses": [
-        "High-strength magnets (alloyed with Nd)",
-        "Didymium glass (welder's goggles)",
-        "Yellow pigments"
+        "Sterke magneter (legert med Nd)",
+        "Didymglass (sveisebriller)",
+        "Gule pigmenter"
       ],
       "hazards": [
-        "Low toxicity",
-        "dust is flammable"
+        "Lav giftighet",
+        "støv er brannfarlig"
       ]
     },
     "uiLayout": {
@@ -4948,7 +4948,7 @@ export const finallyData = {
       "fallbackDisplayColumn": 5
     },
     "dataQualityNotes": [
-      "Group is null because f-block elements are typically separated from the 1-18 group numbering system."
+      "Gruppe er ikke angitt fordi f-blokkgrunnstoffene vanligvis holdes utenfor gruppenummereringen 1-18."
     ]
   },
   "60": {
@@ -4960,10 +4960,10 @@ export const finallyData = {
       "group": null,
       "period": "6",
       "phaseAtSTP": "Fast stoff",
-      "valenceElectrons": "Variable (outer s + f)",
+      "valenceElectrons": "Varierende (ytre s + f)",
       "commonIons": "Nd³⁺ (Neodym(III))",
       "block": "f",
-      "series": "Lanthanide"
+      "series": "Lantanoid"
     },
     "level2_atomic": {
       "mass": {
@@ -4977,32 +4977,32 @@ export const finallyData = {
         {
           "name": "Nd-142",
           "neutron": "82n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Nd-143",
           "neutron": "83n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Nd-144",
           "neutron": "84n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Nd-145",
           "neutron": "85n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Nd-146",
           "neutron": "86n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Nd-148",
           "neutron": "88n",
-          "percent": "Stable"
+          "percent": "Stabil"
         }
       ]
     },
@@ -5033,19 +5033,19 @@ export const finallyData = {
       "history": {
         "discoveryYear": "1885",
         "discoveredBy": "Carl Auer von Welsbach",
-        "namedBy": "From Greek neos didymos (new twin)"
+        "namedBy": "Fra gresk neos didymos (ny tvilling)"
       },
       "stseContext": [
-        "Green Technology (Essential for EV motors and Wind Turbines)"
+        "Grønn teknologi (nødvendig i elbilmotorer og vindturbiner)"
       ],
       "commonUses": [
-        "Strongest permanent magnets (NdFeB)",
-        "Lasers (Nd:YAG)",
-        "Glass coloring (purple)"
+        "De sterkeste permanentmagnetene (NdFeB)",
+        "Lasere (Nd:YAG)",
+        "Glassfarging (lilla)"
       ],
       "hazards": [
-        "Dust is flammable",
-        "magnets can cause pinching injuries"
+        "Støv er brannfarlig",
+        "magneter kan gi klemskader"
       ]
     },
     "uiLayout": {
@@ -5053,7 +5053,7 @@ export const finallyData = {
       "fallbackDisplayColumn": 6
     },
     "dataQualityNotes": [
-      "Group is null because f-block elements are typically separated from the 1-18 group numbering system."
+      "Gruppe er ikke angitt fordi f-blokkgrunnstoffene vanligvis holdes utenfor gruppenummereringen 1-18."
     ]
   },
   "61": {
@@ -5065,14 +5065,14 @@ export const finallyData = {
       "group": null,
       "period": "6",
       "phaseAtSTP": "Fast stoff",
-      "valenceElectrons": "Variable (outer s + f)",
+      "valenceElectrons": "Varierende (ytre s + f)",
       "commonIons": "Pm³⁺ (Prometium(III))",
       "block": "f",
-      "series": "Lanthanide"
+      "series": "Lantanoid"
     },
     "level2_atomic": {
       "mass": {
-        "highSchool": "[145] (Radioactive)",
+        "highSchool": "[145] (radioaktiv)",
         "universityConventional": null,
         "universityInterval": null
       },
@@ -5082,12 +5082,12 @@ export const finallyData = {
         {
           "name": "Pm-145",
           "neutron": "84n",
-          "percent": "Radioactive"
+          "percent": "Radioaktiv"
         },
         {
           "name": "Pm-147",
           "neutron": "86n",
-          "percent": "Radioactive"
+          "percent": "Radioaktiv"
         }
       ]
     },
@@ -5118,26 +5118,26 @@ export const finallyData = {
       "history": {
         "discoveryYear": "1945",
         "discoveredBy": "Marinsky, Glendenin, Coryell",
-        "namedBy": "From Prometheus (Greek titan who stole fire)"
+        "namedBy": "Etter Prometevs (den greske titanen som stjal ilden)"
       },
       "stseContext": [
-        "Nuclear Batteries (Betavoltaics)"
+        "Atombatterier (betavoltaikk)"
       ],
       "commonUses": [
-        "Nuclear batteries for guided missiles/pacemakers",
-        "Luminous paint"
+        "Atombatterier i styrte missiler og pacemakere",
+        "Selvlysende maling"
       ],
       "hazards": [
-        "Radioactive"
+        "Radioaktiv"
       ]
     },
-    "isotopeNotes": "Pm-145 (t½ 17.7 y) and Pm-147 (t½ 2.62 y) are the longest-lived.",
+    "isotopeNotes": "Pm-145 (t½ 17.7 år) og Pm-147 (t½ 2.62 år) er de mest langlivede.",
     "uiLayout": {
       "fallbackDisplayRow": "9",
       "fallbackDisplayColumn": 7
     },
     "dataQualityNotes": [
-      "Group is null because f-block elements are typically separated from the 1-18 group numbering system."
+      "Gruppe er ikke angitt fordi f-blokkgrunnstoffene vanligvis holdes utenfor gruppenummereringen 1-18."
     ]
   },
   "62": {
@@ -5149,10 +5149,10 @@ export const finallyData = {
       "group": null,
       "period": "6",
       "phaseAtSTP": "Fast stoff",
-      "valenceElectrons": "Variable (outer s + f)",
+      "valenceElectrons": "Varierende (ytre s + f)",
       "commonIons": "Sm²⁺ (Samarium(II)), Sm³⁺ (Samarium(III))",
       "block": "f",
-      "series": "Lanthanide"
+      "series": "Lantanoid"
     },
     "level2_atomic": {
       "mass": {
@@ -5166,32 +5166,32 @@ export const finallyData = {
         {
           "name": "Sm-144",
           "neutron": "82n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Sm-147",
           "neutron": "85n",
-          "percent": "Radioactive"
+          "percent": "Radioaktiv"
         },
         {
           "name": "Sm-149",
           "neutron": "87n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Sm-150",
           "neutron": "88n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Sm-152",
           "neutron": "90n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Sm-154",
           "neutron": "92n",
-          "percent": "Stable"
+          "percent": "Stabil"
         }
       ]
     },
@@ -5222,17 +5222,17 @@ export const finallyData = {
       "history": {
         "discoveryYear": "1879",
         "discoveredBy": "Lecoq de Boisbaudran",
-        "namedBy": "From Mineral Samarskite"
+        "namedBy": "Fra mineralet samarskitt"
       },
       "stseContext": [
-        "Magnet Technology (SmCo magnets)"
+        "Magnetteknologi (SmCo-magneter)"
       ],
       "commonUses": [
-        "Samarium-Cobalt magnets (high temp stability)",
-        "Cancer treatment (Sm-153)"
+        "Samarium-kobolt-magneter (stabile ved høy temperatur)",
+        "Kreftbehandling (Sm-153)"
       ],
       "hazards": [
-        "Low toxicity"
+        "Lav giftighet"
       ]
     },
     "uiLayout": {
@@ -5240,7 +5240,7 @@ export const finallyData = {
       "fallbackDisplayColumn": 8
     },
     "dataQualityNotes": [
-      "Group is null because f-block elements are typically separated from the 1-18 group numbering system."
+      "Gruppe er ikke angitt fordi f-blokkgrunnstoffene vanligvis holdes utenfor gruppenummereringen 1-18."
     ]
   },
   "63": {
@@ -5252,10 +5252,10 @@ export const finallyData = {
       "group": null,
       "period": "6",
       "phaseAtSTP": "Fast stoff",
-      "valenceElectrons": "Variable (outer s + f)",
+      "valenceElectrons": "Varierende (ytre s + f)",
       "commonIons": "Eu²⁺ (Europium(II)), Eu³⁺ (Europium(III))",
       "block": "f",
-      "series": "Lanthanide"
+      "series": "Lantanoid"
     },
     "level2_atomic": {
       "mass": {
@@ -5269,12 +5269,12 @@ export const finallyData = {
         {
           "name": "Eu-151",
           "neutron": "88n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Eu-153",
           "neutron": "90n",
-          "percent": "Stable"
+          "percent": "Stabil"
         }
       ]
     },
@@ -5304,18 +5304,18 @@ export const finallyData = {
       "history": {
         "discoveryYear": "1901",
         "discoveredBy": "Eugène-Anatole Demarçay",
-        "namedBy": "From Europe"
+        "namedBy": "Etter Europa"
       },
       "stseContext": [
-        "Anti-counterfeiting (Glowing dyes in Euro banknotes)"
+        "Sikkerhetstrykk (lysende fargestoff i eurosedler)"
       ],
       "commonUses": [
-        "Red phosphors in TV screens/LEDs",
-        "Fluorescent probes"
+        "Røde fosforer i TV-skjermer og LED-lys",
+        "Fluorescerende prober"
       ],
       "hazards": [
-        "Reacts vividly with water",
-        "non-toxic"
+        "Reagerer livlig med vann",
+        "ikke giftig"
       ]
     },
     "uiLayout": {
@@ -5323,7 +5323,7 @@ export const finallyData = {
       "fallbackDisplayColumn": 9
     },
     "dataQualityNotes": [
-      "Group is null because f-block elements are typically separated from the 1-18 group numbering system."
+      "Gruppe er ikke angitt fordi f-blokkgrunnstoffene vanligvis holdes utenfor gruppenummereringen 1-18."
     ]
   },
   "64": {
@@ -5335,10 +5335,10 @@ export const finallyData = {
       "group": null,
       "period": "6",
       "phaseAtSTP": "Fast stoff",
-      "valenceElectrons": "Variable (outer s + d + f)",
+      "valenceElectrons": "Varierende (ytre s + d + f)",
       "commonIons": "Gd³⁺ (Gadolinium(III))",
       "block": "f",
-      "series": "Lanthanide"
+      "series": "Lantanoid"
     },
     "level2_atomic": {
       "mass": {
@@ -5352,39 +5352,39 @@ export const finallyData = {
         {
           "name": "Gd-154",
           "neutron": "90n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Gd-155",
           "neutron": "91n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Gd-156",
           "neutron": "92n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Gd-157",
           "neutron": "93n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Gd-158",
           "neutron": "94n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Gd-160",
           "neutron": "96n",
-          "percent": "Stable"
+          "percent": "Stabil"
         }
       ]
     },
     "level3_properties": {
       "electronic": {
         "configuration": "[Xe] 4f⁷ 5d¹ 6s²",
-        "configurationNote": "Anomalous configuration associated with extra stability of the half-filled 4f subshell.",
+        "configurationNote": "Avvikende konfigurasjon knyttet til ekstra stabilitet i det halvfylte 4f-underskallet.",
         "oxidationStates": {
           "common": [
             "+3"
@@ -5409,19 +5409,19 @@ export const finallyData = {
       "history": {
         "discoveryYear": "1880",
         "discoveredBy": "Jean Charles Galissard de Marignac",
-        "namedBy": "From Mineral Gadolinite (after Johan Gadolin)"
+        "namedBy": "Fra mineralet gadolinitt (etter Johan Gadolin)"
       },
       "stseContext": [
-        "Medical Imaging (MRI Contrast Agents)"
+        "Medisinsk bildediagnostikk (MR-kontrastmidler)"
       ],
       "commonUses": [
-        "MRI Contrast agents (Magnevist)",
-        "Neutron shielding",
-        "Magnetic refrigeration"
+        "MR-kontrastmidler (Magnevist)",
+        "Nøytronskjerming",
+        "Magnetisk kjøling"
       ],
       "hazards": [
-        "Free ion is toxic",
-        "chelated form used medically"
+        "Fritt ion er giftig",
+        "chelatert form brukes medisinsk"
       ]
     },
     "uiLayout": {
@@ -5429,7 +5429,7 @@ export const finallyData = {
       "fallbackDisplayColumn": 10
     },
     "dataQualityNotes": [
-      "Group is null because f-block elements are typically separated from the 1-18 group numbering system."
+      "Gruppe er ikke angitt fordi f-blokkgrunnstoffene vanligvis holdes utenfor gruppenummereringen 1-18."
     ]
   },
   "65": {
@@ -5441,10 +5441,10 @@ export const finallyData = {
       "group": null,
       "period": "6",
       "phaseAtSTP": "Fast stoff",
-      "valenceElectrons": "Variable (outer s + f)",
+      "valenceElectrons": "Varierende (ytre s + f)",
       "commonIons": "Tb³⁺ (Terbium(III))",
       "block": "f",
-      "series": "Lanthanide"
+      "series": "Lantanoid"
     },
     "level2_atomic": {
       "mass": {
@@ -5458,7 +5458,7 @@ export const finallyData = {
         {
           "name": "Tb-159",
           "neutron": "94n",
-          "percent": "Stable"
+          "percent": "Stabil"
         }
       ]
     },
@@ -5490,17 +5490,17 @@ export const finallyData = {
       "history": {
         "discoveryYear": "1843",
         "discoveredBy": "Carl Gustaf Mosander",
-        "namedBy": "From Ytterby, Sweden"
+        "namedBy": "Fra Ytterby i Sverige"
       },
       "stseContext": [
-        "Green Energy (Low-energy lighting phosphors)"
+        "Grønn energi (fosforer i sparepærer)"
       ],
       "commonUses": [
-        "Green phosphors (fluorescent lamps)",
-        "Terfenol-D (magnetostrictive alloy)"
+        "Grønne fosforer (lysstoffrør)",
+        "Terfenol-D (magnetostriktiv legering)"
       ],
       "hazards": [
-        "Low toxicity"
+        "Lav giftighet"
       ]
     },
     "uiLayout": {
@@ -5508,7 +5508,7 @@ export const finallyData = {
       "fallbackDisplayColumn": 11
     },
     "dataQualityNotes": [
-      "Group is null because f-block elements are typically separated from the 1-18 group numbering system."
+      "Gruppe er ikke angitt fordi f-blokkgrunnstoffene vanligvis holdes utenfor gruppenummereringen 1-18."
     ]
   },
   "66": {
@@ -5520,10 +5520,10 @@ export const finallyData = {
       "group": null,
       "period": "6",
       "phaseAtSTP": "Fast stoff",
-      "valenceElectrons": "Variable (outer s + f)",
+      "valenceElectrons": "Varierende (ytre s + f)",
       "commonIons": "Dy³⁺ (Dysprosium(III))",
       "block": "f",
-      "series": "Lanthanide"
+      "series": "Lantanoid"
     },
     "level2_atomic": {
       "mass": {
@@ -5537,37 +5537,37 @@ export const finallyData = {
         {
           "name": "Dy-156",
           "neutron": "90n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Dy-158",
           "neutron": "92n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Dy-160",
           "neutron": "94n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Dy-161",
           "neutron": "95n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Dy-162",
           "neutron": "96n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Dy-163",
           "neutron": "97n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Dy-164",
           "neutron": "98n",
-          "percent": "Stable"
+          "percent": "Stabil"
         }
       ]
     },
@@ -5598,18 +5598,18 @@ export const finallyData = {
       "history": {
         "discoveryYear": "1886",
         "discoveredBy": "Lecoq de Boisbaudran",
-        "namedBy": "From Greek dysprositos (hard to get)"
+        "namedBy": "Fra gresk dysprositos («vanskelig å få tak i»)"
       },
       "stseContext": [
-        "Electric Vehicles (Magnet additives)"
+        "Elbiler (tilsetning i magneter)"
       ],
       "commonUses": [
-        "Neodymium magnet additive (increases heat resistance)",
-        "Control rods"
+        "Tilsetning i neodymmagneter (øker varmebestandigheten)",
+        "Kontrollstaver"
       ],
       "hazards": [
-        "Low toxicity",
-        "dust is flammable"
+        "Lav giftighet",
+        "støv er brannfarlig"
       ]
     },
     "uiLayout": {
@@ -5617,7 +5617,7 @@ export const finallyData = {
       "fallbackDisplayColumn": 12
     },
     "dataQualityNotes": [
-      "Group is null because f-block elements are typically separated from the 1-18 group numbering system."
+      "Gruppe er ikke angitt fordi f-blokkgrunnstoffene vanligvis holdes utenfor gruppenummereringen 1-18."
     ]
   },
   "67": {
@@ -5629,10 +5629,10 @@ export const finallyData = {
       "group": null,
       "period": "6",
       "phaseAtSTP": "Fast stoff",
-      "valenceElectrons": "Variable (outer s + f)",
+      "valenceElectrons": "Varierende (ytre s + f)",
       "commonIons": "Ho³⁺ (Holmium(III))",
       "block": "f",
-      "series": "Lanthanide"
+      "series": "Lantanoid"
     },
     "level2_atomic": {
       "mass": {
@@ -5646,7 +5646,7 @@ export const finallyData = {
         {
           "name": "Ho-165",
           "neutron": "98n",
-          "percent": "Stable"
+          "percent": "Stabil"
         }
       ]
     },
@@ -5677,17 +5677,17 @@ export const finallyData = {
       "history": {
         "discoveryYear": "1878",
         "discoveredBy": "Jacques-Louis Soret",
-        "namedBy": "From Holmia (Latin for Stockholm)"
+        "namedBy": "Fra Holmia (latin for Stockholm)"
       },
       "stseContext": [
-        "Medical Surgery (Ho:YAG Lasers)"
+        "Kirurgi (Ho:YAG-lasere)"
       ],
       "commonUses": [
-        "Surgical lasers (kidney stones)",
-        "Strongest magnetic fields (magnetic flux concentrator)"
+        "Kirurgiske lasere (nyrestein)",
+        "Sterkeste magnetfelt (konsentrerer magnetisk fluks)"
       ],
       "hazards": [
-        "Low toxicity"
+        "Lav giftighet"
       ]
     },
     "uiLayout": {
@@ -5695,7 +5695,7 @@ export const finallyData = {
       "fallbackDisplayColumn": 13
     },
     "dataQualityNotes": [
-      "Group is null because f-block elements are typically separated from the 1-18 group numbering system."
+      "Gruppe er ikke angitt fordi f-blokkgrunnstoffene vanligvis holdes utenfor gruppenummereringen 1-18."
     ]
   },
   "68": {
@@ -5707,10 +5707,10 @@ export const finallyData = {
       "group": null,
       "period": "6",
       "phaseAtSTP": "Fast stoff",
-      "valenceElectrons": "Variable (outer s + f)",
+      "valenceElectrons": "Varierende (ytre s + f)",
       "commonIons": "Er³⁺ (Erbium(III))",
       "block": "f",
-      "series": "Lanthanide"
+      "series": "Lantanoid"
     },
     "level2_atomic": {
       "mass": {
@@ -5724,32 +5724,32 @@ export const finallyData = {
         {
           "name": "Er-162",
           "neutron": "94n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Er-164",
           "neutron": "96n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Er-166",
           "neutron": "98n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Er-167",
           "neutron": "99n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Er-168",
           "neutron": "100n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Er-170",
           "neutron": "102n",
-          "percent": "Stable"
+          "percent": "Stabil"
         }
       ]
     },
@@ -5780,18 +5780,18 @@ export const finallyData = {
       "history": {
         "discoveryYear": "1843",
         "discoveredBy": "Carl Gustaf Mosander",
-        "namedBy": "From Ytterby, Sweden"
+        "namedBy": "Fra Ytterby i Sverige"
       },
       "stseContext": [
-        "Telecommunications (Fiber optic signal amplifiers)"
+        "Telekommunikasjon (signalforsterkere i fiberoptikk)"
       ],
       "commonUses": [
-        "EDFA (Erbium-Doped Fiber Amplifiers)",
-        "Dermatology lasers",
-        "Pink glass coloring"
+        "EDFA (erbiumdopede fiberforsterkere)",
+        "Hudlasere",
+        "Rosa glassfarging"
       ],
       "hazards": [
-        "Low toxicity"
+        "Lav giftighet"
       ]
     },
     "uiLayout": {
@@ -5799,22 +5799,22 @@ export const finallyData = {
       "fallbackDisplayColumn": 14
     },
     "dataQualityNotes": [
-      "Group is null because f-block elements are typically separated from the 1-18 group numbering system."
+      "Gruppe er ikke angitt fordi f-blokkgrunnstoffene vanligvis holdes utenfor gruppenummereringen 1-18."
     ]
   },
   "69": {
     "id": 69,
     "symbol": "Tm",
-    "name": "Thulium",
+    "name": "Tulium",
     "level1_basic": {
       "type": "Lantanoid",
       "group": null,
       "period": "6",
       "phaseAtSTP": "Fast stoff",
-      "valenceElectrons": "Variable (outer s + f)",
-      "commonIons": "Tm³⁺ (Thulium(III))",
+      "valenceElectrons": "Varierende (ytre s + f)",
+      "commonIons": "Tm³⁺ (Tulium(III))",
       "block": "f",
-      "series": "Lanthanide"
+      "series": "Lantanoid"
     },
     "level2_atomic": {
       "mass": {
@@ -5828,7 +5828,7 @@ export const finallyData = {
         {
           "name": "Tm-169",
           "neutron": "100n",
-          "percent": "Stable"
+          "percent": "Stabil"
         }
       ]
     },
@@ -5859,18 +5859,18 @@ export const finallyData = {
       "history": {
         "discoveryYear": "1879",
         "discoveredBy": "Per Teodor Cleve",
-        "namedBy": "From Thule (mythical North)"
+        "namedBy": "Etter Thule (det mytiske Norden)"
       },
       "stseContext": [
-        "Portable X-rays (Tm-170 source)"
+        "Bærbar røntgen (Tm-170-kilde)"
       ],
       "commonUses": [
-        "Portable X-ray machines",
-        "Lasers",
-        "Euro banknotes"
+        "Bærbare røntgenapparater",
+        "Lasere",
+        "Eurosedler"
       ],
       "hazards": [
-        "Low toxicity"
+        "Lav giftighet"
       ]
     },
     "uiLayout": {
@@ -5878,7 +5878,7 @@ export const finallyData = {
       "fallbackDisplayColumn": 15
     },
     "dataQualityNotes": [
-      "Group is null because f-block elements are typically separated from the 1-18 group numbering system."
+      "Gruppe er ikke angitt fordi f-blokkgrunnstoffene vanligvis holdes utenfor gruppenummereringen 1-18."
     ]
   },
   "70": {
@@ -5890,10 +5890,10 @@ export const finallyData = {
       "group": null,
       "period": "6",
       "phaseAtSTP": "Fast stoff",
-      "valenceElectrons": "Variable (outer s + f)",
+      "valenceElectrons": "Varierende (ytre s + f)",
       "commonIons": "Yb²⁺ (Ytterbium(II)), Yb³⁺ (Ytterbium(III))",
       "block": "f",
-      "series": "Lanthanide"
+      "series": "Lantanoid"
     },
     "level2_atomic": {
       "mass": {
@@ -5907,37 +5907,37 @@ export const finallyData = {
         {
           "name": "Yb-168",
           "neutron": "98n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Yb-170",
           "neutron": "100n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Yb-171",
           "neutron": "101n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Yb-172",
           "neutron": "102n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Yb-173",
           "neutron": "103n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Yb-174",
           "neutron": "104n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Yb-176",
           "neutron": "106n",
-          "percent": "Stable"
+          "percent": "Stabil"
         }
       ]
     },
@@ -5967,18 +5967,18 @@ export const finallyData = {
       "history": {
         "discoveryYear": "1878",
         "discoveredBy": "Jean Charles Galissard de Marignac",
-        "namedBy": "From Ytterby, Sweden"
+        "namedBy": "Fra Ytterby i Sverige"
       },
       "stseContext": [
-        "Atomic Clocks (World's most stable clocks)"
+        "Atomur (verdens mest stabile klokker)"
       ],
       "commonUses": [
-        "Fiber lasers",
-        "Stress gauges",
-        "Atomic clocks"
+        "Fiberlasere",
+        "Belastningsmålere",
+        "Atomur"
       ],
       "hazards": [
-        "Eye/skin irritant"
+        "Irriterer øyne og hud"
       ]
     },
     "uiLayout": {
@@ -5986,7 +5986,7 @@ export const finallyData = {
       "fallbackDisplayColumn": 16
     },
     "dataQualityNotes": [
-      "Group is null because f-block elements are typically separated from the 1-18 group numbering system."
+      "Gruppe er ikke angitt fordi f-blokkgrunnstoffene vanligvis holdes utenfor gruppenummereringen 1-18."
     ]
   },
   "71": {
@@ -5998,10 +5998,10 @@ export const finallyData = {
       "group": null,
       "period": "6",
       "phaseAtSTP": "Fast stoff",
-      "valenceElectrons": "Variable (outer s + d)",
+      "valenceElectrons": "Varierende (ytre s + d)",
       "commonIons": "Lu³⁺ (Lutetium)",
       "block": "f",
-      "series": "Lanthanide"
+      "series": "Lantanoid"
     },
     "level2_atomic": {
       "mass": {
@@ -6015,12 +6015,12 @@ export const finallyData = {
         {
           "name": "Lu-175",
           "neutron": "104n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Lu-176",
           "neutron": "105n",
-          "percent": "Radioactive"
+          "percent": "Radioaktiv"
         }
       ]
     },
@@ -6051,19 +6051,19 @@ export const finallyData = {
       "history": {
         "discoveryYear": "1907",
         "discoveredBy": "Georges Urbain",
-        "namedBy": "From Lutetia (Paris)"
+        "namedBy": "Fra Lutetia (Paris)"
       },
       "stseContext": [
-        "Cancer Therapy (Lu-177 radiotherapy)",
-        "Petroleum cracking"
+        "Kreftbehandling (Lu-177-stråleterapi)",
+        "Krakking av råolje"
       ],
       "commonUses": [
-        "PET scan detectors (LSO crystals)",
-        "Cancer treatment",
-        "Catalysts"
+        "PET-skannerdetektorer (LSO-krystaller)",
+        "Kreftbehandling",
+        "Katalysatorer"
       ],
       "hazards": [
-        "Low toxicity"
+        "Lav giftighet"
       ]
     },
     "uiLayout": {
@@ -6071,7 +6071,7 @@ export const finallyData = {
       "fallbackDisplayColumn": 17
     },
     "dataQualityNotes": [
-      "Group is null because f-block elements are typically separated from the 1-18 group numbering system."
+      "Gruppe er ikke angitt fordi f-blokkgrunnstoffene vanligvis holdes utenfor gruppenummereringen 1-18."
     ]
   },
   "72": {
@@ -6083,7 +6083,7 @@ export const finallyData = {
       "group": 4,
       "period": "6",
       "phaseAtSTP": "Fast stoff",
-      "valenceElectrons": "Variable (outer s + d)",
+      "valenceElectrons": "Varierende (ytre s + d)",
       "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "+4"
     },
@@ -6099,27 +6099,27 @@ export const finallyData = {
         {
           "name": "Hf-176",
           "neutron": "104n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Hf-177",
           "neutron": "105n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Hf-178",
           "neutron": "106n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Hf-179",
           "neutron": "107n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Hf-180",
           "neutron": "108n",
-          "percent": "Stable"
+          "percent": "Stabil"
         }
       ]
     },
@@ -6151,19 +6151,19 @@ export const finallyData = {
       "history": {
         "discoveryYear": "1923",
         "discoveredBy": "Dirk Coster & George de Hevesy",
-        "namedBy": "From Hafnia (Copenhagen)"
+        "namedBy": "Fra Hafnia (København)"
       },
       "stseContext": [
-        "Nuclear Reactors (Control rods)",
-        "Microprocessors"
+        "Kjernereaktorer (kontrollstaver)",
+        "Mikroprosessorer"
       ],
       "commonUses": [
-        "Nuclear control rods (absorbs neutrons)",
-        "Plasma cutting tips",
-        "Intel chips (high-k dielectric)"
+        "Kontrollstaver i reaktorer (absorberer nøytroner)",
+        "Dyser til plasmakuttere",
+        "Intel-brikker (high-k-dielektrikum)"
       ],
       "hazards": [
-        "Fine dust is pyrophoric"
+        "Fint støv selvantenner i luft"
       ]
     }
   },
@@ -6176,7 +6176,7 @@ export const finallyData = {
       "group": 5,
       "period": "6",
       "phaseAtSTP": "Fast stoff",
-      "valenceElectrons": "Variable (outer s + d)",
+      "valenceElectrons": "Varierende (ytre s + d)",
       "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "+5"
     },
@@ -6192,12 +6192,12 @@ export const finallyData = {
         {
           "name": "Ta-180m",
           "neutron": "107n",
-          "percent": "Stable (metastable isomer, 0.012%)"
+          "percent": "Stabil (metastabil isomer, 0.012%)"
         },
         {
           "name": "Ta-181",
           "neutron": "108n",
-          "percent": "Stable (99.988%)"
+          "percent": "Stabil (99.988%)"
         }
       ]
     },
@@ -6230,22 +6230,22 @@ export const finallyData = {
       "history": {
         "discoveryYear": "1802",
         "discoveredBy": "Anders Gustaf Ekeberg",
-        "namedBy": "From Tantalus (Greek mythology)"
+        "namedBy": "Etter Tantalos (gresk mytologi)"
       },
       "stseContext": [
-        "Electronics Supply Chain (\"Conflict mineral\")"
+        "Elektronikkens leverandørkjede («konfliktmineral»)"
       ],
       "commonUses": [
-        "Capacitors in smartphones/laptops",
-        "Surgical implants (inert)"
+        "Kondensatorer i smarttelefoner og bærbare PC-er",
+        "Kirurgiske implantater (inerte)"
       ],
       "hazards": [
-        "Low toxicity",
-        "biocompatible"
+        "Lav giftighet",
+        "biokompatibelt"
       ]
     },
-    "isotopeNotes": "Naturally occurring ¹⁸⁰ᵐTa is a metastable nuclear isomer — the only naturally occurring metastable isomer. The ground state ¹⁸⁰Ta (t½ ~8 h) has never been observed in nature. ¹⁸⁰ᵐTa is observationally stable (t½ > 1.2×10¹⁵ y).",
-    "chemistryNotes": "Tantalum most commonly exhibits +5 oxidation state in compounds such as Ta₂O₅. The earlier listing of 'None' for common ions was incorrect. Tantalum exhibits the +5 oxidation state but does not form simple Ta⁵⁺ aqueous ions."
+    "isotopeNotes": "Naturlig forekommende ¹⁸⁰ᵐTa er en metastabil kjerneisomer — den eneste som finnes naturlig. Grunntilstanden ¹⁸⁰Ta (t½ ~8 t) er aldri observert i naturen. ¹⁸⁰ᵐTa er observasjonsmessig stabil (t½ > 1.2×10¹⁵ år).",
+    "chemistryNotes": "Tantal opptrer oftest i oksidasjonstrinn +5 i forbindelser som Ta₂O₅. Den tidligere oppføringen «ingen» for vanlige ioner var feil. Tantal har oksidasjonstrinn +5, men danner ikke enkle Ta⁵⁺-ioner i vannløsning."
   },
   "74": {
     "id": 74,
@@ -6256,7 +6256,7 @@ export const finallyData = {
       "group": 6,
       "period": "6",
       "phaseAtSTP": "Fast stoff",
-      "valenceElectrons": "Variable (outer s + d)",
+      "valenceElectrons": "Varierende (ytre s + d)",
       "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "+6, +5, +4"
     },
@@ -6272,27 +6272,27 @@ export const finallyData = {
         {
           "name": "W-180",
           "neutron": "106n",
-          "percent": "Radioactive (0.12%, α-decay, t½ ~1.8×10¹⁸ y)"
+          "percent": "Radioaktiv (0.12%, α-henfall, t½ ~1.8×10¹⁸ år)"
         },
         {
           "name": "W-182",
           "neutron": "108n",
-          "percent": "Stable (26.50%)"
+          "percent": "Stabil (26.50%)"
         },
         {
           "name": "W-183",
           "neutron": "109n",
-          "percent": "Stable (14.31%)"
+          "percent": "Stabil (14.31%)"
         },
         {
           "name": "W-184",
           "neutron": "110n",
-          "percent": "Stable (30.64%)"
+          "percent": "Stabil (30.64%)"
         },
         {
           "name": "W-186",
           "neutron": "112n",
-          "percent": "Radioactive (28.43%, t½ ~4.1×10¹⁸ y, α)"
+          "percent": "Radioaktiv (28.43%, t½ ~4.1×10¹⁸ år, α)"
         }
       ]
     },
@@ -6326,35 +6326,35 @@ export const finallyData = {
       "history": {
         "discoveryYear": "1783",
         "discoveredBy": "Juan José & Fausto Elhuyar",
-        "namedBy": "Swedish tung sten (heavy stone); Symbol W from Wolfram"
+        "namedBy": "Svensk tung sten («tung stein»); symbolet W fra Wolfram"
       },
       "stseContext": [
-        "Lighting (Incandescent filaments)",
-        "Military (Kinetic bombardment)"
+        "Belysning (glødetråder)",
+        "Militært (kinetiske våpen)"
       ],
       "commonUses": [
-        "Light bulb filaments",
-        "TIG welding",
-        "Armor-piercing ammunition"
+        "Glødetråder i lyspærer",
+        "TIG-sveising",
+        "Panserbrytende ammunisjon"
       ],
       "hazards": [
-        "Dust irritates lungs",
-        "largely non-toxic"
+        "Støv irriterer lungene",
+        "stort sett ikke giftig"
       ]
     },
-    "isotopeNotes": "Natural tungsten has five isotopes. ¹⁸⁰W and ¹⁸⁶W are very mildly radioactive (α-emitters with extremely long half-lives). ¹⁸²W, ¹⁸³W, and ¹⁸⁴W are observationally stable.",
-    "chemistryNotes": "The +6 oxidation state is most common (WO₃, WO₄²⁻, WF₆). The older boiling point value of 5930°C found in some references is now considered outdated; modern consensus favors ~5555°C (CRC, RSC). Tungsten does not form a simple W⁶⁺ monatomic ion."
+    "isotopeNotes": "Naturlig wolfram har fem isotoper. ¹⁸⁰W og ¹⁸⁶W er svakt radioaktive (α-emittere med ekstremt lang halveringstid). ¹⁸²W, ¹⁸³W og ¹⁸⁴W er observasjonsmessig stabile.",
+    "chemistryNotes": "Oksidasjonstrinn +6 er vanligst (WO₃, WO₄²⁻, WF₆). Det eldre kokepunktet 5930°C i noen kilder regnes nå som utdatert; moderne konsensus er ~5555°C (CRC, RSC). Wolfram danner ikke et enkelt enatomig W⁶⁺-ion."
   },
   "75": {
     "id": 75,
     "symbol": "Re",
-    "name": "Rhenium",
+    "name": "Renium",
     "level1_basic": {
       "type": "Overgangsmetall",
       "group": 7,
       "period": "6",
       "phaseAtSTP": "Fast stoff",
-      "valenceElectrons": "Variable (outer s + d)",
+      "valenceElectrons": "Varierende (ytre s + d)",
       "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "+7"
     },
@@ -6370,12 +6370,12 @@ export const finallyData = {
         {
           "name": "Re-185",
           "neutron": "110n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Re-187",
           "neutron": "112n",
-          "percent": "Radioactive"
+          "percent": "Radioaktiv"
         }
       ]
     },
@@ -6410,18 +6410,18 @@ export const finallyData = {
       "history": {
         "discoveryYear": "1925",
         "discoveredBy": "Walter Noddack, Ida Tacke, Otto Berg",
-        "namedBy": "From Rhenus (Rhine River)"
+        "namedBy": "Fra Rhenus (elven Rhinen)"
       },
       "stseContext": [
-        "Aerospace (Jet engine superalloys)"
+        "Luftfart (superlegeringer i jetmotorer)"
       ],
       "commonUses": [
-        "Jet engine turbine blades",
-        "Thermocouples",
-        "Catalysts"
+        "Turbinblader i jetmotorer",
+        "Termoelementer",
+        "Katalysatorer"
       ],
       "hazards": [
-        "Low toxicity"
+        "Lav giftighet"
       ]
     }
   },
@@ -6434,7 +6434,7 @@ export const finallyData = {
       "group": 8,
       "period": "6",
       "phaseAtSTP": "Fast stoff",
-      "valenceElectrons": "Variable (outer s + d)",
+      "valenceElectrons": "Varierende (ytre s + d)",
       "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "+4, +8"
     },
@@ -6450,32 +6450,32 @@ export const finallyData = {
         {
           "name": "Os-186",
           "neutron": "110n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Os-187",
           "neutron": "111n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Os-188",
           "neutron": "112n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Os-189",
           "neutron": "113n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Os-190",
           "neutron": "114n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Os-192",
           "neutron": "116n",
-          "percent": "Stable"
+          "percent": "Stabil"
         }
       ]
     },
@@ -6510,18 +6510,18 @@ export const finallyData = {
       "history": {
         "discoveryYear": "1803",
         "discoveredBy": "Smithson Tennant",
-        "namedBy": "From Greek osme (smell)"
+        "namedBy": "Fra gresk osme (lukt)"
       },
       "stseContext": [
-        "Density limits (Densest naturally occurring substance)"
+        "Tetthetsgrenser (det tetteste naturlig forekommende stoffet)"
       ],
       "commonUses": [
-        "Fountain pen tips",
-        "Electrical contacts",
-        "Fingerprint detection"
+        "Fyllepennspisser",
+        "Elektriske kontakter",
+        "Framkalling av fingeravtrykk"
       ],
       "hazards": [
-        "OsO₄ is extremely toxic and volatile (causes blindness)"
+        "OsO₄ er ekstremt giftig og flyktig (kan gi blindhet)"
       ]
     }
   },
@@ -6534,7 +6534,7 @@ export const finallyData = {
       "group": 9,
       "period": "6",
       "phaseAtSTP": "Fast stoff",
-      "valenceElectrons": "Variable (outer s + d)",
+      "valenceElectrons": "Varierende (ytre s + d)",
       "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "+3, +4"
     },
@@ -6550,12 +6550,12 @@ export const finallyData = {
         {
           "name": "Ir-191",
           "neutron": "114n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Ir-193",
           "neutron": "116n",
-          "percent": "Stable"
+          "percent": "Stabil"
         }
       ]
     },
@@ -6590,19 +6590,19 @@ export const finallyData = {
       "history": {
         "discoveryYear": "1803",
         "discoveredBy": "Smithson Tennant",
-        "namedBy": "From Greek iris (rainbow, due to salt colors)"
+        "namedBy": "Fra gresk iris (regnbue, på grunn av saltenes farger)"
       },
       "stseContext": [
-        "Geology (K-Pg boundary layer evidence for Dinosaur extinction)"
+        "Geologi (K-Pg-grenselaget som bevis for dinosaurenes utryddelse)"
       ],
       "commonUses": [
-        "Spark plugs",
-        "Crucibles",
-        "Standard Metre Bar (Pt-Ir alloy)"
+        "Tennplugger",
+        "Digler",
+        "Meterstandarden (Pt-Ir-legering)"
       ],
       "hazards": [
-        "Low toxicity",
-        "dust is flammable"
+        "Lav giftighet",
+        "støv er brannfarlig"
       ]
     }
   },
@@ -6615,7 +6615,7 @@ export const finallyData = {
       "group": 10,
       "period": "6",
       "phaseAtSTP": "Fast stoff",
-      "valenceElectrons": "Variable (outer s + d)",
+      "valenceElectrons": "Varierende (ytre s + d)",
       "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "+2, +4"
     },
@@ -6631,32 +6631,32 @@ export const finallyData = {
         {
           "name": "Pt-190",
           "neutron": "112n",
-          "percent": "Radioactive"
+          "percent": "Radioaktiv"
         },
         {
           "name": "Pt-192",
           "neutron": "114n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Pt-194",
           "neutron": "116n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Pt-195",
           "neutron": "117n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Pt-196",
           "neutron": "118n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Pt-198",
           "neutron": "120n",
-          "percent": "Stable"
+          "percent": "Stabil"
         }
       ]
     },
@@ -6691,21 +6691,21 @@ export const finallyData = {
       "history": {
         "discoveryYear": "1735",
         "discoveredBy": "Antonio de Ulloa",
-        "namedBy": "From Spanish platina (little silver)"
+        "namedBy": "Fra spansk platina («lite sølv»)"
       },
       "stseContext": [
-        "Green Technology (Hydrogen Fuel Cells)",
-        "Medicine (Chemotherapy)"
+        "Grønn teknologi (hydrogenbrenselceller)",
+        "Medisin (cellegift)"
       ],
       "commonUses": [
-        "Catalytic converters",
-        "Jewelry",
-        "Pacemaker electrodes",
-        "Cisplatin (cancer drug)"
+        "Katalysatorer i biler",
+        "Smykker",
+        "Pacemakerelektroder",
+        "Cisplatin (kreftmedisin)"
       ],
       "hazards": [
-        "Metallic Pt is inert",
-        "salts can cause asthma"
+        "Metallisk Pt er inert",
+        "salter kan gi astma"
       ]
     }
   },
@@ -6718,7 +6718,7 @@ export const finallyData = {
       "group": 11,
       "period": "6",
       "phaseAtSTP": "Fast stoff",
-      "valenceElectrons": "Variable (outer s + d)",
+      "valenceElectrons": "Varierende (ytre s + d)",
       "commonIons": "Au⁺ (Gull(I)), Au³⁺ (Gull(III))"
     },
     "level2_atomic": {
@@ -6733,7 +6733,7 @@ export const finallyData = {
         {
           "name": "Au-197",
           "neutron": "118n",
-          "percent": "Stable"
+          "percent": "Stabil"
         }
       ]
     },
@@ -6764,21 +6764,21 @@ export const finallyData = {
     },
     "level4_history_stse": {
       "history": {
-        "discoveryYear": "Prehistoric (~6000 BCE)",
-        "discoveredBy": "Ancient Civilizations",
-        "namedBy": "Anglo-Saxon gold (Symbol Au from Latin aurum)"
+        "discoveryYear": "Forhistorisk (~6000 f.Kr.)",
+        "discoveredBy": "Oldtidssivilisasjoner",
+        "namedBy": "Gammelengelsk gold (symbolet Au fra latin aurum)"
       },
       "stseContext": [
-        "Economics (Gold Standard)",
-        "Electronics (Corrosion-free contacts)"
+        "Økonomi (gullstandarden)",
+        "Elektronikk (korrosjonsfrie kontakter)"
       ],
       "commonUses": [
-        "Currency/Jewelry",
-        "Electronics plating",
-        "Radiation shielding"
+        "Penger/smykker",
+        "Belegg i elektronikk",
+        "Strålingsskjerming"
       ],
       "hazards": [
-        "Non-toxic (edible in leaf form)"
+        "Ikke giftig (spiselig som bladgull)"
       ]
     }
   },
@@ -6806,37 +6806,37 @@ export const finallyData = {
         {
           "name": "Hg-196",
           "neutron": "116n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Hg-198",
           "neutron": "118n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Hg-199",
           "neutron": "119n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Hg-200",
           "neutron": "120n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Hg-201",
           "neutron": "121n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Hg-202",
           "neutron": "122n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Hg-204",
           "neutron": "124n",
-          "percent": "Stable"
+          "percent": "Stabil"
         }
       ]
     },
@@ -6865,34 +6865,34 @@ export const finallyData = {
     "level4_history_stse": {
       "history": {
         "discoveryYear": "~1500 BCE",
-        "discoveredBy": "Ancient Egyptians/Chinese",
-        "namedBy": "From Planet Mercury (Symbol Hg from hydrargyrum)"
+        "discoveredBy": "Oldtidens egyptere/kinesere",
+        "namedBy": "Etter planeten Merkur (symbolet Hg fra hydrargyrum)"
       },
       "stseContext": [
-        "Environmental Toxicology (Minamata disease)",
-        "Bioaccumulation in fish"
+        "Miljøtoksikologi (Minamata-sykdommen)",
+        "Bioakkumulering i fisk"
       ],
       "commonUses": [
-        "Thermometers (historical)",
-        "Dental amalgam",
-        "Fluorescent bulbs"
+        "Termometre (historisk)",
+        "Tannamalgam",
+        "Lysstoffrør"
       ],
       "hazards": [
-        "Highly toxic neurotoxin (vapor and compounds)"
+        "Svært giftig nervegift (damp og forbindelser)"
       ]
     }
   },
   "81": {
     "id": 81,
     "symbol": "Tl",
-    "name": "Thallium",
+    "name": "Tallium",
     "level1_basic": {
       "type": "Ettovergangsmetall",
       "group": 13,
       "period": "6",
       "phaseAtSTP": "Fast stoff",
-      "valenceElectrons": "3 (acts like 1)",
-      "commonIons": "Tl⁺ (Thallium(I)), Tl³⁺ (Thallium(III))"
+      "valenceElectrons": "3 (oppfører seg som 1)",
+      "commonIons": "Tl⁺ (Tallium(I)), Tl³⁺ (Tallium(III))"
     },
     "level2_atomic": {
       "mass": {
@@ -6906,12 +6906,12 @@ export const finallyData = {
         {
           "name": "Tl-203",
           "neutron": "122n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Tl-205",
           "neutron": "124n",
-          "percent": "Stable"
+          "percent": "Stabil"
         }
       ]
     },
@@ -6941,19 +6941,19 @@ export const finallyData = {
       "history": {
         "discoveryYear": "1861",
         "discoveredBy": "William Crookes",
-        "namedBy": "From Greek thallos (green twig)"
+        "namedBy": "Fra gresk thallos (grønn kvist)"
       },
       "stseContext": [
-        "Forensic Science (\"The Poisoner's Poison\")"
+        "Rettsmedisin («giftmorderens gift»)"
       ],
       "commonUses": [
-        "Rat poison (banned)",
-        "Electronics",
-        "Cardiac stress tests (Tl-201)"
+        "Rottegift (forbudt)",
+        "Elektronikk",
+        "Hjerteundersøkelser (Tl-201)"
       ],
       "hazards": [
-        "Extremely toxic",
-        "accumulates in body"
+        "Ekstremt giftig",
+        "hoper seg opp i kroppen"
       ]
     }
   },
@@ -6981,22 +6981,22 @@ export const finallyData = {
         {
           "name": "Pb-204",
           "neutron": "122n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Pb-206",
           "neutron": "124n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Pb-207",
           "neutron": "125n",
-          "percent": "Stable"
+          "percent": "Stabil"
         },
         {
           "name": "Pb-208",
           "neutron": "126n",
-          "percent": "Stable"
+          "percent": "Stabil"
         }
       ]
     },
@@ -7025,21 +7025,21 @@ export const finallyData = {
     "level4_history_stse": {
       "history": {
         "discoveryYear": "~7000 BCE",
-        "discoveredBy": "Ancient Civilizations",
-        "namedBy": "Anglo-Saxon lead (Symbol Pb from Latin plumbum)"
+        "discoveredBy": "Oldtidssivilisasjoner",
+        "namedBy": "Gammelengelsk lead (symbolet Pb fra latin plumbum)"
       },
       "stseContext": [
-        "Public Health (Flint Water Crisis)",
-        "Environmental banning (Leaded gasoline)"
+        "Folkehelse (vannkrisen i Flint)",
+        "Miljøforbud (blyholdig bensin)"
       ],
       "commonUses": [
-        "Car batteries (Pb-acid)",
-        "Radiation shielding",
-        "Bullets"
+        "Bilbatterier (blysyre)",
+        "Strålingsskjerming",
+        "Prosjektiler"
       ],
       "hazards": [
-        "Potent neurotoxin",
-        "affects IQ in children"
+        "Kraftig nervegift",
+        "påvirker IQ hos barn"
       ]
     }
   },
@@ -7067,7 +7067,7 @@ export const finallyData = {
         {
           "name": "Bi-209",
           "neutron": "126n",
-          "percent": "Radioactive (100%, α, t½ ~2.01×10¹⁹ y)"
+          "percent": "Radioaktiv (100%, α, t½ ~2.01×10¹⁹ år)"
         }
       ]
     },
@@ -7096,22 +7096,22 @@ export const finallyData = {
     "level4_history_stse": {
       "history": {
         "discoveryYear": "~1000 CE",
-        "discoveredBy": "Alchemists (confused with Pb/Sn)",
-        "namedBy": "German Wismut (mass)"
+        "discoveredBy": "Alkymister (forvekslet med Pb/Sn)",
+        "namedBy": "Tysk Wismut (masse)"
       },
       "stseContext": [
-        "Green Chemistry (Non-toxic lead replacement)"
+        "Grønn kjemi (giftfri blyerstatning)"
       ],
       "commonUses": [
-        "Pepto-Bismol (Stomach relief)",
-        "Lead-free shot/solder",
-        "Fire sprinklers"
+        "Pepto-Bismol (magemedisin)",
+        "Blyfri hagl/loddetinn",
+        "Sprinkleranlegg"
       ],
       "hazards": [
-        "Low toxicity (unusual for heavy metals)"
+        "Lav giftighet (uvanlig for tungmetaller)"
       ]
     },
-    "isotopeNotes": "²⁰⁹Bi was long considered the heaviest stable isotope. In 2003 it was shown to be α-radioactive with an extraordinarily long half-life of ~2.01×10¹⁹ years."
+    "isotopeNotes": "²⁰⁹Bi ble lenge regnet som den tyngste stabile isotopen. I 2003 ble det vist at den er α-radioaktiv med en ekstremt lang halveringstid på ~2.01×10¹⁹ år."
   },
   "84": {
     "id": 84,
@@ -7127,7 +7127,7 @@ export const finallyData = {
     },
     "level2_atomic": {
       "mass": {
-        "highSchool": "[209] (Radioactive)",
+        "highSchool": "[209] (radioaktiv)",
         "universityConventional": null,
         "universityInterval": null
       },
@@ -7137,12 +7137,12 @@ export const finallyData = {
         {
           "name": "Po-209",
           "neutron": "125n",
-          "percent": "Radioactive"
+          "percent": "Radioaktiv"
         },
         {
           "name": "Po-210",
           "neutron": "126n",
-          "percent": "Radioactive"
+          "percent": "Radioaktiv"
         }
       ]
     },
@@ -7175,19 +7175,19 @@ export const finallyData = {
       "history": {
         "discoveryYear": "1898",
         "discoveredBy": "Marie & Pierre Curie",
-        "namedBy": "From Poland (Marie's homeland)"
+        "namedBy": "Etter Polen (Maries hjemland)"
       },
       "stseContext": [
-        "Nuclear Assassination (Litvinenko poisoning)",
-        "Static elimination"
+        "Atomattentat (Litvinenko-forgiftningen)",
+        "Fjerning av statisk elektrisitet"
       ],
       "commonUses": [
-        "Anti-static brushes",
-        "Heat source in satellites (rare)"
+        "Antistatiske børster",
+        "Varmekilde i satellitter (sjelden)"
       ],
       "hazards": [
-        "Extremely radiotoxic (alpha emitter)",
-        "fatal in micrograms"
+        "Ekstremt radiotoksisk (alfa-emitter)",
+        "dødelig i mikrogram-mengder"
       ]
     }
   },
@@ -7205,7 +7205,7 @@ export const finallyData = {
     },
     "level2_atomic": {
       "mass": {
-        "highSchool": "[210] (Radioactive)",
+        "highSchool": "[210] (radioaktiv)",
         "universityConventional": null,
         "universityInterval": null
       },
@@ -7215,12 +7215,12 @@ export const finallyData = {
         {
           "name": "At-218",
           "neutron": "133n",
-          "percent": "Radioactive (trace, from ²³⁸U chain)"
+          "percent": "Radioaktiv (spormengde, fra ²³⁸U-kjeden)"
         },
         {
           "name": "At-219",
           "neutron": "134n",
-          "percent": "Radioactive (trace, from ²³⁵U chain)"
+          "percent": "Radioaktiv (spormengde, fra ²³⁵U-kjeden)"
         }
       ]
     },
@@ -7241,10 +7241,10 @@ export const finallyData = {
       },
       "physical": {
         "electronegativity": 2.2,
-        "firstIonization": "899 kJ/mol (est)",
-        "density": "~6.2–6.5 g/cm³ (est)",
-        "meltingPoint": "~302°C (est)",
-        "boilingPoint": "~337°C (est)",
+        "firstIonization": "899 kJ/mol (anslått)",
+        "density": "~6.2–6.5 g/cm³ (anslått)",
+        "meltingPoint": "~302°C (anslått)",
+        "boilingPoint": "~337°C (anslått)",
         "electronAffinity": "N/A",
         "atomicRadius": "N/A",
         "specificHeat": "N/A"
@@ -7254,21 +7254,21 @@ export const finallyData = {
       "history": {
         "discoveryYear": "1940",
         "discoveredBy": "Dale R. Corson, Kenneth Ross MacKenzie, Emilio Segrè",
-        "namedBy": "From Greek astatos (unstable)"
+        "namedBy": "Fra gresk astatos (ustabil)"
       },
       "stseContext": [
-        "Targeted Alpha Therapy (Cancer treatment research)"
+        "Målrettet alfaterapi (kreftforskning)"
       ],
       "commonUses": [
-        "Medical research only (rarest natural element)"
+        "Kun medisinsk forskning (det sjeldneste naturlige grunnstoffet)"
       ],
       "hazards": [
-        "Highly radioactive"
+        "Svært radioaktivt"
       ]
     },
-    "isotopeNotes": "At-218 and At-219 occur in trace amounts in natural uranium decay chains. At-210 and At-211 are synthetic only. At-211 (t½ 7.2 h) is of interest for targeted alpha therapy.",
+    "isotopeNotes": "At-218 og At-219 finnes i spormengder i naturlige henfallskjeder fra uran. At-210 og At-211 er bare framstilt syntetisk. At-211 (t½ 7.2 t) er aktuell for målrettet alfaterapi.",
     "dataQualityNotes": [
-      "Density is estimated from periodic trends; bulk astatine has never been observed. Melting and boiling points are extrapolated and carry large uncertainty."
+      "Tettheten er anslått ut fra periodiske trender; astat i store mengder er aldri observert. Smelte- og kokepunkt er ekstrapolert og svært usikre."
     ]
   },
   "86": {
@@ -7286,7 +7286,7 @@ export const finallyData = {
     },
     "level2_atomic": {
       "mass": {
-        "highSchool": "[222] (Radioactive)",
+        "highSchool": "[222] (radioaktiv)",
         "universityConventional": null,
         "universityInterval": null
       },
@@ -7296,17 +7296,17 @@ export const finallyData = {
         {
           "name": "Rn-219",
           "neutron": "133n",
-          "percent": "Radioactive (from ²³⁵U chain, t½ 3.96 s)"
+          "percent": "Radioaktiv (fra ²³⁵U-kjeden, t½ 3.96 s)"
         },
         {
           "name": "Rn-220",
           "neutron": "134n",
-          "percent": "Radioactive (from ²³²Th chain, t½ 55.6 s)"
+          "percent": "Radioaktiv (fra ²³²Th-kjeden, t½ 55.6 s)"
         },
         {
           "name": "Rn-222",
           "neutron": "136n",
-          "percent": "Radioactive (from ²³⁸U chain, t½ 3.82 d)"
+          "percent": "Radioaktiv (fra ²³⁸U-kjeden, t½ 3.82 d)"
         }
       ]
     },
@@ -7337,21 +7337,21 @@ export const finallyData = {
       "history": {
         "discoveryYear": "1900",
         "discoveredBy": "Friedrich Ernst Dorn",
-        "namedBy": "Derived from Radium"
+        "namedBy": "Avledet av radium"
       },
       "stseContext": [
-        "Indoor Air Quality (Lung cancer risk in basements)"
+        "Inneklima (risiko for lungekreft i kjellere)"
       ],
       "commonUses": [
-        "Radiation therapy (historical)",
-        "Earthquake prediction research"
+        "Strålebehandling (historisk)",
+        "Forskning på jordskjelvvarsling"
       ],
       "hazards": [
-        "Radioactive gas",
-        "carcinogen via inhalation"
+        "Radioaktiv gass",
+        "kreftframkallende ved innånding"
       ]
     },
-    "isotopeNotes": "Rn-211 was erroneously listed previously. The three naturally occurring radon isotopes are ²¹⁹Rn (actinon), ²²⁰Rn (thoron), and ²²²Rn (radon proper), each produced in a different natural decay chain. ²²²Rn is the most significant for health/environment."
+    "isotopeNotes": "Rn-211 var tidligere feilaktig oppført. De tre naturlig forekommende radonisotopene er ²¹⁹Rn (actinon), ²²⁰Rn (thoron) og ²²²Rn (radon), som dannes i hver sin naturlige henfallskjede. ²²²Rn betyr mest for helse og miljø."
   },
   "87": {
     "id": 87,
@@ -7367,7 +7367,7 @@ export const finallyData = {
     },
     "level2_atomic": {
       "mass": {
-        "highSchool": "[223] (Radioactive)",
+        "highSchool": "[223] (radioaktiv)",
         "universityConventional": null,
         "universityInterval": null
       },
@@ -7377,7 +7377,7 @@ export const finallyData = {
         {
           "name": "Fr-223",
           "neutron": "136n",
-          "percent": "Radioactive"
+          "percent": "Radioaktiv"
         }
       ]
     },
@@ -7394,9 +7394,9 @@ export const finallyData = {
       "physical": {
         "electronegativity": 0.79,
         "firstIonization": "380 kJ/mol",
-        "density": "~2.48 g/cm³ (pred)",
-        "meltingPoint": "~21°C (pred)",
-        "boilingPoint": "~677°C (pred)",
+        "density": "~2.48 g/cm³ (beregnet)",
+        "meltingPoint": "~21°C (beregnet)",
+        "boilingPoint": "~677°C (beregnet)",
         "electronAffinity": "N/A",
         "atomicRadius": "N/A",
         "specificHeat": "N/A"
@@ -7406,20 +7406,20 @@ export const finallyData = {
       "history": {
         "discoveryYear": "1939",
         "discoveredBy": "Marguerite Perey",
-        "namedBy": "From France"
+        "namedBy": "Etter Frankrike"
       },
       "stseContext": [
-        "Fundamental Physics (Parity violation studies)"
+        "Grunnleggende fysikk (studier av paritetsbrudd)"
       ],
       "commonUses": [
-        "Research only (due to extreme scarcity and radioactivity)"
+        "Kun forskning (ekstremt sjeldent og radioaktivt)"
       ],
       "hazards": [
-        "Highly radioactive"
+        "Svært radioaktivt"
       ]
     },
     "dataQualityNotes": [
-      "All physical properties are predicted. Francium has never been obtained in weighable quantities."
+      "Alle fysiske egenskaper er beregnede anslag. Francium er aldri framstilt i veibare mengder."
     ]
   },
   "88": {
@@ -7436,7 +7436,7 @@ export const finallyData = {
     },
     "level2_atomic": {
       "mass": {
-        "highSchool": "[226] (Radioactive)",
+        "highSchool": "[226] (radioaktiv)",
         "universityConventional": null,
         "universityInterval": null
       },
@@ -7446,22 +7446,22 @@ export const finallyData = {
         {
           "name": "Ra-223",
           "neutron": "135n",
-          "percent": "Radioactive"
+          "percent": "Radioaktiv"
         },
         {
           "name": "Ra-224",
           "neutron": "136n",
-          "percent": "Radioactive"
+          "percent": "Radioaktiv"
         },
         {
           "name": "Ra-226",
           "neutron": "138n",
-          "percent": "Radioactive"
+          "percent": "Radioaktiv"
         },
         {
           "name": "Ra-228",
           "neutron": "140n",
-          "percent": "Radioactive"
+          "percent": "Radioaktiv"
         }
       ]
     },
@@ -7490,18 +7490,18 @@ export const finallyData = {
       "history": {
         "discoveryYear": "1898",
         "discoveredBy": "Marie & Pierre Curie",
-        "namedBy": "Latin radius (ray)"
+        "namedBy": "Latin radius (stråle)"
       },
       "stseContext": [
-        "Labor Rights (\"Radium Girls\" poisoning cases)",
-        "History of Oncology"
+        "Arbeiderrettigheter (forgiftningssakene med «Radium Girls»)",
+        "Kreftmedisinens historie"
       ],
       "commonUses": [
-        "Historical glow-in-the-dark paint (banned)",
-        "Cancer treatment (Ra-223)"
+        "Historisk selvlysende maling (forbudt)",
+        "Kreftbehandling (Ra-223)"
       ],
       "hazards": [
-        "Highly radiotoxic bone seeker (mimics Calcium)"
+        "Svært radiotoksisk, søker til beinvev (etterligner kalsium)"
       ]
     }
   },
@@ -7514,14 +7514,14 @@ export const finallyData = {
       "group": null,
       "period": "7",
       "phaseAtSTP": "Fast stoff",
-      "valenceElectrons": "Variable (outer s + d)",
+      "valenceElectrons": "Varierende (ytre s + d)",
       "commonIons": "Ac³⁺ (Aktinium)",
       "block": "f",
-      "series": "Actinide"
+      "series": "Aktinoid"
     },
     "level2_atomic": {
       "mass": {
-        "highSchool": "[227] (Radioactive)",
+        "highSchool": "[227] (radioaktiv)",
         "universityConventional": null,
         "universityInterval": null
       },
@@ -7531,7 +7531,7 @@ export const finallyData = {
         {
           "name": "Ac-227",
           "neutron": "138n",
-          "percent": "Radioactive"
+          "percent": "Radioaktiv"
         }
       ]
     },
@@ -7560,22 +7560,22 @@ export const finallyData = {
       "history": {
         "discoveryYear": "1899",
         "discoveredBy": "André-Louis Debierne",
-        "namedBy": "Greek aktis (ray)"
+        "namedBy": "Gresk aktis (stråle)"
       },
       "stseContext": [
-        "Targeted Alpha Therapy (TAT) for cancer"
+        "Målrettet alfaterapi (TAT) mot kreft"
       ],
       "commonUses": [
-        "Neutron source",
-        "Immunotherapy (Ac-225)"
+        "Nøytronkilde",
+        "Immunterapi (Ac-225)"
       ],
       "hazards": [
-        "Highly radioactive"
+        "Svært radioaktivt"
       ]
     },
     "dataQualityNotes": [
-      "Some physical properties carry uncertainty due to limited experimental data.",
-      "Group is null because f-block elements are typically separated from the 1-18 group numbering system."
+      "Noen fysiske egenskaper er usikre på grunn av begrensede eksperimentelle data.",
+      "Gruppe er ikke angitt fordi f-blokkgrunnstoffene vanligvis holdes utenfor gruppenummereringen 1-18."
     ],
     "uiLayout": {
       "fallbackDisplayRow": "7",
@@ -7591,10 +7591,10 @@ export const finallyData = {
       "group": null,
       "period": "7",
       "phaseAtSTP": "Fast stoff",
-      "valenceElectrons": "Variable (outer s + d + f)",
+      "valenceElectrons": "Varierende (ytre s + d + f)",
       "commonIons": "Th⁴⁺ (Thorium(IV))",
       "block": "f",
-      "series": "Actinide"
+      "series": "Aktinoid"
     },
     "level2_atomic": {
       "mass": {
@@ -7608,7 +7608,7 @@ export const finallyData = {
         {
           "name": "Th-232",
           "neutron": "142n",
-          "percent": "Radioactive"
+          "percent": "Radioaktiv"
         }
       ]
     },
@@ -7639,19 +7639,19 @@ export const finallyData = {
       "history": {
         "discoveryYear": "1829",
         "discoveredBy": "Jöns Jakob Berzelius",
-        "namedBy": "Thor (Norse god of thunder)"
+        "namedBy": "Tor (norrøn tordengud)"
       },
       "stseContext": [
-        "Future Energy (Thorium molten salt reactors)"
+        "Framtidens energi (thorium-saltsmeltereaktorer)"
       ],
       "commonUses": [
-        "Gas lantern mantles",
-        "TIG welding electrodes",
-        "Nuclear fuel potential"
+        "Glødenett i gasslamper",
+        "TIG-sveiseelektroder",
+        "Mulig kjernebrensel"
       ],
       "hazards": [
-        "Low radioactivity",
-        "heavy metal toxicity"
+        "Lav radioaktivitet",
+        "tungmetallforgiftning"
       ]
     },
     "uiLayout": {
@@ -7659,7 +7659,7 @@ export const finallyData = {
       "fallbackDisplayColumn": 4
     },
     "dataQualityNotes": [
-      "Group is null because f-block elements are typically separated from the 1-18 group numbering system."
+      "Gruppe er ikke angitt fordi f-blokkgrunnstoffene vanligvis holdes utenfor gruppenummereringen 1-18."
     ]
   },
   "91": {
@@ -7671,10 +7671,10 @@ export const finallyData = {
       "group": null,
       "period": "7",
       "phaseAtSTP": "Fast stoff",
-      "valenceElectrons": "Variable (outer s + d + f)",
+      "valenceElectrons": "Varierende (ytre s + d + f)",
       "commonIons": "Pa⁴⁺ (Protaktinium(IV))",
       "block": "f",
-      "series": "Actinide"
+      "series": "Aktinoid"
     },
     "level2_atomic": {
       "mass": {
@@ -7688,7 +7688,7 @@ export const finallyData = {
         {
           "name": "Pa-231",
           "neutron": "140n",
-          "percent": "Radioactive"
+          "percent": "Radioaktiv"
         }
       ]
     },
@@ -7710,7 +7710,7 @@ export const finallyData = {
         "firstIonization": "568 kJ/mol",
         "density": "15.37 g/cm³",
         "meltingPoint": "1572°C",
-        "boilingPoint": "4027°C (est)",
+        "boilingPoint": "4027°C (anslått)",
         "electronAffinity": "N/A",
         "atomicRadius": "180 pm",
         "specificHeat": "0.0991 J/(g·°C)"
@@ -7720,16 +7720,16 @@ export const finallyData = {
       "history": {
         "discoveryYear": "1913",
         "discoveredBy": "Fajans & Göhring",
-        "namedBy": "Greek protos (first) + actinium"
+        "namedBy": "Gresk protos (først) + actinium"
       },
       "stseContext": [
-        "Radiometric dating (Protactinium-Thorium dating)"
+        "Radiometrisk datering (protactinium-thorium-datering)"
       ],
       "commonUses": [
-        "Research only"
+        "Kun forskning"
       ],
       "hazards": [
-        "Highly toxic and radioactive"
+        "Svært giftig og radioaktivt"
       ]
     },
     "uiLayout": {
@@ -7737,7 +7737,7 @@ export const finallyData = {
       "fallbackDisplayColumn": 5
     },
     "dataQualityNotes": [
-      "Group is null because f-block elements are typically separated from the 1-18 group numbering system."
+      "Gruppe er ikke angitt fordi f-blokkgrunnstoffene vanligvis holdes utenfor gruppenummereringen 1-18."
     ]
   },
   "92": {
@@ -7749,10 +7749,10 @@ export const finallyData = {
       "group": null,
       "period": "7",
       "phaseAtSTP": "Fast stoff",
-      "valenceElectrons": "Variable (outer s + d + f)",
+      "valenceElectrons": "Varierende (ytre s + d + f)",
       "commonIons": "U³⁺ (Uran(III)), U⁴⁺ (Uran(IV))",
       "block": "f",
-      "series": "Actinide"
+      "series": "Aktinoid"
     },
     "level2_atomic": {
       "mass": {
@@ -7766,12 +7766,12 @@ export const finallyData = {
         {
           "name": "U-235",
           "neutron": "143n",
-          "percent": "Radioactive"
+          "percent": "Radioaktiv"
         },
         {
           "name": "U-238",
           "neutron": "146n",
-          "percent": "Radioactive"
+          "percent": "Radioaktiv"
         }
       ]
     },
@@ -7804,19 +7804,19 @@ export const finallyData = {
       "history": {
         "discoveryYear": "1789",
         "discoveredBy": "Martin Heinrich Klaproth",
-        "namedBy": "Planet Uranus"
+        "namedBy": "Etter planeten Uranus"
       },
       "stseContext": [
-        "Nuclear Age (Fission power, Atomic weapons)",
-        "Geothermal heat (Earth's core)"
+        "Atomalderen (kjernekraft, atomvåpen)",
+        "Geotermisk varme (jordens kjerne)"
       ],
       "commonUses": [
-        "Nuclear fuel",
-        "Armor plating (Depleted U)",
-        "Yellow glass (historical)"
+        "Kjernebrensel",
+        "Panserplater (utarmet uran)",
+        "Gult glass (historisk)"
       ],
       "hazards": [
-        "Radiotoxic and chemotoxic (kidney damage)"
+        "Radiotoksisk og kjemisk giftig (nyreskade)"
       ]
     },
     "uiLayout": {
@@ -7824,7 +7824,7 @@ export const finallyData = {
       "fallbackDisplayColumn": 6
     },
     "dataQualityNotes": [
-      "Group is null because f-block elements are typically separated from the 1-18 group numbering system."
+      "Gruppe er ikke angitt fordi f-blokkgrunnstoffene vanligvis holdes utenfor gruppenummereringen 1-18."
     ]
   },
   "93": {
@@ -7836,11 +7836,11 @@ export const finallyData = {
       "group": null,
       "period": "7",
       "phaseAtSTP": "Fast stoff",
-      "valenceElectrons": "Variable (outer s + d + f)",
+      "valenceElectrons": "Varierende (ytre s + d + f)",
       "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "+5",
       "block": "f",
-      "series": "Actinide"
+      "series": "Aktinoid"
     },
     "level2_atomic": {
       "mass": {
@@ -7854,7 +7854,7 @@ export const finallyData = {
         {
           "name": "Np-237",
           "neutron": "144n",
-          "percent": "Radioactive"
+          "percent": "Radioaktiv"
         }
       ]
     },
@@ -7878,7 +7878,7 @@ export const finallyData = {
         "firstIonization": "605 kJ/mol",
         "density": "20.45 g/cm³",
         "meltingPoint": "644°C",
-        "boilingPoint": "3902°C (est)",
+        "boilingPoint": "3902°C (anslått)",
         "electronAffinity": "N/A",
         "atomicRadius": "175 pm",
         "specificHeat": "N/A"
@@ -7888,25 +7888,25 @@ export const finallyData = {
       "history": {
         "discoveryYear": "1940",
         "discoveredBy": "McMillan & Abelson",
-        "namedBy": "Planet Neptune"
+        "namedBy": "Etter planeten Neptun"
       },
       "stseContext": [
-        "First transuranic element"
+        "Det første transuranet"
       ],
       "commonUses": [
-        "Precursor to Pu-238 production; Neutron detectors"
+        "Utgangsstoff for produksjon av Pu-238; nøytrondetektorer"
       ],
       "hazards": [
-        "Radioactive"
+        "Radioaktiv"
       ]
     },
-    "isotopeNotes": "Neptunium is primarily synthetic. Np-237 (t½ 2.14×10⁶ y) is the longest-lived isotope. Trace Np-237 and Np-239 occur naturally from neutron reactions on uranium.",
+    "isotopeNotes": "Neptunium er i hovedsak syntetisk. Np-237 (t½ 2.14×10⁶ år) er den mest langlivede isotopen. Spormengder av Np-237 og Np-239 dannes naturlig ved nøytronreaksjoner på uran.",
     "uiLayout": {
       "fallbackDisplayRow": "10",
       "fallbackDisplayColumn": 7
     },
     "dataQualityNotes": [
-      "Group is null because f-block elements are typically separated from the 1-18 group numbering system."
+      "Gruppe er ikke angitt fordi f-blokkgrunnstoffene vanligvis holdes utenfor gruppenummereringen 1-18."
     ]
   },
   "94": {
@@ -7918,11 +7918,11 @@ export const finallyData = {
       "group": null,
       "period": "7",
       "phaseAtSTP": "Fast stoff",
-      "valenceElectrons": "Variable (outer s + f)",
+      "valenceElectrons": "Varierende (ytre s + f)",
       "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "+4",
       "block": "f",
-      "series": "Actinide"
+      "series": "Aktinoid"
     },
     "level2_atomic": {
       "mass": {
@@ -7936,12 +7936,12 @@ export const finallyData = {
         {
           "name": "Pu-239",
           "neutron": "145n",
-          "percent": "Radioactive"
+          "percent": "Radioaktiv"
         },
         {
           "name": "Pu-244",
           "neutron": "150n",
-          "percent": "Radioactive"
+          "percent": "Radioaktiv"
         }
       ]
     },
@@ -7975,28 +7975,28 @@ export const finallyData = {
       "history": {
         "discoveryYear": "1940",
         "discoveredBy": "Seaborg, McMillan, Kennedy, Wahl",
-        "namedBy": "Planet Pluto"
+        "namedBy": "Etter Pluto"
       },
       "stseContext": [
-        "Global Security (Nuclear non-proliferation)",
-        "Space Exploration (RTG batteries)"
+        "Global sikkerhet (ikkespredning av atomvåpen)",
+        "Romfart (RTG-batterier)"
       ],
       "commonUses": [
-        "Nuclear weapons",
-        "RTG power for spacecraft (Voyager/Mars rovers)"
+        "Atomvåpen",
+        "RTG-strøm til romsonder (Voyager/Mars-rovere)"
       ],
       "hazards": [
-        "Extremely radiotoxic",
-        "criticality hazard"
+        "Ekstremt radiotoksisk",
+        "kritikalitetsfare"
       ]
     },
-    "isotopeNotes": "Plutonium is primarily synthetic. Pu-244 (t½ 8.0×10⁷ y) is the longest-lived. Pu-239 (t½ 24,110 y) is the most significant for nuclear applications. Trace Pu-244 and Pu-239 exist naturally.",
+    "isotopeNotes": "Plutonium er i hovedsak syntetisk. Pu-244 (t½ 8.0×10⁷ år) er mest langlivet. Pu-239 (t½ 24 110 år) er viktigst for kjernefysiske anvendelser. Spormengder av Pu-244 og Pu-239 finnes naturlig.",
     "uiLayout": {
       "fallbackDisplayRow": "10",
       "fallbackDisplayColumn": 8
     },
     "dataQualityNotes": [
-      "Group is null because f-block elements are typically separated from the 1-18 group numbering system."
+      "Gruppe er ikke angitt fordi f-blokkgrunnstoffene vanligvis holdes utenfor gruppenummereringen 1-18."
     ]
   },
   "95": {
@@ -8008,11 +8008,11 @@ export const finallyData = {
       "group": null,
       "period": "7",
       "phaseAtSTP": "Fast stoff",
-      "valenceElectrons": "Variable (outer s + f)",
+      "valenceElectrons": "Varierende (ytre s + f)",
       "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "+3",
       "block": "f",
-      "series": "Actinide"
+      "series": "Aktinoid"
     },
     "level2_atomic": {
       "mass": {
@@ -8026,12 +8026,12 @@ export const finallyData = {
         {
           "name": "Am-241",
           "neutron": "146n",
-          "percent": "Radioactive"
+          "percent": "Radioaktiv"
         },
         {
           "name": "Am-243",
           "neutron": "148n",
-          "percent": "Radioactive"
+          "percent": "Radioaktiv"
         }
       ]
     },
@@ -8055,7 +8055,7 @@ export const finallyData = {
         "firstIonization": "578 kJ/mol",
         "density": "12.0 g/cm³",
         "meltingPoint": "1176°C",
-        "boilingPoint": "2607°C (est)",
+        "boilingPoint": "2607°C (anslått)",
         "electronAffinity": "N/A",
         "atomicRadius": "175 pm",
         "specificHeat": "N/A"
@@ -8065,26 +8065,26 @@ export const finallyData = {
       "history": {
         "discoveryYear": "1944",
         "discoveredBy": "Glenn T. Seaborg et al.",
-        "namedBy": "The Americas"
+        "namedBy": "Amerika"
       },
       "stseContext": [
-        "Domestic Safety (Ionization smoke detectors)"
+        "Sikkerhet i hjemmet (ioniske røykvarslere)"
       ],
       "commonUses": [
-        "Smoke detectors (Am-241)",
-        "Neutron sources"
+        "Røykvarslere (Am-241)",
+        "Nøytronkilder"
       ],
       "hazards": [
-        "Radioactive (accumulates in bones)"
+        "Radioaktivt (hoper seg opp i beinvev)"
       ]
     },
-    "isotopeNotes": "Synthetic element. Am-243 (t½ 7,370 y) is the longest-lived. Am-241 (t½ 432.2 y) is used in smoke detectors.",
+    "isotopeNotes": "Syntetisk grunnstoff. Am-243 (t½ 7 370 år) er mest langlivet. Am-241 (t½ 432.2 år) brukes i røykvarslere.",
     "uiLayout": {
       "fallbackDisplayRow": "10",
       "fallbackDisplayColumn": 9
     },
     "dataQualityNotes": [
-      "Group is null because f-block elements are typically separated from the 1-18 group numbering system."
+      "Gruppe er ikke angitt fordi f-blokkgrunnstoffene vanligvis holdes utenfor gruppenummereringen 1-18."
     ]
   },
   "96": {
@@ -8096,11 +8096,11 @@ export const finallyData = {
       "group": null,
       "period": "7",
       "phaseAtSTP": "Fast stoff",
-      "valenceElectrons": "Variable (outer s + d + f)",
+      "valenceElectrons": "Varierende (ytre s + d + f)",
       "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "+3",
       "block": "f",
-      "series": "Actinide"
+      "series": "Aktinoid"
     },
     "level2_atomic": {
       "mass": {
@@ -8114,7 +8114,7 @@ export const finallyData = {
         {
           "name": "Cm-247",
           "neutron": "151n",
-          "percent": "Radioactive"
+          "percent": "Radioaktiv"
         }
       ]
     },
@@ -8136,7 +8136,7 @@ export const finallyData = {
         "firstIonization": "581 kJ/mol",
         "density": "13.51 g/cm³",
         "meltingPoint": "1345°C",
-        "boilingPoint": "3110°C (est)",
+        "boilingPoint": "3110°C (anslått)",
         "electronAffinity": "N/A",
         "atomicRadius": "N/A",
         "specificHeat": "N/A"
@@ -8149,22 +8149,22 @@ export const finallyData = {
         "namedBy": "Marie & Pierre Curie"
       },
       "stseContext": [
-        "Space Exploration (Alpha particle X-ray Spectrometers)"
+        "Romfart (alfapartikkel-røntgenspektrometre)"
       ],
       "commonUses": [
-        "Alpha source in Mars Rovers (APXS)"
+        "Alfakilde i Mars-rovere (APXS)"
       ],
       "hazards": [
-        "Highly radioactive"
+        "Svært radioaktivt"
       ]
     },
-    "isotopeNotes": "Synthetic element. Cm-247 (t½ 1.56×10⁷ y) is the longest-lived isotope.",
+    "isotopeNotes": "Syntetisk grunnstoff. Cm-247 (t½ 1.56×10⁷ år) er den mest langlivede isotopen.",
     "uiLayout": {
       "fallbackDisplayRow": "10",
       "fallbackDisplayColumn": 10
     },
     "dataQualityNotes": [
-      "Group is null because f-block elements are typically separated from the 1-18 group numbering system."
+      "Gruppe er ikke angitt fordi f-blokkgrunnstoffene vanligvis holdes utenfor gruppenummereringen 1-18."
     ]
   },
   "97": {
@@ -8176,11 +8176,11 @@ export const finallyData = {
       "group": null,
       "period": "7",
       "phaseAtSTP": "Fast stoff",
-      "valenceElectrons": "Variable (outer s + f)",
+      "valenceElectrons": "Varierende (ytre s + f)",
       "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "+3",
       "block": "f",
-      "series": "Actinide"
+      "series": "Aktinoid"
     },
     "level2_atomic": {
       "mass": {
@@ -8194,7 +8194,7 @@ export const finallyData = {
         {
           "name": "Bk-247",
           "neutron": "150n",
-          "percent": "Radioactive"
+          "percent": "Radioaktiv"
         }
       ]
     },
@@ -8216,7 +8216,7 @@ export const finallyData = {
         "firstIonization": "601 kJ/mol",
         "density": "14.78 g/cm³",
         "meltingPoint": "986°C",
-        "boilingPoint": "2627°C (est)",
+        "boilingPoint": "2627°C (anslått)",
         "electronAffinity": "N/A",
         "atomicRadius": "N/A",
         "specificHeat": "N/A"
@@ -8229,22 +8229,22 @@ export const finallyData = {
         "namedBy": "Berkeley, California"
       },
       "stseContext": [
-        "Heavy Element Synthesis (Target material)"
+        "Syntese av tunge grunnstoff (målmateriale)"
       ],
       "commonUses": [
-        "Synthesizing Tennessine (Element 117)"
+        "Syntese av tenness (grunnstoff 117)"
       ],
       "hazards": [
-        "Highly radioactive"
+        "Svært radioaktivt"
       ]
     },
-    "isotopeNotes": "Synthetic element. Bk-247 (t½ 1,380 y) is the longest-lived isotope.",
+    "isotopeNotes": "Syntetisk grunnstoff. Bk-247 (t½ 1 380 år) er den mest langlivede isotopen.",
     "uiLayout": {
       "fallbackDisplayRow": "10",
       "fallbackDisplayColumn": 11
     },
     "dataQualityNotes": [
-      "Group is null because f-block elements are typically separated from the 1-18 group numbering system."
+      "Gruppe er ikke angitt fordi f-blokkgrunnstoffene vanligvis holdes utenfor gruppenummereringen 1-18."
     ]
   },
   "98": {
@@ -8256,11 +8256,11 @@ export const finallyData = {
       "group": null,
       "period": "7",
       "phaseAtSTP": "Fast stoff",
-      "valenceElectrons": "Variable (outer s + f)",
+      "valenceElectrons": "Varierende (ytre s + f)",
       "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "+3",
       "block": "f",
-      "series": "Actinide"
+      "series": "Aktinoid"
     },
     "level2_atomic": {
       "mass": {
@@ -8274,7 +8274,7 @@ export const finallyData = {
         {
           "name": "Cf-251",
           "neutron": "153n",
-          "percent": "Radioactive"
+          "percent": "Radioaktiv"
         }
       ]
     },
@@ -8296,7 +8296,7 @@ export const finallyData = {
         "firstIonization": "608 kJ/mol",
         "density": "15.1 g/cm³",
         "meltingPoint": "900°C",
-        "boilingPoint": "N/A (est)",
+        "boilingPoint": "N/A (anslått)",
         "electronAffinity": "N/A",
         "atomicRadius": "N/A",
         "specificHeat": "N/A"
@@ -8306,26 +8306,26 @@ export const finallyData = {
       "history": {
         "discoveryYear": "1950",
         "discoveredBy": "Thompson, Street, Ghiorso, Seaborg",
-        "namedBy": "State of California"
+        "namedBy": "Delstaten California"
       },
       "stseContext": [
-        "Industrial Sensing (Neutron moisture gauges)"
+        "Industrimåling (nøytronbaserte fuktmålere)"
       ],
       "commonUses": [
-        "Neutron startup source for reactors",
-        "Gold/Oil prospecting"
+        "Nøytronkilde for oppstart av reaktorer",
+        "Leting etter gull/olje"
       ],
       "hazards": [
-        "Intense neutron emitter"
+        "Kraftig nøytronkilde"
       ]
     },
-    "isotopeNotes": "Synthetic element. Cf-251 (t½ 898 y) is the longest-lived isotope. Cf-252 is a strong neutron source used industrially.",
+    "isotopeNotes": "Syntetisk grunnstoff. Cf-251 (t½ 898 år) er den mest langlivede isotopen. Cf-252 er en kraftig nøytronkilde som brukes industrielt.",
     "uiLayout": {
       "fallbackDisplayRow": "10",
       "fallbackDisplayColumn": 12
     },
     "dataQualityNotes": [
-      "Group is null because f-block elements are typically separated from the 1-18 group numbering system."
+      "Gruppe er ikke angitt fordi f-blokkgrunnstoffene vanligvis holdes utenfor gruppenummereringen 1-18."
     ]
   },
   "99": {
@@ -8337,11 +8337,11 @@ export const finallyData = {
       "group": null,
       "period": "7",
       "phaseAtSTP": "Fast stoff",
-      "valenceElectrons": "Variable (outer s + f)",
+      "valenceElectrons": "Varierende (ytre s + f)",
       "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "+3",
       "block": "f",
-      "series": "Actinide"
+      "series": "Aktinoid"
     },
     "level2_atomic": {
       "mass": {
@@ -8355,7 +8355,7 @@ export const finallyData = {
         {
           "name": "Es-252",
           "neutron": "153n",
-          "percent": "Radioactive"
+          "percent": "Radioaktiv"
         }
       ]
     },
@@ -8374,8 +8374,8 @@ export const finallyData = {
       "physical": {
         "electronegativity": 1.3,
         "firstIonization": "619 kJ/mol",
-        "density": "8.84 g/cm³ (est)",
-        "meltingPoint": "860°C (est)",
+        "density": "8.84 g/cm³ (anslått)",
+        "meltingPoint": "860°C (anslått)",
         "boilingPoint": "N/A",
         "electronAffinity": "N/A",
         "atomicRadius": "N/A",
@@ -8389,22 +8389,22 @@ export const finallyData = {
         "namedBy": "Albert Einstein"
       },
       "stseContext": [
-        "Cold War Science (Discovered in \"Ivy Mike\" H-bomb debris)"
+        "Kald krig-vitenskap (oppdaget i restene etter «Ivy Mike»-hydrogenbomben)"
       ],
       "commonUses": [
-        "Research only"
+        "Kun forskning"
       ],
       "hazards": [
-        "Highly radioactive"
+        "Svært radioaktivt"
       ]
     },
-    "isotopeNotes": "Synthetic element. Es-252 (t½ 471.7 d) is the longest-lived isotope amenable to study. Es-254 has t½ 275.7 d.",
+    "isotopeNotes": "Syntetisk grunnstoff. Es-252 (t½ 471.7 d) er den mest langlivede isotopen som kan studeres. Es-254 har t½ 275.7 d.",
     "uiLayout": {
       "fallbackDisplayRow": "10",
       "fallbackDisplayColumn": 13
     },
     "dataQualityNotes": [
-      "Group is null because f-block elements are typically separated from the 1-18 group numbering system."
+      "Gruppe er ikke angitt fordi f-blokkgrunnstoffene vanligvis holdes utenfor gruppenummereringen 1-18."
     ]
   },
   "100": {
@@ -8416,11 +8416,11 @@ export const finallyData = {
       "group": null,
       "period": "7",
       "phaseAtSTP": "Fast stoff",
-      "valenceElectrons": "Variable (outer s + f)",
+      "valenceElectrons": "Varierende (ytre s + f)",
       "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "+3",
       "block": "f",
-      "series": "Actinide"
+      "series": "Aktinoid"
     },
     "level2_atomic": {
       "mass": {
@@ -8434,7 +8434,7 @@ export const finallyData = {
         {
           "name": "Fm-257",
           "neutron": "157n",
-          "percent": "Radioactive"
+          "percent": "Radioaktiv"
         }
       ]
     },
@@ -8454,7 +8454,7 @@ export const finallyData = {
         "electronegativity": 1.3,
         "firstIonization": "627 kJ/mol",
         "density": "N/A",
-        "meltingPoint": "1527°C (est)",
+        "meltingPoint": "1527°C (anslått)",
         "boilingPoint": "N/A",
         "electronAffinity": "N/A",
         "atomicRadius": "N/A",
@@ -8468,22 +8468,22 @@ export const finallyData = {
         "namedBy": "Enrico Fermi"
       },
       "stseContext": [
-        "Limit of neutron capture (Heaviest element formable by bombardment)"
+        "Grensen for nøytroninnfanging (tyngste grunnstoff som kan lages ved bombardering)"
       ],
       "commonUses": [
-        "Research only"
+        "Kun forskning"
       ],
       "hazards": [
-        "Highly radioactive"
+        "Svært radioaktivt"
       ]
     },
-    "isotopeNotes": "Synthetic element. Fm-257 (t½ 100.5 d) is the longest-lived isotope.",
+    "isotopeNotes": "Syntetisk grunnstoff. Fm-257 (t½ 100.5 d) er den mest langlivede isotopen.",
     "uiLayout": {
       "fallbackDisplayRow": "10",
       "fallbackDisplayColumn": 14
     },
     "dataQualityNotes": [
-      "Group is null because f-block elements are typically separated from the 1-18 group numbering system."
+      "Gruppe er ikke angitt fordi f-blokkgrunnstoffene vanligvis holdes utenfor gruppenummereringen 1-18."
     ]
   },
   "101": {
@@ -8495,11 +8495,11 @@ export const finallyData = {
       "group": null,
       "period": "7",
       "phaseAtSTP": "Fast stoff",
-      "valenceElectrons": "Variable (outer s + f)",
+      "valenceElectrons": "Varierende (ytre s + f)",
       "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "+3",
       "block": "f",
-      "series": "Actinide"
+      "series": "Aktinoid"
     },
     "level2_atomic": {
       "mass": {
@@ -8513,7 +8513,7 @@ export const finallyData = {
         {
           "name": "Md-258",
           "neutron": "157n",
-          "percent": "Radioactive"
+          "percent": "Radioaktiv"
         }
       ]
     },
@@ -8533,7 +8533,7 @@ export const finallyData = {
         "electronegativity": 1.3,
         "firstIonization": "635 kJ/mol",
         "density": "N/A",
-        "meltingPoint": "827°C (est)",
+        "meltingPoint": "827°C (anslått)",
         "boilingPoint": "N/A",
         "electronAffinity": "N/A",
         "atomicRadius": "N/A",
@@ -8544,25 +8544,25 @@ export const finallyData = {
       "history": {
         "discoveryYear": "1955",
         "discoveredBy": "Ghiorso, Harvey, Choppin, Thompson, Seaborg",
-        "namedBy": "Dmitri Mendeleev"
+        "namedBy": "Dmitrij Mendelejev"
       },
       "stseContext": [
-        "\"Atom-at-a-time\" synthesis (First element made this way)"
+        "Syntese «ett atom om gangen» (første grunnstoff laget slik)"
       ],
       "commonUses": [
-        "Research only"
+        "Kun forskning"
       ],
       "hazards": [
-        "Radioactive"
+        "Radioaktiv"
       ]
     },
-    "isotopeNotes": "Synthetic element. Md-258 (t½ 51.5 d) is the longest-lived isotope.",
+    "isotopeNotes": "Syntetisk grunnstoff. Md-258 (t½ 51.5 d) er den mest langlivede isotopen.",
     "uiLayout": {
       "fallbackDisplayRow": "10",
       "fallbackDisplayColumn": 15
     },
     "dataQualityNotes": [
-      "Group is null because f-block elements are typically separated from the 1-18 group numbering system."
+      "Gruppe er ikke angitt fordi f-blokkgrunnstoffene vanligvis holdes utenfor gruppenummereringen 1-18."
     ]
   },
   "102": {
@@ -8574,11 +8574,11 @@ export const finallyData = {
       "group": null,
       "period": "7",
       "phaseAtSTP": "Fast stoff",
-      "valenceElectrons": "Variable (outer s + f)",
+      "valenceElectrons": "Varierende (ytre s + f)",
       "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "+2",
       "block": "f",
-      "series": "Actinide"
+      "series": "Aktinoid"
     },
     "level2_atomic": {
       "mass": {
@@ -8592,7 +8592,7 @@ export const finallyData = {
         {
           "name": "No-259",
           "neutron": "157n",
-          "percent": "Radioactive"
+          "percent": "Radioaktiv"
         }
       ]
     },
@@ -8612,7 +8612,7 @@ export const finallyData = {
         "electronegativity": 1.3,
         "firstIonization": "642 kJ/mol",
         "density": "N/A",
-        "meltingPoint": "827°C (est)",
+        "meltingPoint": "827°C (anslått)",
         "boilingPoint": "N/A",
         "electronAffinity": "N/A",
         "atomicRadius": "N/A",
@@ -8622,26 +8622,26 @@ export const finallyData = {
     "level4_history_stse": {
       "history": {
         "discoveryYear": "1966",
-        "discoveredBy": "JINR (Russia)",
+        "discoveredBy": "JINR (Russland)",
         "namedBy": "Alfred Nobel"
       },
       "stseContext": [
-        "Naming controversy (Disputed between USA, Sweden, USSR)"
+        "Navnestrid (omstridt mellom USA, Sverige og Sovjetunionen)"
       ],
       "commonUses": [
-        "Research only"
+        "Kun forskning"
       ],
       "hazards": [
-        "Radioactive"
+        "Radioaktiv"
       ]
     },
-    "isotopeNotes": "Synthetic element. No-259 (t½ 58 min) is the longest-lived isotope.",
+    "isotopeNotes": "Syntetisk grunnstoff. No-259 (t½ 58 min) er den mest langlivede isotopen.",
     "uiLayout": {
       "fallbackDisplayRow": "10",
       "fallbackDisplayColumn": 16
     },
     "dataQualityNotes": [
-      "Group is null because f-block elements are typically separated from the 1-18 group numbering system."
+      "Gruppe er ikke angitt fordi f-blokkgrunnstoffene vanligvis holdes utenfor gruppenummereringen 1-18."
     ]
   },
   "103": {
@@ -8657,7 +8657,7 @@ export const finallyData = {
       "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "+3",
       "block": "f",
-      "series": "Actinide"
+      "series": "Aktinoid"
     },
     "level2_atomic": {
       "mass": {
@@ -8671,14 +8671,14 @@ export const finallyData = {
         {
           "name": "Lr-266",
           "neutron": "163n",
-          "percent": "Radioactive"
+          "percent": "Radioaktiv"
         }
       ]
     },
     "level3_properties": {
       "electronic": {
         "configuration": "[Rn] 5f¹⁴ 7s² 7p¹",
-        "configurationNote": "Predicted ground-state configuration.",
+        "configurationNote": "Beregnet grunntilstandskonfigurasjon.",
         "oxidationStates": {
           "common": [
             "+3"
@@ -8690,7 +8690,7 @@ export const finallyData = {
         "electronegativity": 1.3,
         "firstIonization": "443 kJ/mol",
         "density": "N/A",
-        "meltingPoint": "1627°C (pred)",
+        "meltingPoint": "1627°C (beregnet)",
         "boilingPoint": "N/A",
         "electronAffinity": "N/A",
         "atomicRadius": "N/A",
@@ -8704,22 +8704,22 @@ export const finallyData = {
         "namedBy": "Ernest Lawrence"
       },
       "stseContext": [
-        "Periodicity Debate (Placement in d-block vs f-block)"
+        "Periodisitetsdebatt (plassering i d-blokk eller f-blokk)"
       ],
       "commonUses": [
-        "Research only"
+        "Kun forskning"
       ],
       "hazards": [
-        "Radioactive"
+        "Radioaktiv"
       ]
     },
-    "isotopeNotes": "Synthetic element. Lr-266 (t½ ~11 h) is the longest-lived isotope.",
+    "isotopeNotes": "Syntetisk grunnstoff. Lr-266 (t½ ~11 t) er den mest langlivede isotopen.",
     "uiLayout": {
       "fallbackDisplayRow": "10",
       "fallbackDisplayColumn": 17
     },
     "dataQualityNotes": [
-      "Group is null because f-block elements are typically separated from the 1-18 group numbering system."
+      "Gruppe er ikke angitt fordi f-blokkgrunnstoffene vanligvis holdes utenfor gruppenummereringen 1-18."
     ]
   },
   "104": {
@@ -8731,7 +8731,7 @@ export const finallyData = {
       "group": 4,
       "period": "7",
       "phaseAtSTP": "Ukjent",
-      "valenceElectrons": "Variable (outer s + d)",
+      "valenceElectrons": "Varierende (ytre s + d)",
       "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "+4"
     },
@@ -8747,7 +8747,7 @@ export const finallyData = {
         {
           "name": "Rf-267",
           "neutron": "163n",
-          "percent": "Radioactive"
+          "percent": "Radioaktiv"
         }
       ]
     },
@@ -8766,8 +8766,8 @@ export const finallyData = {
       },
       "physical": {
         "electronegativity": null,
-        "firstIonization": "580 kJ/mol (pred)",
-        "density": "23.2 g/cm³ (pred)",
+        "firstIonization": "580 kJ/mol (beregnet)",
+        "density": "23.2 g/cm³ (beregnet)",
         "meltingPoint": "N/A",
         "boilingPoint": "N/A",
         "electronAffinity": "N/A",
@@ -8778,20 +8778,20 @@ export const finallyData = {
     "level4_history_stse": {
       "history": {
         "discoveryYear": "1964",
-        "discoveredBy": "Dubna (USSR) / Berkeley (USA)",
+        "discoveredBy": "Dubna (Sovjetunionen) / Berkeley (USA)",
         "namedBy": "Ernest Rutherford"
       },
       "stseContext": [
-        "Cold War Science (Transfermium Wars)"
+        "Kald krig-vitenskap («transfermium-krigene»)"
       ],
       "commonUses": [
-        "Research only"
+        "Kun forskning"
       ],
       "hazards": [
-        "Radioactive"
+        "Radioaktiv"
       ]
     },
-    "isotopeNotes": "Synthetic element. Rf-267 (t½ ~1.3 h) is the longest-lived known isotope."
+    "isotopeNotes": "Syntetisk grunnstoff. Rf-267 (t½ ~1.3 t) er den mest langlivede kjente isotopen."
   },
   "105": {
     "id": 105,
@@ -8802,7 +8802,7 @@ export const finallyData = {
       "group": 5,
       "period": "7",
       "phaseAtSTP": "Ukjent",
-      "valenceElectrons": "Variable (outer s + d)",
+      "valenceElectrons": "Varierende (ytre s + d)",
       "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "+5"
     },
@@ -8818,7 +8818,7 @@ export const finallyData = {
         {
           "name": "Db-268",
           "neutron": "163n",
-          "percent": "Radioactive"
+          "percent": "Radioaktiv"
         }
       ]
     },
@@ -8837,8 +8837,8 @@ export const finallyData = {
       },
       "physical": {
         "electronegativity": null,
-        "firstIonization": "665 kJ/mol (pred)",
-        "density": "29.3 g/cm³ (pred)",
+        "firstIonization": "665 kJ/mol (beregnet)",
+        "density": "29.3 g/cm³ (beregnet)",
         "meltingPoint": "N/A",
         "boilingPoint": "N/A",
         "electronAffinity": "N/A",
@@ -8849,20 +8849,20 @@ export const finallyData = {
     "level4_history_stse": {
       "history": {
         "discoveryYear": "1968",
-        "discoveredBy": "Dubna (USSR) / Berkeley (USA)",
-        "namedBy": "Dubna, Russia"
+        "discoveredBy": "Dubna (Sovjetunionen) / Berkeley (USA)",
+        "namedBy": "Dubna, Russland"
       },
       "stseContext": [
-        "International cooperation (IUPAC naming resolution)"
+        "Internasjonalt samarbeid (IUPACs navneavgjørelse)"
       ],
       "commonUses": [
-        "Research only"
+        "Kun forskning"
       ],
       "hazards": [
-        "Radioactive"
+        "Radioaktiv"
       ]
     },
-    "isotopeNotes": "Synthetic element. Db-268 (t½ ~16 h) is the longest-lived known isotope."
+    "isotopeNotes": "Syntetisk grunnstoff. Db-268 (t½ ~16 t) er den mest langlivede kjente isotopen."
   },
   "106": {
     "id": 106,
@@ -8873,7 +8873,7 @@ export const finallyData = {
       "group": 6,
       "period": "7",
       "phaseAtSTP": "Ukjent",
-      "valenceElectrons": "Variable (outer s + d)",
+      "valenceElectrons": "Varierende (ytre s + d)",
       "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "+6"
     },
@@ -8889,7 +8889,7 @@ export const finallyData = {
         {
           "name": "Sg-269",
           "neutron": "163n",
-          "percent": "Radioactive"
+          "percent": "Radioaktiv"
         }
       ]
     },
@@ -8908,8 +8908,8 @@ export const finallyData = {
       },
       "physical": {
         "electronegativity": null,
-        "firstIonization": "757 kJ/mol (pred)",
-        "density": "35.0 g/cm³ (pred)",
+        "firstIonization": "757 kJ/mol (beregnet)",
+        "density": "35.0 g/cm³ (beregnet)",
         "meltingPoint": "N/A",
         "boilingPoint": "N/A",
         "electronAffinity": "N/A",
@@ -8920,20 +8920,20 @@ export const finallyData = {
     "level4_history_stse": {
       "history": {
         "discoveryYear": "1974",
-        "discoveredBy": "Lawrence Berkeley Lab",
+        "discoveredBy": "Lawrence Berkeley-laboratoriet",
         "namedBy": "Glenn T. Seaborg"
       },
       "stseContext": [
-        "Naming Controversy (First element named after a living person)"
+        "Navnestrid (første grunnstoff oppkalt etter en levende person)"
       ],
       "commonUses": [
-        "Research only"
+        "Kun forskning"
       ],
       "hazards": [
-        "Radioactive"
+        "Radioaktiv"
       ]
     },
-    "isotopeNotes": "Synthetic element. Sg-269 (t½ ~14 min) is the longest-lived confirmed isotope."
+    "isotopeNotes": "Syntetisk grunnstoff. Sg-269 (t½ ~14 min) er den mest langlivede bekreftede isotopen."
   },
   "107": {
     "id": 107,
@@ -8944,7 +8944,7 @@ export const finallyData = {
       "group": 7,
       "period": "7",
       "phaseAtSTP": "Ukjent",
-      "valenceElectrons": "Variable (outer s + d)",
+      "valenceElectrons": "Varierende (ytre s + d)",
       "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "+7"
     },
@@ -8960,7 +8960,7 @@ export const finallyData = {
         {
           "name": "Bh-270",
           "neutron": "163n",
-          "percent": "Radioactive"
+          "percent": "Radioaktiv"
         }
       ]
     },
@@ -8980,8 +8980,8 @@ export const finallyData = {
       },
       "physical": {
         "electronegativity": null,
-        "firstIonization": "740 kJ/mol (pred)",
-        "density": "37.1 g/cm³ (pred)",
+        "firstIonization": "740 kJ/mol (beregnet)",
+        "density": "37.1 g/cm³ (beregnet)",
         "meltingPoint": "N/A",
         "boilingPoint": "N/A",
         "electronAffinity": "N/A",
@@ -8992,20 +8992,20 @@ export const finallyData = {
     "level4_history_stse": {
       "history": {
         "discoveryYear": "1981",
-        "discoveredBy": "GSI Helmholtz Centre (Germany)",
+        "discoveredBy": "GSI Helmholtz-senteret (Tyskland)",
         "namedBy": "Niels Bohr"
       },
       "stseContext": [
-        "Heavy Ion Research"
+        "Tungioneforskning"
       ],
       "commonUses": [
-        "Research only"
+        "Kun forskning"
       ],
       "hazards": [
-        "Radioactive"
+        "Radioaktiv"
       ]
     },
-    "isotopeNotes": "Synthetic element. Bh-270 (t½ ~2.4 min) is the longest-lived known isotope."
+    "isotopeNotes": "Syntetisk grunnstoff. Bh-270 (t½ ~2.4 min) er den mest langlivede kjente isotopen."
   },
   "108": {
     "id": 108,
@@ -9016,7 +9016,7 @@ export const finallyData = {
       "group": 8,
       "period": "7",
       "phaseAtSTP": "Ukjent",
-      "valenceElectrons": "Variable (outer s + d)",
+      "valenceElectrons": "Varierende (ytre s + d)",
       "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "+8"
     },
@@ -9032,7 +9032,7 @@ export const finallyData = {
         {
           "name": "Hs-269",
           "neutron": "161n",
-          "percent": "Radioactive"
+          "percent": "Radioaktiv"
         }
       ]
     },
@@ -9052,8 +9052,8 @@ export const finallyData = {
       },
       "physical": {
         "electronegativity": null,
-        "firstIonization": "730 kJ/mol (pred)",
-        "density": "40.7 g/cm³ (pred)",
+        "firstIonization": "730 kJ/mol (beregnet)",
+        "density": "40.7 g/cm³ (beregnet)",
         "meltingPoint": "N/A",
         "boilingPoint": "N/A",
         "electronAffinity": "N/A",
@@ -9064,20 +9064,20 @@ export const finallyData = {
     "level4_history_stse": {
       "history": {
         "discoveryYear": "1984",
-        "discoveredBy": "GSI Helmholtz Centre (Germany)",
-        "namedBy": "State of Hesse (Hassia)"
+        "discoveredBy": "GSI Helmholtz-senteret (Tyskland)",
+        "namedBy": "Delstaten Hessen (Hassia)"
       },
       "stseContext": [
-        "Superheavy Chemistry (Proven to form volatile tetroxide HsO₄)"
+        "Supertung kjemi (påvist å danne det flyktige tetroksidet HsO₄)"
       ],
       "commonUses": [
-        "Research only"
+        "Kun forskning"
       ],
       "hazards": [
-        "Radioactive"
+        "Radioaktiv"
       ]
     },
-    "isotopeNotes": "Synthetic element. Hs-269 (t½ ~16 s) is among the longest-lived. Chemical studies confirmed Hs forms volatile HsO₄ like osmium."
+    "isotopeNotes": "Syntetisk grunnstoff. Hs-269 (t½ ~16 s) er blant de mest langlivede. Kjemiske studier bekreftet at Hs danner flyktig HsO₄ i likhet med osmium."
   },
   "109": {
     "id": 109,
@@ -9088,7 +9088,7 @@ export const finallyData = {
       "group": 9,
       "period": "7",
       "phaseAtSTP": "Ukjent",
-      "valenceElectrons": "Variable (outer s + d)",
+      "valenceElectrons": "Varierende (ytre s + d)",
       "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "+3"
     },
@@ -9104,14 +9104,14 @@ export const finallyData = {
         {
           "name": "Mt-278",
           "neutron": "169n",
-          "percent": "Radioactive"
+          "percent": "Radioaktiv"
         }
       ]
     },
     "level3_properties": {
       "electronic": {
         "configuration": "[Rn] 5f¹⁴ 6d⁷ 7s²",
-        "configurationNote": "Predicted ground-state configuration.",
+        "configurationNote": "Beregnet grunntilstandskonfigurasjon.",
         "oxidationStates": {
           "common": [
             "+3"
@@ -9125,8 +9125,8 @@ export const finallyData = {
       },
       "physical": {
         "electronegativity": null,
-        "firstIonization": "800 kJ/mol (pred)",
-        "density": "37.4 g/cm³ (pred)",
+        "firstIonization": "800 kJ/mol (beregnet)",
+        "density": "37.4 g/cm³ (beregnet)",
         "meltingPoint": "N/A",
         "boilingPoint": "N/A",
         "electronAffinity": "N/A",
@@ -9137,20 +9137,20 @@ export const finallyData = {
     "level4_history_stse": {
       "history": {
         "discoveryYear": "1982",
-        "discoveredBy": "GSI Helmholtz Centre (Germany)",
+        "discoveredBy": "GSI Helmholtz-senteret (Tyskland)",
         "namedBy": "Lise Meitner"
       },
       "stseContext": [
-        "Women in Science (Meitner discovered fission but was overlooked for Nobel)"
+        "Kvinner i vitenskap (Meitner oppdaget fisjon, men ble forbigått til nobelprisen)"
       ],
       "commonUses": [
-        "Research only"
+        "Kun forskning"
       ],
       "hazards": [
-        "Radioactive"
+        "Radioaktiv"
       ]
     },
-    "isotopeNotes": "Synthetic element. Mt-278 (t½ ~4.5 s) is the longest-lived known isotope. No chemical properties have been experimentally verified."
+    "isotopeNotes": "Syntetisk grunnstoff. Mt-278 (t½ ~4.5 s) er den mest langlivede kjente isotopen. Ingen kjemiske egenskaper er eksperimentelt bekreftet."
   },
   "110": {
     "id": 110,
@@ -9161,7 +9161,7 @@ export const finallyData = {
       "group": 10,
       "period": "7",
       "phaseAtSTP": "Ukjent",
-      "valenceElectrons": "Variable (outer s + d)",
+      "valenceElectrons": "Varierende (ytre s + d)",
       "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "+2"
     },
@@ -9177,14 +9177,14 @@ export const finallyData = {
         {
           "name": "Ds-281",
           "neutron": "171n",
-          "percent": "Radioactive"
+          "percent": "Radioaktiv"
         }
       ]
     },
     "level3_properties": {
       "electronic": {
         "configuration": "[Rn] 5f¹⁴ 6d⁹ 7s¹",
-        "configurationNote": "Predicted ground-state configuration.",
+        "configurationNote": "Beregnet grunntilstandskonfigurasjon.",
         "oxidationStates": {
           "common": [
             "+2"
@@ -9197,7 +9197,7 @@ export const finallyData = {
       "physical": {
         "electronegativity": null,
         "firstIonization": "N/A",
-        "density": "34.8 g/cm³ (pred)",
+        "density": "34.8 g/cm³ (beregnet)",
         "meltingPoint": "N/A",
         "boilingPoint": "N/A",
         "electronAffinity": "N/A",
@@ -9208,20 +9208,20 @@ export const finallyData = {
     "level4_history_stse": {
       "history": {
         "discoveryYear": "1994",
-        "discoveredBy": "GSI Helmholtz Centre (Germany)",
-        "namedBy": "Darmstadt, Germany"
+        "discoveredBy": "GSI Helmholtz-senteret (Tyskland)",
+        "namedBy": "Darmstadt, Tyskland"
       },
       "stseContext": [
-        "Ion Beam Technology"
+        "Ionestråleteknologi"
       ],
       "commonUses": [
-        "Research only"
+        "Kun forskning"
       ],
       "hazards": [
-        "Radioactive"
+        "Radioaktiv"
       ]
     },
-    "isotopeNotes": "Synthetic element. Ds-281 (t½ ~12.7 s) is the longest-lived known isotope."
+    "isotopeNotes": "Syntetisk grunnstoff. Ds-281 (t½ ~12.7 s) er den mest langlivede kjente isotopen."
   },
   "111": {
     "id": 111,
@@ -9232,7 +9232,7 @@ export const finallyData = {
       "group": 11,
       "period": "7",
       "phaseAtSTP": "Ukjent",
-      "valenceElectrons": "Variable (outer s + d)",
+      "valenceElectrons": "Varierende (ytre s + d)",
       "commonIons": "Ingen vanlige ioner",
       "commonOxidationStates": "+1"
     },
@@ -9248,14 +9248,14 @@ export const finallyData = {
         {
           "name": "Rg-282",
           "neutron": "171n",
-          "percent": "Radioactive"
+          "percent": "Radioaktiv"
         }
       ]
     },
     "level3_properties": {
       "electronic": {
         "configuration": "[Rn] 5f¹⁴ 6d¹⁰ 7s¹",
-        "configurationNote": "Predicted ground-state configuration.",
+        "configurationNote": "Beregnet grunntilstandskonfigurasjon.",
         "oxidationStates": {
           "common": [
             "+1"
@@ -9268,7 +9268,7 @@ export const finallyData = {
       "physical": {
         "electronegativity": null,
         "firstIonization": "N/A",
-        "density": "28.7 g/cm³ (pred)",
+        "density": "28.7 g/cm³ (beregnet)",
         "meltingPoint": "N/A",
         "boilingPoint": "N/A",
         "electronAffinity": "N/A",
@@ -9279,20 +9279,20 @@ export const finallyData = {
     "level4_history_stse": {
       "history": {
         "discoveryYear": "1994",
-        "discoveredBy": "GSI Helmholtz Centre (Germany)",
+        "discoveredBy": "GSI Helmholtz-senteret (Tyskland)",
         "namedBy": "Wilhelm Röntgen"
       },
       "stseContext": [
-        "History of X-rays"
+        "Røntgenstrålenes historie"
       ],
       "commonUses": [
-        "Research only"
+        "Kun forskning"
       ],
       "hazards": [
-        "Radioactive"
+        "Radioaktiv"
       ]
     },
-    "isotopeNotes": "Synthetic element. Rg-282 (t½ ~0.5 min) is the longest-lived known isotope."
+    "isotopeNotes": "Syntetisk grunnstoff. Rg-282 (t½ ~0.5 min) er den mest langlivede kjente isotopen."
   },
   "112": {
     "id": 112,
@@ -9319,7 +9319,7 @@ export const finallyData = {
         {
           "name": "Cn-285",
           "neutron": "173n",
-          "percent": "Radioactive"
+          "percent": "Radioaktiv"
         }
       ]
     },
@@ -9339,9 +9339,9 @@ export const finallyData = {
       "physical": {
         "electronegativity": null,
         "firstIonization": "N/A",
-        "density": "Unknown",
-        "meltingPoint": "~10°C (pred)",
-        "boilingPoint": "~67°C (pred)",
+        "density": "Ukjent",
+        "meltingPoint": "~10°C (beregnet)",
+        "boilingPoint": "~67°C (beregnet)",
         "electronAffinity": "N/A",
         "atomicRadius": "N/A",
         "specificHeat": "N/A"
@@ -9350,20 +9350,20 @@ export const finallyData = {
     "level4_history_stse": {
       "history": {
         "discoveryYear": "1996",
-        "discoveredBy": "GSI Helmholtz Centre (Germany)",
-        "namedBy": "Nicolaus Copernicus"
+        "discoveredBy": "GSI Helmholtz-senteret (Tyskland)",
+        "namedBy": "Nikolaus Kopernikus"
       },
       "stseContext": [
-        "Relativistic Chemistry (Acts more like a noble gas than a metal)"
+        "Relativistisk kjemi (oppfører seg mer som en edelgass enn et metall)"
       ],
       "commonUses": [
-        "Research only"
+        "Kun forskning"
       ],
       "hazards": [
-        "Radioactive"
+        "Radioaktiv"
       ]
     },
-    "isotopeNotes": "Synthetic element. Cn-285 (t½ ~28 s) is the longest-lived known isotope. Chemical experiments suggest high volatility, possibly liquid or gaseous at STP."
+    "isotopeNotes": "Syntetisk grunnstoff. Cn-285 (t½ ~28 s) er den mest langlivede kjente isotopen. Kjemiske forsøk tyder på høy flyktighet, muligens flytende eller gassformig ved STP."
   },
   "113": {
     "id": 113,
@@ -9390,7 +9390,7 @@ export const finallyData = {
         {
           "name": "Nh-286",
           "neutron": "173n",
-          "percent": "Radioactive"
+          "percent": "Radioaktiv"
         }
       ]
     },
@@ -9409,9 +9409,9 @@ export const finallyData = {
       "physical": {
         "electronegativity": null,
         "firstIonization": "N/A",
-        "density": "~16 g/cm³ (pred)",
-        "meltingPoint": "~430°C (pred)",
-        "boilingPoint": "~1130°C (pred)",
+        "density": "~16 g/cm³ (beregnet)",
+        "meltingPoint": "~430°C (beregnet)",
+        "boilingPoint": "~1130°C (beregnet)",
         "electronAffinity": "N/A",
         "atomicRadius": "N/A",
         "specificHeat": "N/A"
@@ -9421,19 +9421,19 @@ export const finallyData = {
       "history": {
         "discoveryYear": "2003",
         "discoveredBy": "RIKEN (Japan)",
-        "namedBy": "From Nihon (Japan)"
+        "namedBy": "Fra Nihon (Japan)"
       },
       "stseContext": [
-        "First element discovered in Asia"
+        "Første grunnstoff oppdaget i Asia"
       ],
       "commonUses": [
-        "Research only"
+        "Kun forskning"
       ],
       "hazards": [
-        "Radioactive"
+        "Radioaktiv"
       ]
     },
-    "isotopeNotes": "Synthetic element. Nh-286 (t½ ~8 s) is the longest-lived known isotope."
+    "isotopeNotes": "Syntetisk grunnstoff. Nh-286 (t½ ~8 s) er den mest langlivede kjente isotopen."
   },
   "114": {
     "id": 114,
@@ -9460,7 +9460,7 @@ export const finallyData = {
         {
           "name": "Fl-289",
           "neutron": "175n",
-          "percent": "Radioactive"
+          "percent": "Radioaktiv"
         }
       ]
     },
@@ -9479,9 +9479,9 @@ export const finallyData = {
       "physical": {
         "electronegativity": null,
         "firstIonization": "N/A",
-        "density": "~14 g/cm³ (pred)",
-        "meltingPoint": "~-73°C (pred)",
-        "boilingPoint": "~107°C (pred)",
+        "density": "~14 g/cm³ (beregnet)",
+        "meltingPoint": "~-73°C (beregnet)",
+        "boilingPoint": "~107°C (beregnet)",
         "electronAffinity": "N/A",
         "atomicRadius": "N/A",
         "specificHeat": "N/A"
@@ -9490,20 +9490,20 @@ export const finallyData = {
     "level4_history_stse": {
       "history": {
         "discoveryYear": "1998",
-        "discoveredBy": "JINR (Russia)",
-        "namedBy": "Flerov Laboratory"
+        "discoveredBy": "JINR (Russland)",
+        "namedBy": "Flerov-laboratoriet"
       },
       "stseContext": [
-        "\"Island of Stability\" research"
+        "Forskning på «stabilitetsøya»"
       ],
       "commonUses": [
-        "Research only"
+        "Kun forskning"
       ],
       "hazards": [
-        "Radioactive"
+        "Radioaktiv"
       ]
     },
-    "isotopeNotes": "Synthetic element. Fl-289 (t½ ~1.9 s) is the longest-lived known isotope. Predicted to be near the island of stability."
+    "isotopeNotes": "Syntetisk grunnstoff. Fl-289 (t½ ~1.9 s) er den mest langlivede kjente isotopen. Antas å ligge nær stabilitetsøya."
   },
   "115": {
     "id": 115,
@@ -9530,7 +9530,7 @@ export const finallyData = {
         {
           "name": "Mc-290",
           "neutron": "175n",
-          "percent": "Radioactive"
+          "percent": "Radioaktiv"
         }
       ]
     },
@@ -9550,9 +9550,9 @@ export const finallyData = {
       "physical": {
         "electronegativity": null,
         "firstIonization": "N/A",
-        "density": "~13.5 g/cm³ (pred)",
-        "meltingPoint": "~400°C (pred)",
-        "boilingPoint": "~1100°C (pred)",
+        "density": "~13.5 g/cm³ (beregnet)",
+        "meltingPoint": "~400°C (beregnet)",
+        "boilingPoint": "~1100°C (beregnet)",
         "electronAffinity": "N/A",
         "atomicRadius": "N/A",
         "specificHeat": "N/A"
@@ -9561,20 +9561,20 @@ export const finallyData = {
     "level4_history_stse": {
       "history": {
         "discoveryYear": "2003",
-        "discoveredBy": "JINR (Russia) & Vanderbilt/LLNL (USA)",
-        "namedBy": "Moscow Region"
+        "discoveredBy": "JINR (Russland) og Vanderbilt/LLNL (USA)",
+        "namedBy": "Moskva-regionen"
       },
       "stseContext": [
-        "Extreme matter synthesis"
+        "Syntese av ekstrem materie"
       ],
       "commonUses": [
-        "Research only"
+        "Kun forskning"
       ],
       "hazards": [
-        "Highly radioactive"
+        "Svært radioaktivt"
       ]
     },
-    "isotopeNotes": "Synthetic element. Mc-290 (t½ ~0.65 s) is the longest-lived known isotope."
+    "isotopeNotes": "Syntetisk grunnstoff. Mc-290 (t½ ~0.65 s) er den mest langlivede kjente isotopen."
   },
   "116": {
     "id": 116,
@@ -9601,7 +9601,7 @@ export const finallyData = {
         {
           "name": "Lv-293",
           "neutron": "177n",
-          "percent": "Radioactive"
+          "percent": "Radioaktiv"
         }
       ]
     },
@@ -9621,9 +9621,9 @@ export const finallyData = {
       "physical": {
         "electronegativity": null,
         "firstIonization": "N/A",
-        "density": "~12.9 g/cm³ (pred)",
-        "meltingPoint": "364–507°C (pred)",
-        "boilingPoint": "762–862°C (pred)",
+        "density": "~12.9 g/cm³ (beregnet)",
+        "meltingPoint": "364–507°C (beregnet)",
+        "boilingPoint": "762–862°C (beregnet)",
         "electronAffinity": "N/A",
         "atomicRadius": "N/A",
         "specificHeat": "N/A"
@@ -9632,25 +9632,25 @@ export const finallyData = {
     "level4_history_stse": {
       "history": {
         "discoveryYear": "2000",
-        "discoveredBy": "LLNL (USA) & JINR (Russia)",
+        "discoveredBy": "LLNL (USA) og JINR (Russland)",
         "namedBy": "Lawrence Livermore National Laboratory"
       },
       "stseContext": [
-        "International Science Collaboration"
+        "Internasjonalt forskningssamarbeid"
       ],
       "commonUses": [
-        "Research only"
+        "Kun forskning"
       ],
       "hazards": [
-        "Highly radioactive"
+        "Svært radioaktivt"
       ]
     },
-    "isotopeNotes": "Synthetic element. Lv-293 (t½ ~53 ms) is the longest-lived known isotope."
+    "isotopeNotes": "Syntetisk grunnstoff. Lv-293 (t½ ~53 ms) er den mest langlivede kjente isotopen."
   },
   "117": {
     "id": 117,
     "symbol": "Ts",
-    "name": "Tennessine",
+    "name": "Tenness",
     "level1_basic": {
       "type": "Ukjent",
       "group": 17,
@@ -9672,7 +9672,7 @@ export const finallyData = {
         {
           "name": "Ts-294",
           "neutron": "177n",
-          "percent": "Radioactive"
+          "percent": "Radioaktiv"
         }
       ]
     },
@@ -9694,9 +9694,9 @@ export const finallyData = {
       "physical": {
         "electronegativity": null,
         "firstIonization": "N/A",
-        "density": "~7.17 g/cm³ (pred)",
-        "meltingPoint": "350–550°C (pred)",
-        "boilingPoint": "610°C (pred)",
+        "density": "~7.17 g/cm³ (beregnet)",
+        "meltingPoint": "350–550°C (beregnet)",
+        "boilingPoint": "610°C (beregnet)",
         "electronAffinity": "N/A",
         "atomicRadius": "N/A",
         "specificHeat": "N/A"
@@ -9705,20 +9705,20 @@ export const finallyData = {
     "level4_history_stse": {
       "history": {
         "discoveryYear": "2010",
-        "discoveredBy": "JINR (Russia), ORNL/Vanderbilt (USA)",
-        "namedBy": "State of Tennessee (Oak Ridge Lab)"
+        "discoveredBy": "JINR (Russland), ORNL/Vanderbilt (USA)",
+        "namedBy": "Delstaten Tennessee (Oak Ridge-laboratoriet)"
       },
       "stseContext": [
-        "Synthesis required Berkelium target"
+        "Syntesen krevde et berkelium-mål"
       ],
       "commonUses": [
-        "Research only"
+        "Kun forskning"
       ],
       "hazards": [
-        "Highly radioactive"
+        "Svært radioaktivt"
       ]
     },
-    "isotopeNotes": "Synthetic element. Ts-294 (t½ ~51 ms) is the longest-lived known isotope."
+    "isotopeNotes": "Syntetisk grunnstoff. Ts-294 (t½ ~51 ms) er den mest langlivede kjente isotopen."
   },
   "118": {
     "id": 118,
@@ -9745,7 +9745,7 @@ export const finallyData = {
         {
           "name": "Og-294",
           "neutron": "176n",
-          "percent": "Radioactive"
+          "percent": "Radioaktiv"
         }
       ]
     },
@@ -9764,9 +9764,9 @@ export const finallyData = {
       "physical": {
         "electronegativity": null,
         "firstIonization": "N/A",
-        "density": "~4.9–5.1 g/cm³ (pred)",
-        "meltingPoint": "~50°C (pred)",
-        "boilingPoint": "~80°C (pred)",
+        "density": "~4.9–5.1 g/cm³ (beregnet)",
+        "meltingPoint": "~50°C (beregnet)",
+        "boilingPoint": "~80°C (beregnet)",
         "electronAffinity": "N/A",
         "atomicRadius": "N/A",
         "specificHeat": "N/A"
@@ -9775,20 +9775,20 @@ export const finallyData = {
     "level4_history_stse": {
       "history": {
         "discoveryYear": "2002",
-        "discoveredBy": "JINR (Russia) & LLNL (USA)",
+        "discoveredBy": "JINR (Russland) og LLNL (USA)",
         "namedBy": "Yuri Oganessian"
       },
       "stseContext": [
-        "Relativistic Effects (Predicted to be solid, not gas)"
+        "Relativistiske effekter (antas å være fast stoff, ikke gass)"
       ],
       "commonUses": [
-        "Research only"
+        "Kun forskning"
       ],
       "hazards": [
-        "Radioactive"
+        "Radioaktiv"
       ]
     },
-    "isotopeNotes": "Synthetic element. Og-294 (t½ ~0.69 ms) is the only confirmed isotope. Relativistic effects predict it may be a solid or a semiconductor rather than a noble gas."
+    "isotopeNotes": "Syntetisk grunnstoff. Og-294 (t½ ~0.69 ms) er den eneste bekreftede isotopen. Relativistiske effekter tilsier at det kan være et fast stoff eller en halvleder snarere enn en edelgass."
   }
 };
 
@@ -10277,7 +10277,7 @@ export const elements = [
   {
     "number": 75,
     "symbol": "Re",
-    "name": "Rhenium",
+    "name": "Renium",
     "row": 6,
     "column": 7,
     "category": "Overgangsmetall"
@@ -10325,7 +10325,7 @@ export const elements = [
   {
     "number": 81,
     "symbol": "Tl",
-    "name": "Thallium",
+    "name": "Tallium",
     "row": 6,
     "column": 13,
     "category": "Ettovergangsmetall"
@@ -10502,7 +10502,7 @@ export const elements = [
   {
     "number": 117,
     "symbol": "Ts",
-    "name": "Tennessine",
+    "name": "Tenness",
     "row": 7,
     "column": 17,
     "category": "Ukjent"
@@ -10626,7 +10626,7 @@ export const elements = [
   {
     "number": 69,
     "symbol": "Tm",
-    "name": "Thulium",
+    "name": "Tulium",
     "row": 9,
     "column": 15,
     "category": "Lantanoid",

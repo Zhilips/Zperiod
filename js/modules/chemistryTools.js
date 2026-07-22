@@ -644,9 +644,9 @@ export function balanceEquationModal(equation) {
     if (/^\d+$/.test(tk)) {
       if (/^0/.test(tk)) {
         const suggestion = tk.replace(/^0/, "O");
-        throw new Error(`<span><strong>${ct("balancer.checkFormatTitle", "Check the equation format")}:</strong> Did you type 0 (zero) instead of O (oxygen)? Try "<code>${suggestion}</code>"</span>`);
+        throw new Error(`<span><strong>${ct("balancer.checkFormatTitle", "Check the equation format")}:</strong> Skrev du 0 (null) i stedet for O (oksygen)? Prøv "<code>${suggestion}</code>"</span>`);
       } else {
-        throw new Error(`<span><strong>${ct("balancer.checkFormulaFormatTitle", "Check the formula formatting")}:</strong> "${tk}" is not a valid compound formula.</span>`);
+        throw new Error(`<span><strong>${ct("balancer.checkFormulaFormatTitle", "Check the formula formatting")}:</strong> "${tk}" er ikke en gyldig kjemisk formel.</span>`);
       }
     }
   }
@@ -1329,7 +1329,7 @@ export function calculateEmpiricalModal(data) {
     const n = Math.round(rawN);
 
     if (n < 1 || Math.abs(rawN - n) > 0.1) {
-      molMassError = `Molar mass ${mm} g/mol does not match empirical formula mass ${empiricalMass.toFixed(2)} g/mol (ratio = ${rawN.toFixed(2)}, not close to an integer).`;
+      molMassError = `Molar masse ${mm} g/mol stemmer ikke med empirisk formelmasse ${empiricalMass.toFixed(2)} g/mol (forhold = ${rawN.toFixed(2)}, ikke nær et heltall).`;
     } else {
       multiplier = n;
       molecularFormula = ordered

@@ -83,7 +83,7 @@ function ensureDriverTutorialAssets() {
                 background: rgba(0,0,0,0.12) !important;
             }
             .custom-driver-popover .driver-popover-close-btn::after {
-                content: 'Skip';
+                content: 'Hopp over';
                 font-size: 0.8rem;
                 font-weight: 600;
                 color: rgba(0,0,0,0.45);
@@ -213,7 +213,7 @@ export async function initElementTutorial(force = false) {
                     background: rgba(0,0,0,0.12) !important;
                 }
                 .custom-driver-popover .driver-popover-close-btn::after {
-                    content: 'Skip';
+                    content: 'Hopp over';
                     font-size: 0.8rem;
                     font-weight: 600;
                     color: rgba(0,0,0,0.45);
@@ -291,7 +291,7 @@ export async function initBalancerTutorial(force = false) {
                     overflow: hidden !important;
                 }
                 .custom-driver-popover .driver-popover-close-btn:hover { background: rgba(0,0,0,0.12) !important; }
-                .custom-driver-popover .driver-popover-close-btn::after { content: 'Skip'; font-size: 0.8rem; font-weight: 600; color: rgba(0,0,0,0.45); }
+                .custom-driver-popover .driver-popover-close-btn::after { content: 'Hopp over'; font-size: 0.8rem; font-weight: 600; color: rgba(0,0,0,0.45); }
                 .custom-driver-popover .driver-popover-close-btn:hover::after { color: rgba(0,0,0,0.7); }
                 .custom-driver-popover .driver-popover-title { padding-right: 60px !important; }
                 .driver-popover-arrow.driver-popover-arrow-side-top, .driver-popover-arrow.driver-popover-arrow-side-bottom { left: calc(50% - 5px) !important; right: auto !important; }
@@ -433,6 +433,7 @@ function startTutorial(driver, tutorialKey, delayMs = 1200) {
         document.body.classList.add('tutorial-active');
         tutorialDriver = driver({
             showProgress: true,
+            progressText: "{{current}} av {{total}}",
             animate: true,
             allowClose: true,
             allowKeyboardControl: false, // We handle it custom to prevent scrolling
@@ -532,6 +533,7 @@ function startBalancerTour(driver, tutorialKey, delayMs = 800) {
         if (!observer_startBalancerTour) return;
         tutorialDriver = driver({
             showProgress: true,
+            progressText: "{{current}} av {{total}}",
             animate: true,
             allowClose: true,
             allowKeyboardControl: false,
@@ -664,6 +666,7 @@ function startPredictorTour(driver, tutorialKey, delayMs = 800) {
         if (!observer_startPredictorTour) return;
         tutorialDriver = driver({
             showProgress: true,
+            progressText: "{{current}} av {{total}}",
             animate: true,
             allowClose: true,
             allowKeyboardControl: false,
@@ -789,6 +792,7 @@ function startMolarMassTour(driver, tutorialKey, delayMs = 800) {
         if (!observer_startMolarMassTour) return;
         tutorialDriver = driver({
             showProgress: true,
+            progressText: "{{current}} av {{total}}",
             animate: true,
             allowClose: true,
             allowKeyboardControl: false,
@@ -907,6 +911,7 @@ function startSolubilityTour(driver, tutorialKey, delayMs = 800) {
         if (!observer_startSolubilityTour) return;
         tutorialDriver = driver({
             showProgress: true,
+            progressText: "{{current}} av {{total}}",
             animate: true,
             allowClose: true,
             allowKeyboardControl: false,
@@ -1035,6 +1040,7 @@ function startVirtualLabTour(driver, tutorialKey, delayMs = 800) {
         if (!observer_startVirtualLabTour) return;
         tutorialDriver = driver({
             showProgress: true,
+            progressText: "{{current}} av {{total}}",
             animate: true,
             allowClose: true,
             allowKeyboardControl: false,

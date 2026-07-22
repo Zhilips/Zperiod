@@ -61,59 +61,59 @@ const ION_SUPERSCRIPT_MAP = {
 };
 
 const COMMON_ION_DETAIL_OVERRIDES = {
-  H: { "H⁺": { note: "Usually behaves as an acidic proton in water, often represented by hydronium." }, "H⁻": { note: "A strongly basic hydride ion found mainly in ionic hydrides such as NaH." } },
-  Fe: { "Fe²⁺": { note: "Ferrous iron; common in reducing environments and easily oxidized to Fe³⁺." }, "Fe³⁺": { note: "Ferric iron; the more oxidized common state in many salts and oxides." } },
-  Ti: { "Ti³⁺": { note: "A less stable reducing state that is readily oxidized to Ti⁴⁺." }, "Ti⁴⁺": { note: "The dominant titanium oxidation state, especially in TiO₂ and TiCl₄ chemistry." } },
-  Na: { "Na⁺": { note: "A very stable +1 ion commonly found in salts and aqueous solution." } },
-  Li: { "Li⁺": { note: "The only common lithium ion in ordinary compounds and many battery materials." } },
-  K: { "K⁺": { note: "The usual potassium ion in salts and a major biological electrolyte." } },
-  Mg: { "Mg²⁺": { note: "The normal magnesium ion in salts and an essential ion in biological systems." } },
-  Ca: { "Ca²⁺": { note: "The normal calcium ion in minerals, hard water, and biological signalling." } },
-  Al: { "Al³⁺": { note: "The usual aluminum ion in many salts, though it hydrolyses strongly in water." } },
-  O: { "O²⁻": { note: "The oxide ion is the common oxygen anion in many metal oxides." } },
-  N: { "N³⁻": { note: "Nitride occurs mainly in compounds with very electropositive metals." } },
-  P: { "P³⁻": { note: "Phosphide is mainly found in metal phosphides rather than free in water." } },
-  S: { "S²⁻": { note: "Sulfide is the common sulfur anion in metal sulfides and H2S chemistry." } },
-  F: { "F⁻": { note: "Fluoride is the stable halide ion found in minerals, water treatment, and enamel chemistry." } },
-  Cl: { "Cl⁻": { note: "The most common halide anion, stable in many salts and aqueous systems." } },
-  Br: { "Br⁻": { note: "Bromide is the common bromine anion found in salts and natural bromide-rich brines." } },
-  I: { "I⁻": { note: "Iodide is the stable iodine anion and the form used by the thyroid." } },
-  Sc: { "Sc³⁺": { note: "Scandium is found almost entirely in the +3 state in its compounds." } },
-  V: { "V²⁺": { note: "Vanadium(II) is a lower, reducing state that oxidizes readily in air." }, "V³⁺": { note: "Vanadium(III) is one of the common lower oxidation states in compounds." } },
-  Cr: { "Cr²⁺": { note: "Chromium(II) is a reducing ion that is readily oxidized to Cr3+." }, "Cr³⁺": { note: "Chromium(III) is the more stable common chromium ion in many salts." } },
-  Mn: { "Mn²⁺": { note: "Mn2+ is the most common simple manganese ion in ordinary chemistry." }, "Mn³⁺": { note: "Mn3+ is less stable than Mn2+ and is often stabilized in solids or complexes." } },
-  Co: { "Co²⁺": { note: "Cobalt(II) is the more common simple cobalt ion in salts." }, "Co³⁺": { note: "Cobalt(III) is more often stabilized in coordination complexes." } },
-  Ni: { "Ni²⁺": { note: "Nickel(II) is the most common nickel ion in ordinary compounds." }, "Ni³⁺": { note: "Nickel(III) exists, but it is less common than the Ni2+ state." } },
-  Cu: { "Cu⁺": { note: "Copper(I) appears in some minerals and coordination compounds." }, "Cu²⁺": { note: "Copper(II) is the more common simple copper ion in many salts." } },
-  Zn: { "Zn²⁺": { note: "Zinc almost always appears as Zn²⁺ in simple compounds and biology." } },
-  Ga: { "Ga³⁺": { note: "Gallium usually appears in the +3 state in its compounds." } },
-  Ag: { "Ag⁺": { note: "Silver usually appears as Ag+ in salts such as silver nitrate and silver halides." } },
-  Rb: { "Rb⁺": { note: "Rubidium forms the normal +1 alkali-metal ion, much like potassium." } },
-  Sr: { "Sr²⁺": { note: "Strontium commonly occurs as the +2 ion in salts and minerals." } },
-  Y: { "Y³⁺": { note: "Yttrium is normally found in the +3 state in compounds and minerals." } },
-  Cd: { "Cd²⁺": { note: "Cadmium usually occurs as Cd2+ in its compounds." } },
-  In: { "In³⁺": { note: "Indium commonly occurs as In3+, though In+ compounds are also known." } },
-  Sn: { "Sn²⁺": { note: "Tin(II) is one of the two common tin ion states in salts and reducing compounds." }, "Sn⁴⁺": { note: "Tin(IV) is the more oxidized common state found in compounds such as SnO₂." } },
-  Pb: { "Pb²⁺": { note: "Lead(II) is the more common simple lead ion in many salts and minerals." }, "Pb⁴⁺": { note: "Lead(IV) occurs in more strongly oxidized lead compounds." } },
-  Ba: { "Ba²⁺": { note: "Barium commonly occurs as the +2 ion in salts such as sulfate and carbonate." } },
-  Hg: { "Hg₂²⁺": { note: "Mercury(I) commonly exists as the dimeric mercurous ion Hg₂²⁺." }, "Hg²⁺": { note: "Mercury(II) is the more oxidized common mercury ion in many compounds." } },
-  Au: { "Au⁺": { note: "Gold(I) is one of the common oxidation states in gold coordination chemistry." }, "Au³⁺": { note: "Gold(III) is the higher common state in many gold complexes." } },
-  Tl: { "Tl⁺": { note: "Thallium(I) is the more stable common thallium ion in many compounds." }, "Tl³⁺": { note: "Thallium(III) is the more oxidized and less stable common state." } },
-  Bi: { "Bi³⁺": { note: "Bismuth(III) is the most common oxidation state of bismuth in compounds." } },
-  At: { "At⁻": { note: "Astatide is a predicted halide-like anion, expected to resemble iodide." } },
-  U: { "U⁴⁺": { note: "Uranium(IV) is important in UO2, a major nuclear fuel material." } },
+  H: { "H⁺": { note: "Oppfører seg vanligvis som et surt proton i vann, ofte skrevet som hydronium." }, "H⁻": { note: "Et sterkt basisk hydridion som hovedsakelig finnes i ioniske hydrider som NaH." } },
+  Fe: { "Fe²⁺": { note: "Jern(II); vanlig i reduserende miljøer og oksideres lett til Fe³⁺." }, "Fe³⁺": { note: "Jern(III); den mer oksiderte vanlige tilstanden i mange salter og oksider." } },
+  Ti: { "Ti³⁺": { note: "En mindre stabil, reduserende tilstand som lett oksideres til Ti⁴⁺." }, "Ti⁴⁺": { note: "Den dominerende oksidasjonstilstanden for titan, særlig i TiO₂- og TiCl₄-kjemi." } },
+  Na: { "Na⁺": { note: "Et svært stabilt +1-ion som er vanlig i salter og vannløsning." } },
+  Li: { "Li⁺": { note: "Det eneste vanlige litiumionet i vanlige forbindelser og mange batterimaterialer." } },
+  K: { "K⁺": { note: "Det vanlige kaliumionet i salter og en viktig biologisk elektrolytt." } },
+  Mg: { "Mg²⁺": { note: "Det normale magnesiumionet i salter og et essensielt ion i biologiske systemer." } },
+  Ca: { "Ca²⁺": { note: "Det normale kalsiumionet i mineraler, hardt vann og biologisk signalering." } },
+  Al: { "Al³⁺": { note: "Det vanlige aluminiumionet i mange salter, men det hydrolyserer sterkt i vann." } },
+  O: { "O²⁻": { note: "Oksidionet er det vanlige oksygen-anionet i mange metalloksider." } },
+  N: { "N³⁻": { note: "Nitrid finnes hovedsakelig i forbindelser med svært elektropositive metaller." } },
+  P: { "P³⁻": { note: "Fosfid finnes hovedsakelig i metallfosfider, ikke fritt i vann." } },
+  S: { "S²⁻": { note: "Sulfid er det vanlige svovel-anionet i metallsulfider og H2S-kjemi." } },
+  F: { "F⁻": { note: "Fluorid er det stabile halogenidionet som finnes i mineraler, vannbehandling og tannemalje." } },
+  Cl: { "Cl⁻": { note: "Det vanligste halogenid-anionet, stabilt i mange salter og vannløsninger." } },
+  Br: { "Br⁻": { note: "Bromid er det vanlige brom-anionet i salter og naturlig bromidrik saltlake." } },
+  I: { "I⁻": { note: "Jodid er det stabile jod-anionet og formen skjoldbruskkjertelen bruker." } },
+  Sc: { "Sc³⁺": { note: "Scandium finnes nesten utelukkende i +3-tilstanden i forbindelsene sine." } },
+  V: { "V²⁺": { note: "Vanadium(II) er en lavere, reduserende tilstand som lett oksideres i luft." }, "V³⁺": { note: "Vanadium(III) er en av de vanlige lavere oksidasjonstilstandene i forbindelser." } },
+  Cr: { "Cr²⁺": { note: "Krom(II) er et reduserende ion som lett oksideres til Cr3+." }, "Cr³⁺": { note: "Krom(III) er det mer stabile vanlige kromionet i mange salter." } },
+  Mn: { "Mn²⁺": { note: "Mn2+ er det vanligste enkle manganionet i vanlig kjemi." }, "Mn³⁺": { note: "Mn3+ er mindre stabilt enn Mn2+ og stabiliseres ofte i faste stoffer eller komplekser." } },
+  Co: { "Co²⁺": { note: "Kobolt(II) er det vanligste enkle koboltionet i salter." }, "Co³⁺": { note: "Kobolt(III) stabiliseres oftere i koordinasjonskomplekser." } },
+  Ni: { "Ni²⁺": { note: "Nikkel(II) er det vanligste nikkelionet i vanlige forbindelser." }, "Ni³⁺": { note: "Nikkel(III) finnes, men er mindre vanlig enn Ni2+-tilstanden." } },
+  Cu: { "Cu⁺": { note: "Kopper(I) opptrer i noen mineraler og koordinasjonsforbindelser." }, "Cu²⁺": { note: "Kopper(II) er det vanligste enkle kopperionet i mange salter." } },
+  Zn: { "Zn²⁺": { note: "Sink opptrer nesten alltid som Zn²⁺ i enkle forbindelser og i biologien." } },
+  Ga: { "Ga³⁺": { note: "Gallium opptrer vanligvis i +3-tilstanden i forbindelsene sine." } },
+  Ag: { "Ag⁺": { note: "Sølv opptrer vanligvis som Ag+ i salter som sølvnitrat og sølvhalogenider." } },
+  Rb: { "Rb⁺": { note: "Rubidium danner det normale +1-alkalimetallionet, omtrent som kalium." } },
+  Sr: { "Sr²⁺": { note: "Strontium opptrer vanligvis som +2-ionet i salter og mineraler." } },
+  Y: { "Y³⁺": { note: "Yttrium finnes normalt i +3-tilstanden i forbindelser og mineraler." } },
+  Cd: { "Cd²⁺": { note: "Kadmium opptrer vanligvis som Cd2+ i forbindelsene sine." } },
+  In: { "In³⁺": { note: "Indium opptrer vanligvis som In3+, men In+-forbindelser er også kjent." } },
+  Sn: { "Sn²⁺": { note: "Tinn(II) er en av de to vanlige tinn-iontilstandene i salter og reduserende forbindelser." }, "Sn⁴⁺": { note: "Tinn(IV) er den mer oksiderte vanlige tilstanden, som i SnO₂." } },
+  Pb: { "Pb²⁺": { note: "Bly(II) er det vanligste enkle blyionet i mange salter og mineraler." }, "Pb⁴⁺": { note: "Bly(IV) opptrer i sterkere oksiderte blyforbindelser." } },
+  Ba: { "Ba²⁺": { note: "Barium opptrer vanligvis som +2-ionet i salter som sulfat og karbonat." } },
+  Hg: { "Hg₂²⁺": { note: "Kvikksølv(I) finnes vanligvis som det dimere ionet Hg₂²⁺." }, "Hg²⁺": { note: "Kvikksølv(II) er det mer oksiderte vanlige kvikksølvionet i mange forbindelser." } },
+  Au: { "Au⁺": { note: "Gull(I) er en av de vanlige oksidasjonstilstandene i gullets koordinasjonskjemi." }, "Au³⁺": { note: "Gull(III) er den høyere vanlige tilstanden i mange gullkomplekser." } },
+  Tl: { "Tl⁺": { note: "Tallium(I) er det mer stabile vanlige talliumionet i mange forbindelser." }, "Tl³⁺": { note: "Tallium(III) er den mer oksiderte og mindre stabile vanlige tilstanden." } },
+  Bi: { "Bi³⁺": { note: "Vismut(III) er den vanligste oksidasjonstilstanden for vismut i forbindelser." } },
+  At: { "At⁻": { note: "Astatid er et forutsagt halogenidlignende anion som antas å ligne jodid." } },
+  U: { "U⁴⁺": { note: "Uran(IV) er viktig i UO2, et sentralt kjernebrenselmateriale." } },
 };
 
 const ISOTOPE_DETAIL_OVERRIDES = {
-  H: { "H-1": "Protium is the most abundant hydrogen isotope in nature.", "H-2": "Deuterium is stable and commonly used in heavy water and tracing studies.", "H-3": "Tritium is radioactive and widely known from fusion and tracing applications." },
-  Li: { "Li-6": "Lithium-6 is important in neutron reactions and tritium production.", "Li-7": "Lithium-7 is the more abundant natural isotope of lithium." },
-  C: { "C-13": "Carbon-13 is stable and widely used in NMR and isotope tracing.", "C-14": "Carbon-14 is radioactive and well known for radiocarbon dating." },
-  Fe: { "Fe-56": "Iron-56 is the most abundant natural isotope of iron." },
-  Mn: { "Mn-55": "Manganese-55 is the only stable natural isotope of manganese." },
-  Co: { "Co-59": "Cobalt-59 is the only stable natural isotope of cobalt." },
-  I: { "I-127": "Iodine-127 is the only stable natural isotope of iodine." },
-  U: { "U-235": "Uranium-235 is the key fissile isotope used in many nuclear applications.", "U-238": "Uranium-238 is the most abundant uranium isotope and is weakly radioactive." },
-  Tc: { "Tc-99": "Technetium-99 is a long-lived radioactive isotope of a fully radioactive element." },
+  H: { "H-1": "Protium er den vanligste hydrogenisotopen i naturen.", "H-2": "Deuterium er stabil og brukes ofte i tungtvann og sporingsstudier.", "H-3": "Tritium er radioaktiv og kjent fra fusjon og sporingsbruk." },
+  Li: { "Li-6": "Litium-6 er viktig i nøytronreaksjoner og tritiumproduksjon.", "Li-7": "Litium-7 er den vanligste naturlige litiumisotopen." },
+  C: { "C-13": "Karbon-13 er stabil og mye brukt i NMR og isotopsporing.", "C-14": "Karbon-14 er radioaktiv og kjent fra karbondatering." },
+  Fe: { "Fe-56": "Jern-56 er den vanligste naturlige jernisotopen." },
+  Mn: { "Mn-55": "Mangan-55 er den eneste stabile naturlige manganisotopen." },
+  Co: { "Co-59": "Kobolt-59 er den eneste stabile naturlige koboltisotopen." },
+  I: { "I-127": "Jod-127 er den eneste stabile naturlige jodisotopen." },
+  U: { "U-235": "Uran-235 er den sentrale spaltbare isotopen i mange kjernefysiske anvendelser.", "U-238": "Uran-238 er den vanligste uranisotopen og er svakt radioaktiv." },
+  Tc: { "Tc-99": "Teknetium-99 er en langlivet radioaktiv isotop av et helradioaktivt grunnstoff." },
 };
 
 function getElementAnnotation() {
@@ -887,7 +887,7 @@ function updatePeriodicTableLocalizedText(tableContainer) {
 
     cell.setAttribute(
       "aria-label",
-      `${localizeElementName(element)} (${element.symbol}), atomic number ${element.number}`,
+      `${localizeElementName(element)} (${element.symbol}), atomnummer ${element.number}`,
     );
   });
 }
@@ -953,7 +953,7 @@ export function buildPeriodicTable(tableContainer) {
           const openElementModal = () => showModal(element);
           cell.setAttribute(
             "aria-label",
-            `${localizeElementName(element)} (${element.symbol}), atomic number ${element.number}`,
+            `${localizeElementName(element)} (${element.symbol}), atomnummer ${element.number}`,
           );
           cell.addEventListener("click", openElementModal);
           bindKeyboardActivation(cell, openElementModal);
@@ -983,7 +983,7 @@ export function buildPeriodicTable(tableContainer) {
     cell.setAttribute("tabindex", "0");
     cell.setAttribute(
       "aria-label",
-      `${localizeElementName(element)} (${element.symbol}), atomic number ${element.number}`,
+      `${localizeElementName(element)} (${element.symbol}), atomnummer ${element.number}`,
     );
     if (element.category) {
       const catClass = normalizeCategoryClass(element.category
@@ -1014,7 +1014,7 @@ export function buildPeriodicTable(tableContainer) {
     cell.setAttribute("tabindex", "0");
     cell.setAttribute(
       "aria-label",
-      `${localizeElementName(element)} (${element.symbol}), atomic number ${element.number}`,
+      `${localizeElementName(element)} (${element.symbol}), atomnummer ${element.number}`,
     );
     if (element.category) {
       const catClass = normalizeCategoryClass(element.category

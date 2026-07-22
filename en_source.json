@@ -23,7 +23,7 @@
   "2": {
     "ions": "Ingen vanlige ioner",
     "history": {
-      "discoveryYear": "1868 (spectral); 1895 (isolated)",
+      "discoveryYear": "1868 (spektroskopisk); 1895 (isolert)",
       "discoveredBy": "William Ramsay, Per Teodor Cleve",
       "namedBy": "Lockyer & Frankland"
     },
@@ -85,8 +85,8 @@
     "ions": "Ingen vanlige ioner",
     "history": {
       "discoveryYear": "1808",
-      "discoveredBy": "Gay-Lussac & Thénard (and Davy)",
-      "namedBy": "Derived from \"Borax\""
+      "discoveredBy": "Gay-Lussac & Thénard (og Davy)",
+      "namedBy": "Avledet av «boraks»"
     },
     "stse": [
       "Landbruk (essensielt plantenæringsstoff)",
@@ -105,8 +105,8 @@
   "6": {
     "ions": "Ingen vanlige ioner",
     "history": {
-      "discoveryYear": "Prehistoric",
-      "discoveredBy": "Ancient Civilizations",
+      "discoveryYear": "Forhistorisk",
+      "discoveredBy": "Oldtidssivilisasjoner",
       "namedBy": "Antoine Lavoisier"
     },
     "stse": [
@@ -171,7 +171,7 @@
     "history": {
       "discoveryYear": "1886",
       "discoveredBy": "Henri Moissan",
-      "namedBy": "Humphry Davy (suggested)"
+      "namedBy": "Humphry Davy (foreslo navnet)"
     },
     "stse": [
       "Tannhelse (fluoridering av drikkevann)",
@@ -193,7 +193,7 @@
     "history": {
       "discoveryYear": "1898",
       "discoveredBy": "William Ramsay & Morris Travers",
-      "namedBy": "Ramsay (from Greek neos)"
+      "namedBy": "Ramsay (fra gresk neos)"
     },
     "stse": [
       "Lysteknologi",
@@ -231,9 +231,9 @@
   "12": {
     "ions": "Mg²⁺ (Magnesium)",
     "history": {
-      "discoveryYear": "1755 (Identified); 1808 (Isolated)",
-      "discoveredBy": "Joseph Black (Id.); Humphry Davy (Iso.)",
-      "namedBy": "Derived from Magnesia district"
+      "discoveryYear": "1755 (påvist); 1808 (isolert)",
+      "discoveredBy": "Joseph Black (påvist); Humphry Davy (isolert)",
+      "namedBy": "Avledet av distriktet Magnesia"
     },
     "stse": [
       "Biologisk fotosyntese (klorofyllsenter)",
@@ -293,7 +293,7 @@
     "history": {
       "discoveryYear": "1669",
       "discoveredBy": "Hennig Brand",
-      "namedBy": "Derived from Greek Light-bearing"
+      "namedBy": "Fra gresk for «lysbærer»"
     },
     "stse": [
       "Landbruk (essensielt gjødselstoff)",
@@ -312,9 +312,9 @@
   "16": {
     "ions": "S²⁻ (Sulfid)",
     "history": {
-      "discoveryYear": "Prehistoric",
-      "discoveredBy": "Ancient Civilizations",
-      "namedBy": "Antoine Lavoisier (established as element)"
+      "discoveryYear": "Forhistorisk",
+      "discoveredBy": "Oldtidssivilisasjoner",
+      "namedBy": "Antoine Lavoisier (fastslo at det var et grunnstoff)"
     },
     "stse": [
       "Industriell kjemi (svovelsyreproduksjon)",
@@ -334,7 +334,7 @@
     "history": {
       "discoveryYear": "1774",
       "discoveredBy": "Carl Wilhelm Scheele",
-      "namedBy": "Humphry Davy (from Greek chloros)"
+      "namedBy": "Humphry Davy (fra gresk chloros)"
     },
     "stse": [
       "Folkehelse (klorering av drikkevann/desinfeksjon)",
@@ -355,7 +355,7 @@
     "history": {
       "discoveryYear": "1894",
       "discoveredBy": "Lord Rayleigh & William Ramsay",
-      "namedBy": "From Greek argos (lazy/inactive)"
+      "namedBy": "Fra gresk argos (lat/uvirksom)"
     },
     "stse": [
       "Bevaring (museumsgjenstander lagret i Ar)",
@@ -375,7 +375,7 @@
     "history": {
       "discoveryYear": "1807",
       "discoveredBy": "Humphry Davy",
-      "namedBy": "Humphry Davy (from 'Potash')"
+      "namedBy": "Humphry Davy (fra «pottaske»)"
     },
     "stse": [
       "Landbruk (NPK-gjødsel)",
@@ -396,7 +396,7 @@
     "history": {
       "discoveryYear": "1808",
       "discoveredBy": "Humphry Davy",
-      "namedBy": "From Latin calx (lime)"
+      "namedBy": "Fra latin calx (kalk)"
     },
     "stse": [
       "Bygg og anlegg (betong/sementkjemi)",
@@ -416,7 +416,7 @@
     "history": {
       "discoveryYear": "1879",
       "discoveredBy": "Lars Fredrik Nilson",
-      "namedBy": "From Latin Scandia (Scandinavia)"
+      "namedBy": "Fra latin Scandia (Skandinavia)"
     },
     "stse": [
       "Bekreftelse av Mendelejevs spådom (han forutsa det som «eka-bor»)"
@@ -434,7 +434,7 @@
     "history": {
       "discoveryYear": "1791",
       "discoveredBy": "William Gregor",
-      "namedBy": "Martin Heinrich Klaproth (Titans of mythology)"
+      "namedBy": "Martin Heinrich Klaproth (etter titanene i mytologien)"
     },
     "stse": [
       "Medisinsk teknikk (biokompatible implantater)",
@@ -454,7 +454,7 @@
     "history": {
       "discoveryYear": "1801",
       "discoveredBy": "Andrés Manuel del Río",
-      "namedBy": "Nils Gabriel Sefström (Vanadis, Norse goddess)"
+      "namedBy": "Nils Gabriel Sefström (Vanadis, norrøn gudinne)"
     },
     "stse": [
       "Materialvitenskap (hurtigstålverktøy)"
@@ -472,7 +472,7 @@
     "history": {
       "discoveryYear": "1797",
       "discoveredBy": "Louis-Nicolas Vauquelin",
-      "namedBy": "From Greek chroma (color)"
+      "namedBy": "Fra gresk chroma (farge)"
     },
     "stse": [
       "Korrosjonsbeskyttelse (passivisering av rustfritt stål)",
@@ -493,7 +493,7 @@
     "history": {
       "discoveryYear": "1774",
       "discoveredBy": "Johan Gottlieb Gahn",
-      "namedBy": "Derived from Magnesia"
+      "namedBy": "Avledet av Magnesia"
     },
     "stse": [
       "Metallurgi (viktig for stålstyrke)",
@@ -511,9 +511,9 @@
   "26": {
     "ions": "Fe²⁺ (Jern(II)), Fe³⁺ (Jern(III))",
     "history": {
-      "discoveryYear": "Prehistoric (~4000 BCE)",
-      "discoveredBy": "Ancient Civilizations (Iron Age)",
-      "namedBy": "From Anglo-Saxon iren (Symbol Fe from Latin ferrum)"
+      "discoveryYear": "Forhistorisk (~4000 f.Kr.)",
+      "discoveredBy": "Oldtidssivilisasjoner (jernalderen)",
+      "namedBy": "Fra gammelengelsk iren (symbolet Fe fra latin ferrum)"
     },
     "stse": [
       "Sivilisasjonsutvikling (stålinfrastruktur)",
@@ -534,7 +534,7 @@
     "history": {
       "discoveryYear": "1735",
       "discoveredBy": "Georg Brandt",
-      "namedBy": "From German Kobold (goblin/spirit)"
+      "namedBy": "Fra tysk Kobold (nisse/ånd)"
     },
     "stse": [
       "Fornybar energi (elbilbatterier)",
@@ -556,7 +556,7 @@
     "history": {
       "discoveryYear": "1751",
       "discoveredBy": "Axel Fredrik Cronstedt",
-      "namedBy": "From Kupfernickel (Devil's copper)"
+      "namedBy": "Fra Kupfernickel («djevelens kopper»)"
     },
     "stse": [
       "Valuta (mynter)",
@@ -576,9 +576,9 @@
   "29": {
     "ions": "Cu⁺ (Kopper(I)), Cu²⁺ (Kopper(II))",
     "history": {
-      "discoveryYear": "Prehistoric (~9000 BCE)",
-      "discoveredBy": "Middle Eastern Civilizations",
-      "namedBy": "From Latin Cyprium (Metal of Cyprus)"
+      "discoveryYear": "Forhistorisk (~9000 f.Kr.)",
+      "discoveredBy": "Sivilisasjoner i Midtøsten",
+      "namedBy": "Fra latin Cyprium («metallet fra Kypros»)"
     },
     "stse": [
       "Elektrifisering (globalt strømnett)",
@@ -597,9 +597,9 @@
   "30": {
     "ions": "Zn²⁺ (Sink)",
     "history": {
-      "discoveryYear": "~1000 CE (India); 1746 (Europe isolation)",
-      "discoveredBy": "Indian metallurgists; Andreas Sigismund Marggraf",
-      "namedBy": "Paracelsus (from German Zinke)"
+      "discoveryYear": "~1000 e.Kr. (India); 1746 (isolert i Europa)",
+      "discoveredBy": "Indiske metallurger; Andreas Sigismund Marggraf",
+      "namedBy": "Paracelsus (fra tysk Zinke)"
     },
     "stse": [
       "Korrosjonsbeskyttelse (offeranode)",
@@ -619,7 +619,7 @@
     "history": {
       "discoveryYear": "1875",
       "discoveredBy": "Paul-Émile Lecoq de Boisbaudran",
-      "namedBy": "Lecoq de Boisbaudran (Gallia/France)"
+      "namedBy": "Lecoq de Boisbaudran (Gallia/Frankrike)"
     },
     "stse": [
       "Halvlederfysikk (LED-er/lasere)",
@@ -639,7 +639,7 @@
     "history": {
       "discoveryYear": "1886",
       "discoveredBy": "Clemens Winkler",
-      "namedBy": "Winkler (Germania/Germany)"
+      "namedBy": "Winkler (Germania/Tyskland)"
     },
     "stse": [
       "Elektronikkhistorie (de første transistorene var Ge)",
@@ -657,9 +657,9 @@
   "33": {
     "ions": "Ingen vanlige ioner",
     "history": {
-      "discoveryYear": "~1250 (Isolated)",
-      "discoveredBy": "Albertus Magnus (attributed)",
-      "namedBy": "From Persian zarnikh (yellow orpiment)"
+      "discoveryYear": "~1250 (isolert)",
+      "discoveredBy": "Albertus Magnus (tilskrevet)",
+      "namedBy": "Fra persisk zarnikh (gul auripigment)"
     },
     "stse": [
       "Toksikologi (historisk gift)",
@@ -680,7 +680,7 @@
     "history": {
       "discoveryYear": "1817",
       "discoveredBy": "Jöns Jakob Berzelius",
-      "namedBy": "From Greek selene (Moon)"
+      "namedBy": "Fra gresk selene (månen)"
     },
     "stse": [
       "Kopimaskinprosessen (fotoledningsevne)",
@@ -701,7 +701,7 @@
     "history": {
       "discoveryYear": "1826",
       "discoveredBy": "Antoine Jérôme Balard",
-      "namedBy": "From Greek bromos (stench)"
+      "namedBy": "Fra gresk bromos (stank)"
     },
     "stse": [
       "Flammehemmere",
@@ -722,7 +722,7 @@
     "history": {
       "discoveryYear": "1898",
       "discoveredBy": "William Ramsay & Morris Travers",
-      "namedBy": "From Greek kryptos (hidden)"
+      "namedBy": "Fra gresk kryptos (skjult)"
     },
     "stse": [
       "Målestandarder (meteren ble definert av Kr-86-lys 1960–1983)"
@@ -742,7 +742,7 @@
     "history": {
       "discoveryYear": "1861",
       "discoveredBy": "Robert Bunsen & Gustav Kirchhoff",
-      "namedBy": "From Latin rubidius (deep red, from spectrum)"
+      "namedBy": "Fra latin rubidius (dyprød, etter spekteret)"
     },
     "stse": [
       "Geokronologi (datering av bergarter/mineraler)",
@@ -760,9 +760,9 @@
   "38": {
     "ions": "Sr²⁺ (Strontium)",
     "history": {
-      "discoveryYear": "1790 (identified); 1808 (isolated)",
-      "discoveredBy": "Adair Crawford (Id.); Humphry Davy (Iso.)",
-      "namedBy": "From Strontian, Scotland"
+      "discoveryYear": "1790 (påvist); 1808 (isolert)",
+      "discoveredBy": "Adair Crawford (påvist); Humphry Davy (isolert)",
+      "namedBy": "Fra Strontian i Skottland"
     },
     "stse": [
       "Sporing av radioaktivt nedfall (Sr-90 etterligner kalsium i bein)",
@@ -782,7 +782,7 @@
     "history": {
       "discoveryYear": "1794",
       "discoveredBy": "Johan Gadolin",
-      "namedBy": "From Ytterby, Sweden"
+      "namedBy": "Fra Ytterby i Sverige"
     },
     "stse": [
       "Superledere (YBCO)",
@@ -803,7 +803,7 @@
     "history": {
       "discoveryYear": "1789",
       "discoveredBy": "Martin Heinrich Klaproth",
-      "namedBy": "From Persian zargun (gold-colored)"
+      "namedBy": "Fra persisk zargun (gullfarget)"
     },
     "stse": [
       "Kjernekraft (brenselstavbelegg pga. lav nøytronabsorpsjon)",
@@ -824,7 +824,7 @@
     "history": {
       "discoveryYear": "1801",
       "discoveredBy": "Charles Hatchett",
-      "namedBy": "Niobe (daughter of Tantalus)"
+      "namedBy": "Niobe (datter av Tantalos)"
     },
     "stse": [
       "MRI-teknologi (superledende magneter)",
@@ -844,7 +844,7 @@
     "history": {
       "discoveryYear": "1778",
       "discoveredBy": "Carl Wilhelm Scheele",
-      "namedBy": "From Greek molybdos (lead-like)"
+      "namedBy": "Fra gresk molybdos (blylignende)"
     },
     "stse": [
       "Enzymfunksjon (viktig for nitrogenfiksering i planter)"
@@ -864,7 +864,7 @@
     "history": {
       "discoveryYear": "1937",
       "discoveredBy": "Carlo Perrier & Emilio Segrè",
-      "namedBy": "From Greek technetos (artificial)"
+      "namedBy": "Fra gresk technetos (kunstig)"
     },
     "stse": [
       "Nukleærmedisin (Tc-99m er verdens mest brukte medisinske radiomarkør)"
@@ -882,7 +882,7 @@
     "history": {
       "discoveryYear": "1844",
       "discoveredBy": "Karl Ernst Claus",
-      "namedBy": "From Ruthenia (Latin for Russia)"
+      "namedBy": "Fra Ruthenia (latin for Russland)"
     },
     "stse": [
       "Grønn kjemi (katalysatorer)",
@@ -902,7 +902,7 @@
     "history": {
       "discoveryYear": "1803",
       "discoveredBy": "William Hyde Wollaston",
-      "namedBy": "From Greek rhodon (rose, due to salt color)"
+      "namedBy": "Fra gresk rhodon (rose, på grunn av saltenes farge)"
     },
     "stse": [
       "Bilindustrien (katalysatorer for NOx-reduksjon)"
@@ -921,7 +921,7 @@
     "history": {
       "discoveryYear": "1803",
       "discoveredBy": "William Hyde Wollaston",
-      "namedBy": "From asteroid Pallas"
+      "namedBy": "Etter asteroiden Pallas"
     },
     "stse": [
       "Hydrogenøkonomi (kan absorbere 900x sitt eget volum H₂)",
@@ -941,9 +941,9 @@
   "47": {
     "ions": "Ag⁺ (Sølv)",
     "history": {
-      "discoveryYear": "Prehistoric (~3000 BCE)",
-      "discoveredBy": "Ancient Civilizations",
-      "namedBy": "Anglo-Saxon seolfor (Symbol Ag from Latin argentum)"
+      "discoveryYear": "Forhistorisk (~3000 f.Kr.)",
+      "discoveredBy": "Oldtidssivilisasjoner",
+      "namedBy": "Gammelengelsk seolfor (symbolet Ag fra latin argentum)"
     },
     "stse": [
       "Medisin (antibakterielle egenskaper)",
@@ -965,7 +965,7 @@
     "history": {
       "discoveryYear": "1817",
       "discoveredBy": "Friedrich Stromeyer",
-      "namedBy": "From Latin cadmia (calamine)"
+      "namedBy": "Fra latin cadmia (galmei)"
     },
     "stse": [
       "Miljøforurensning (avhending av Ni-Cd-batterier)",
@@ -987,7 +987,7 @@
     "history": {
       "discoveryYear": "1863",
       "discoveredBy": "Ferdinand Reich & H.T. Richter",
-      "namedBy": "From Indigo spectrum line"
+      "namedBy": "Etter den indigoblå spektrallinjen"
     },
     "stse": [
       "Berøringsskjermteknologi (indiumtinnoksid-filmer)"
@@ -1005,9 +1005,9 @@
   "50": {
     "ions": "Sn²⁺ (Tinn(II)), Sn⁴⁺ (Tinn(IV))",
     "history": {
-      "discoveryYear": "Prehistoric (~3000 BCE)",
-      "discoveredBy": "Ancient Civilizations (Bronze Age)",
-      "namedBy": "Anglo-Saxon tin (Symbol Sn from Latin stannum)"
+      "discoveryYear": "Forhistorisk (~3000 f.Kr.)",
+      "discoveredBy": "Oldtidssivilisasjoner (bronsealderen)",
+      "namedBy": "Gammelengelsk tin (symbolet Sn fra latin stannum)"
     },
     "stse": [
       "Mattrygghet (hermetikkbokser)",
@@ -1027,8 +1027,8 @@
     "ions": "Sb³⁻ (Antimonid), Sb³⁺ (Antimon(III))",
     "history": {
       "discoveryYear": "~3000 BCE",
-      "discoveredBy": "Ancient Civilizations",
-      "namedBy": "Symbol Sb from Latin stibium (eyeliner)"
+      "discoveredBy": "Oldtidssivilisasjoner",
+      "namedBy": "Symbolet Sb fra latin stibium (sminke)"
     },
     "stse": [
       "Brannsikkerhet (flammehemmere)",
@@ -1049,7 +1049,7 @@
     "history": {
       "discoveryYear": "1782",
       "discoveredBy": "Franz-Joseph Müller von Reichenstein",
-      "namedBy": "From Latin tellus (Earth)"
+      "namedBy": "Fra latin tellus (jorden)"
     },
     "stse": [
       "Fornybar energi (CdTe-solceller)",
@@ -1070,7 +1070,7 @@
     "history": {
       "discoveryYear": "1811",
       "discoveredBy": "Bernard Courtois",
-      "namedBy": "From Greek iodes (violet)"
+      "namedBy": "Fra gresk iodes (fiolett)"
     },
     "stse": [
       "Folkehelse (jodsalt forebygger struma)",
@@ -1091,7 +1091,7 @@
     "history": {
       "discoveryYear": "1898",
       "discoveredBy": "William Ramsay & Morris Travers",
-      "namedBy": "From Greek xenos (stranger)"
+      "namedBy": "Fra gresk xenos (fremmed)"
     },
     "stse": [
       "Romfart (iondrivverk)",
@@ -1112,7 +1112,7 @@
     "history": {
       "discoveryYear": "1860",
       "discoveredBy": "Robert Bunsen & Gustav Kirchhoff",
-      "namedBy": "From Latin caesius (sky blue spectrum line)"
+      "namedBy": "Fra latin caesius (himmelblå spektrallinje)"
     },
     "stse": [
       "Global tidsangivelse (definisjonen av sekundet basert på Cs-133)"
@@ -1131,7 +1131,7 @@
     "history": {
       "discoveryYear": "1808",
       "discoveredBy": "Humphry Davy",
-      "namedBy": "From Greek barys (heavy)"
+      "namedBy": "Fra gresk barys (tung)"
     },
     "stse": [
       "Medisinsk bildebehandling (bariumsvelg-røntgen)",
@@ -1152,7 +1152,7 @@
     "history": {
       "discoveryYear": "1839",
       "discoveredBy": "Carl Gustaf Mosander",
-      "namedBy": "From Greek lanthanein (to lie hidden)"
+      "namedBy": "Fra gresk lanthanein («å ligge skjult»)"
     },
     "stse": [
       "Hybridbiler (NiMH-batterier)"
@@ -1172,7 +1172,7 @@
     "history": {
       "discoveryYear": "1803",
       "discoveredBy": "Martin Heinrich Klaproth, Jöns Jakob Berzelius",
-      "namedBy": "From asteroid Ceres"
+      "namedBy": "Etter asteroiden Ceres"
     },
     "stse": [
       "Utslippskontroll (dieseltilsetninger)",
@@ -1193,7 +1193,7 @@
     "history": {
       "discoveryYear": "1885",
       "discoveredBy": "Carl Auer von Welsbach",
-      "namedBy": "From Greek prasios didymos (green twin)"
+      "namedBy": "Fra gresk prasios didymos (grønn tvilling)"
     },
     "stse": [
       "Fornybar energi (magneter i vindturbiner)"
@@ -1213,7 +1213,7 @@
     "history": {
       "discoveryYear": "1885",
       "discoveredBy": "Carl Auer von Welsbach",
-      "namedBy": "From Greek neos didymos (new twin)"
+      "namedBy": "Fra gresk neos didymos (ny tvilling)"
     },
     "stse": [
       "Grønn teknologi (viktig for elbilmotorer og vindturbiner)"
@@ -1233,7 +1233,7 @@
     "history": {
       "discoveryYear": "1945",
       "discoveredBy": "Marinsky, Glendenin, Coryell",
-      "namedBy": "From Prometheus (Greek titan who stole fire)"
+      "namedBy": "Etter Prometevs (den greske titanen som stjal ilden)"
     },
     "stse": [
       "Kjernebatterier (betavoltaikk)"
@@ -1251,7 +1251,7 @@
     "history": {
       "discoveryYear": "1879",
       "discoveredBy": "Lecoq de Boisbaudran",
-      "namedBy": "From Mineral Samarskite"
+      "namedBy": "Fra mineralet samarskitt"
     },
     "stse": [
       "Magnetteknologi (SmCo-magneter)"
@@ -1269,7 +1269,7 @@
     "history": {
       "discoveryYear": "1901",
       "discoveredBy": "Eugène-Anatole Demarçay",
-      "namedBy": "From Europe"
+      "namedBy": "Etter Europa"
     },
     "stse": [
       "Forfalskningsmotvirkning (lysende fargestoffer i eurosedler)"
@@ -1288,7 +1288,7 @@
     "history": {
       "discoveryYear": "1880",
       "discoveredBy": "Jean Charles Galissard de Marignac",
-      "namedBy": "From Mineral Gadolinite (after Johan Gadolin)"
+      "namedBy": "Fra mineralet gadolinitt (etter Johan Gadolin)"
     },
     "stse": [
       "Medisinsk bildebehandling (MRI-kontrastmidler)"
@@ -1308,7 +1308,7 @@
     "history": {
       "discoveryYear": "1843",
       "discoveredBy": "Carl Gustaf Mosander",
-      "namedBy": "From Ytterby, Sweden"
+      "namedBy": "Fra Ytterby i Sverige"
     },
     "stse": [
       "Grønn energi (lavenergi lysfosfor)"
@@ -1326,7 +1326,7 @@
     "history": {
       "discoveryYear": "1886",
       "discoveredBy": "Lecoq de Boisbaudran",
-      "namedBy": "From Greek dysprositos (hard to get)"
+      "namedBy": "Fra gresk dysprositos («vanskelig å få tak i»)"
     },
     "stse": [
       "Elbiler (magnettilsetninger)"
@@ -1345,7 +1345,7 @@
     "history": {
       "discoveryYear": "1878",
       "discoveredBy": "Jacques-Louis Soret",
-      "namedBy": "From Holmia (Latin for Stockholm)"
+      "namedBy": "Fra Holmia (latin for Stockholm)"
     },
     "stse": [
       "Medisinsk kirurgi (Ho:YAG-lasere)"
@@ -1363,7 +1363,7 @@
     "history": {
       "discoveryYear": "1843",
       "discoveredBy": "Carl Gustaf Mosander",
-      "namedBy": "From Ytterby, Sweden"
+      "namedBy": "Fra Ytterby i Sverige"
     },
     "stse": [
       "Telekommunikasjon (fiberoptiske signalforsterkere)"
@@ -1378,11 +1378,11 @@
     ]
   },
   "69": {
-    "ions": "Tm³⁺ (Thulium(III))",
+    "ions": "Tm³⁺ (Tulium(III))",
     "history": {
       "discoveryYear": "1879",
       "discoveredBy": "Per Teodor Cleve",
-      "namedBy": "From Thule (mythical North)"
+      "namedBy": "Etter Thule (det mytiske Norden)"
     },
     "stse": [
       "Bærbare røntgenapparater (Tm-170-kilde)"
@@ -1401,7 +1401,7 @@
     "history": {
       "discoveryYear": "1878",
       "discoveredBy": "Jean Charles Galissard de Marignac",
-      "namedBy": "From Ytterby, Sweden"
+      "namedBy": "Fra Ytterby i Sverige"
     },
     "stse": [
       "Atomklokker (verdens mest stabile klokker)"
@@ -1420,7 +1420,7 @@
     "history": {
       "discoveryYear": "1907",
       "discoveredBy": "Georges Urbain",
-      "namedBy": "From Lutetia (Paris)"
+      "namedBy": "Fra Lutetia (Paris)"
     },
     "stse": [
       "Kreftbehandling (Lu-177-radioterapi)",
@@ -1440,7 +1440,7 @@
     "history": {
       "discoveryYear": "1923",
       "discoveredBy": "Dirk Coster & George de Hevesy",
-      "namedBy": "From Hafnia (Copenhagen)"
+      "namedBy": "Fra Hafnia (København)"
     },
     "stse": [
       "Kjernereaktorer (kontrollstaver)",
@@ -1460,7 +1460,7 @@
     "history": {
       "discoveryYear": "1802",
       "discoveredBy": "Anders Gustaf Ekeberg",
-      "namedBy": "From Tantalus (Greek mythology)"
+      "namedBy": "Etter Tantalos (gresk mytologi)"
     },
     "stse": [
       "Elektronikkforsyningskjede (\"konfliktmineral\")"
@@ -1479,7 +1479,7 @@
     "history": {
       "discoveryYear": "1783",
       "discoveredBy": "Juan José & Fausto Elhuyar",
-      "namedBy": "Swedish tung sten (heavy stone); Symbol W from Wolfram"
+      "namedBy": "Svensk tung sten («tung stein»); symbolet W fra Wolfram"
     },
     "stse": [
       "Belysning (glødelampefilamenter)",
@@ -1500,7 +1500,7 @@
     "history": {
       "discoveryYear": "1925",
       "discoveredBy": "Walter Noddack, Ida Tacke, Otto Berg",
-      "namedBy": "From Rhenus (Rhine River)"
+      "namedBy": "Fra Rhenus (elven Rhinen)"
     },
     "stse": [
       "Romfart (superlegeringer til jetmotorer)"
@@ -1519,7 +1519,7 @@
     "history": {
       "discoveryYear": "1803",
       "discoveredBy": "Smithson Tennant",
-      "namedBy": "From Greek osme (smell)"
+      "namedBy": "Fra gresk osme (lukt)"
     },
     "stse": [
       "Tetthetsgrenser (det tettest forekommende naturlige stoffet)"
@@ -1538,7 +1538,7 @@
     "history": {
       "discoveryYear": "1803",
       "discoveredBy": "Smithson Tennant",
-      "namedBy": "From Greek iris (rainbow, due to salt colors)"
+      "namedBy": "Fra gresk iris (regnbue, på grunn av saltenes farger)"
     },
     "stse": [
       "Geologi (K-Pg-grenselagets bevis for dinosaurutryddelse)"
@@ -1558,7 +1558,7 @@
     "history": {
       "discoveryYear": "1735",
       "discoveredBy": "Antonio de Ulloa",
-      "namedBy": "From Spanish platina (little silver)"
+      "namedBy": "Fra spansk platina («lite sølv»)"
     },
     "stse": [
       "Grønn teknologi (hydrogenbrenselceller)",
@@ -1578,9 +1578,9 @@
   "79": {
     "ions": "Au⁺ (Gull(I)), Au³⁺ (Gull(III))",
     "history": {
-      "discoveryYear": "Prehistoric (~6000 BCE)",
-      "discoveredBy": "Ancient Civilizations",
-      "namedBy": "Anglo-Saxon gold (Symbol Au from Latin aurum)"
+      "discoveryYear": "Forhistorisk (~6000 f.Kr.)",
+      "discoveredBy": "Oldtidssivilisasjoner",
+      "namedBy": "Gammelengelsk gold (symbolet Au fra latin aurum)"
     },
     "stse": [
       "Økonomi (gullstandarden)",
@@ -1599,8 +1599,8 @@
     "ions": "Hg₂²⁺ (Kvikksølv(I)), Hg²⁺ (Kvikksølv(II))",
     "history": {
       "discoveryYear": "~1500 BCE",
-      "discoveredBy": "Ancient Egyptians/Chinese",
-      "namedBy": "From Planet Mercury (Symbol Hg from hydrargyrum)"
+      "discoveredBy": "Oldtidens egyptere/kinesere",
+      "namedBy": "Etter planeten Merkur (symbolet Hg fra hydrargyrum)"
     },
     "stse": [
       "Miljøtoksikologi (Minamata-sykdommen)",
@@ -1616,11 +1616,11 @@
     ]
   },
   "81": {
-    "ions": "Tl⁺ (Thallium(I)), Tl³⁺ (Thallium(III))",
+    "ions": "Tl⁺ (Tallium(I)), Tl³⁺ (Tallium(III))",
     "history": {
       "discoveryYear": "1861",
       "discoveredBy": "William Crookes",
-      "namedBy": "From Greek thallos (green twig)"
+      "namedBy": "Fra gresk thallos (grønn kvist)"
     },
     "stse": [
       "Rettsmedisin (\"giften blant gifter\")"
@@ -1639,8 +1639,8 @@
     "ions": "Pb²⁺ (Bly(II)), Pb⁴⁺ (Bly(IV))",
     "history": {
       "discoveryYear": "~7000 BCE",
-      "discoveredBy": "Ancient Civilizations",
-      "namedBy": "Anglo-Saxon lead (Symbol Pb from Latin plumbum)"
+      "discoveredBy": "Oldtidssivilisasjoner",
+      "namedBy": "Gammelengelsk lead (symbolet Pb fra latin plumbum)"
     },
     "stse": [
       "Folkehelse (Flint-vannkrisen)",
@@ -1660,8 +1660,8 @@
     "ions": "Bi³⁺ (Vismut(III))",
     "history": {
       "discoveryYear": "~1000 CE",
-      "discoveredBy": "Alchemists (confused with Pb/Sn)",
-      "namedBy": "German Wismut (mass)"
+      "discoveredBy": "Alkymister (forvekslet med Pb/Sn)",
+      "namedBy": "Tysk Wismut (masse)"
     },
     "stse": [
       "Grønn kjemi (ugiftig blyerstatning)"
@@ -1680,7 +1680,7 @@
     "history": {
       "discoveryYear": "1898",
       "discoveredBy": "Marie & Pierre Curie",
-      "namedBy": "From Poland (Marie's homeland)"
+      "namedBy": "Etter Polen (Maries hjemland)"
     },
     "stse": [
       "Kjernefysisk attentat (Litvinenko-forgiftningen)",
@@ -1700,7 +1700,7 @@
     "history": {
       "discoveryYear": "1940",
       "discoveredBy": "Dale R. Corson, Kenneth Ross MacKenzie, Emilio Segrè",
-      "namedBy": "From Greek astatos (unstable)"
+      "namedBy": "Fra gresk astatos (ustabil)"
     },
     "stse": [
       "Målrettet alfaterapi (forskning på kreftbehandling)"
@@ -1717,7 +1717,7 @@
     "history": {
       "discoveryYear": "1900",
       "discoveredBy": "Friedrich Ernst Dorn",
-      "namedBy": "Derived from Radium"
+      "namedBy": "Avledet av radium"
     },
     "stse": [
       "Inneluftkvalitet (lungekreftrisiko i kjellere)"
@@ -1736,7 +1736,7 @@
     "history": {
       "discoveryYear": "1939",
       "discoveredBy": "Marguerite Perey",
-      "namedBy": "From France"
+      "namedBy": "Etter Frankrike"
     },
     "stse": [
       "Grunnleggende fysikk (paritetsbruddstudier)"
@@ -1753,7 +1753,7 @@
     "history": {
       "discoveryYear": "1898",
       "discoveredBy": "Marie & Pierre Curie",
-      "namedBy": "Latin radius (ray)"
+      "namedBy": "Latin radius (stråle)"
     },
     "stse": [
       "Arbeiderrettigheter (\"Radium-jentene\"-forgiftningssaker)",
@@ -1772,7 +1772,7 @@
     "history": {
       "discoveryYear": "1899",
       "discoveredBy": "André-Louis Debierne",
-      "namedBy": "Greek aktis (ray)"
+      "namedBy": "Gresk aktis (stråle)"
     },
     "stse": [
       "Målrettet alfaterapi (TAT) for kreft"
@@ -1790,7 +1790,7 @@
     "history": {
       "discoveryYear": "1829",
       "discoveredBy": "Jöns Jakob Berzelius",
-      "namedBy": "Thor (Norse god of thunder)"
+      "namedBy": "Tor (norrøn tordengud)"
     },
     "stse": [
       "Fremtidens energi (thorium-saltsmeltereaktor)"
@@ -1810,7 +1810,7 @@
     "history": {
       "discoveryYear": "1913",
       "discoveredBy": "Fajans & Göhring",
-      "namedBy": "Greek protos (first) + actinium"
+      "namedBy": "Gresk protos (først) + actinium"
     },
     "stse": [
       "Radiometrisk datering (protaktinium-thorium-datering)"
@@ -1827,7 +1827,7 @@
     "history": {
       "discoveryYear": "1789",
       "discoveredBy": "Martin Heinrich Klaproth",
-      "namedBy": "Planet Uranus"
+      "namedBy": "Etter planeten Uranus"
     },
     "stse": [
       "Atomalderen (fisjonskraft, atomvåpen)",
@@ -1847,7 +1847,7 @@
     "history": {
       "discoveryYear": "1940",
       "discoveredBy": "McMillan & Abelson",
-      "namedBy": "Planet Neptune"
+      "namedBy": "Etter planeten Neptun"
     },
     "stse": [
       "Første transuranske grunnstoff"
@@ -1864,7 +1864,7 @@
     "history": {
       "discoveryYear": "1940",
       "discoveredBy": "Seaborg, McMillan, Kennedy, Wahl",
-      "namedBy": "Planet Pluto"
+      "namedBy": "Etter Pluto"
     },
     "stse": [
       "Global sikkerhet (ikke-spredning av kjernevåpen)",
@@ -1884,7 +1884,7 @@
     "history": {
       "discoveryYear": "1944",
       "discoveredBy": "Glenn T. Seaborg et al.",
-      "namedBy": "The Americas"
+      "namedBy": "Amerika"
     },
     "stse": [
       "Sikkerhet i hjemmet (ionisasjonsrøykvarslere)"
@@ -1936,7 +1936,7 @@
     "history": {
       "discoveryYear": "1950",
       "discoveredBy": "Thompson, Street, Ghiorso, Seaborg",
-      "namedBy": "State of California"
+      "namedBy": "Delstaten California"
     },
     "stse": [
       "Industriell sensing (nøytronfuktighetsmålere)"
@@ -1988,7 +1988,7 @@
     "history": {
       "discoveryYear": "1955",
       "discoveredBy": "Ghiorso, Harvey, Choppin, Thompson, Seaborg",
-      "namedBy": "Dmitri Mendeleev"
+      "namedBy": "Dmitrij Mendelejev"
     },
     "stse": [
       "«Atom-for-atom»-syntese (første grunnstoff laget på denne måten)"
@@ -2004,7 +2004,7 @@
     "ions": "Ingen vanlige ioner",
     "history": {
       "discoveryYear": "1966",
-      "discoveredBy": "JINR (Russia)",
+      "discoveredBy": "JINR (Russland)",
       "namedBy": "Alfred Nobel"
     },
     "stse": [
@@ -2038,7 +2038,7 @@
     "ions": "Ingen vanlige ioner",
     "history": {
       "discoveryYear": "1964",
-      "discoveredBy": "Dubna (USSR) / Berkeley (USA)",
+      "discoveredBy": "Dubna (Sovjetunionen) / Berkeley (USA)",
       "namedBy": "Ernest Rutherford"
     },
     "stse": [
@@ -2055,8 +2055,8 @@
     "ions": "Ingen vanlige ioner",
     "history": {
       "discoveryYear": "1968",
-      "discoveredBy": "Dubna (USSR) / Berkeley (USA)",
-      "namedBy": "Dubna, Russia"
+      "discoveredBy": "Dubna (Sovjetunionen) / Berkeley (USA)",
+      "namedBy": "Dubna, Russland"
     },
     "stse": [
       "Internasjonalt samarbeid (IUPACs navnevedtak)"
@@ -2072,7 +2072,7 @@
     "ions": "Ingen vanlige ioner",
     "history": {
       "discoveryYear": "1974",
-      "discoveredBy": "Lawrence Berkeley Lab",
+      "discoveredBy": "Lawrence Berkeley-laboratoriet",
       "namedBy": "Glenn T. Seaborg"
     },
     "stse": [
@@ -2089,7 +2089,7 @@
     "ions": "Ingen vanlige ioner",
     "history": {
       "discoveryYear": "1981",
-      "discoveredBy": "GSI Helmholtz Centre (Germany)",
+      "discoveredBy": "GSI Helmholtz-senteret (Tyskland)",
       "namedBy": "Niels Bohr"
     },
     "stse": [
@@ -2106,8 +2106,8 @@
     "ions": "Ingen vanlige ioner",
     "history": {
       "discoveryYear": "1984",
-      "discoveredBy": "GSI Helmholtz Centre (Germany)",
-      "namedBy": "State of Hesse (Hassia)"
+      "discoveredBy": "GSI Helmholtz-senteret (Tyskland)",
+      "namedBy": "Delstaten Hessen (Hassia)"
     },
     "stse": [
       "Supertung kjemi (bevist å danne flyktig tetroksid HsO₄)"
@@ -2123,7 +2123,7 @@
     "ions": "Ingen vanlige ioner",
     "history": {
       "discoveryYear": "1982",
-      "discoveredBy": "GSI Helmholtz Centre (Germany)",
+      "discoveredBy": "GSI Helmholtz-senteret (Tyskland)",
       "namedBy": "Lise Meitner"
     },
     "stse": [
@@ -2140,8 +2140,8 @@
     "ions": "Ingen vanlige ioner",
     "history": {
       "discoveryYear": "1994",
-      "discoveredBy": "GSI Helmholtz Centre (Germany)",
-      "namedBy": "Darmstadt, Germany"
+      "discoveredBy": "GSI Helmholtz-senteret (Tyskland)",
+      "namedBy": "Darmstadt, Tyskland"
     },
     "stse": [
       "Ionestråle-teknologi"
@@ -2157,7 +2157,7 @@
     "ions": "Ingen vanlige ioner",
     "history": {
       "discoveryYear": "1994",
-      "discoveredBy": "GSI Helmholtz Centre (Germany)",
+      "discoveredBy": "GSI Helmholtz-senteret (Tyskland)",
       "namedBy": "Wilhelm Röntgen"
     },
     "stse": [
@@ -2174,8 +2174,8 @@
     "ions": "Ingen vanlige ioner",
     "history": {
       "discoveryYear": "1996",
-      "discoveredBy": "GSI Helmholtz Centre (Germany)",
-      "namedBy": "Nicolaus Copernicus"
+      "discoveredBy": "GSI Helmholtz-senteret (Tyskland)",
+      "namedBy": "Nikolaus Kopernikus"
     },
     "stse": [
       "Relativistisk kjemi (oppfører seg mer som en edelgass enn et metall)"
@@ -2192,7 +2192,7 @@
     "history": {
       "discoveryYear": "2003",
       "discoveredBy": "RIKEN (Japan)",
-      "namedBy": "From Nihon (Japan)"
+      "namedBy": "Fra Nihon (Japan)"
     },
     "stse": [
       "Første grunnstoff oppdaget i Asia"
@@ -2208,8 +2208,8 @@
     "ions": "Ingen vanlige ioner",
     "history": {
       "discoveryYear": "1998",
-      "discoveredBy": "JINR (Russia)",
-      "namedBy": "Flerov Laboratory"
+      "discoveredBy": "JINR (Russland)",
+      "namedBy": "Flerov-laboratoriet"
     },
     "stse": [
       "Forskning på «stabilitetens øy»"
@@ -2225,8 +2225,8 @@
     "ions": "Ingen vanlige ioner",
     "history": {
       "discoveryYear": "2003",
-      "discoveredBy": "JINR (Russia) & Vanderbilt/LLNL (USA)",
-      "namedBy": "Moscow Region"
+      "discoveredBy": "JINR (Russland) og Vanderbilt/LLNL (USA)",
+      "namedBy": "Moskva-regionen"
     },
     "stse": [
       "Ekstrem stoffsyntese"
@@ -2242,7 +2242,7 @@
     "ions": "Ingen vanlige ioner",
     "history": {
       "discoveryYear": "2000",
-      "discoveredBy": "LLNL (USA) & JINR (Russia)",
+      "discoveredBy": "LLNL (USA) og JINR (Russland)",
       "namedBy": "Lawrence Livermore National Laboratory"
     },
     "stse": [
@@ -2259,8 +2259,8 @@
     "ions": "Ingen vanlige ioner",
     "history": {
       "discoveryYear": "2010",
-      "discoveredBy": "JINR (Russia), ORNL/Vanderbilt (USA)",
-      "namedBy": "State of Tennessee (Oak Ridge Lab)"
+      "discoveredBy": "JINR (Russland), ORNL/Vanderbilt (USA)",
+      "namedBy": "Delstaten Tennessee (Oak Ridge-laboratoriet)"
     },
     "stse": [
       "Syntesen krevde berkelium som målmateriale"
@@ -2276,7 +2276,7 @@
     "ions": "Ingen vanlige ioner",
     "history": {
       "discoveryYear": "2002",
-      "discoveredBy": "JINR (Russia) & LLNL (USA)",
+      "discoveredBy": "JINR (Russland) og LLNL (USA)",
       "namedBy": "Yuri Oganessian"
     },
     "stse": [

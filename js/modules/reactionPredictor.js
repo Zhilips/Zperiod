@@ -524,7 +524,7 @@ const NONMETAL_OXIDE_TO_ACID = {
  */
 function predictSynthesis(reactants) {
   if (reactants.length < 2) {
-    return { error: "Synthesis requires at least two reactants." };
+    return { error: "Syntese krever minst to reaktanter." };
   }
 
   const classified = reactants.map(classifyCompound);
@@ -545,7 +545,7 @@ function predictSynthesis(reactants) {
         );
         return {
           products: [product],
-          explanation: ct("predictor.reasonSynthesisBinary", `Metal (${metal.symbol}) + nonmetal (${nonmetal.symbol}) combine to form an ionic compound.`, { m: metal.symbol, nm: nonmetal.symbol }),
+          explanation: ct("predictor.reasonSynthesisBinary", `Metall (${metal.symbol}) + ikke-metall (${nonmetal.symbol}) reagerer og danner en ioneforbindelse.`, { m: metal.symbol, nm: nonmetal.symbol }),
         };
       }
     }
@@ -562,7 +562,7 @@ function predictSynthesis(reactants) {
       );
       return {
         products: [product],
-        explanation: `Metal oxide (${metalOxide.formula}) + water → metal hydroxide.`,
+        explanation: `Metalloksid (${metalOxide.formula}) + vann → metallhydroksid.`,
       };
     }
 
@@ -573,10 +573,10 @@ function predictSynthesis(reactants) {
       if (acidFormula) {
         return {
           products: [acidFormula],
-          explanation: `Nonmetal oxide (${nmOxide.formula}) + water → oxyacid.`,
+          explanation: `Ikke-metalloksid (${nmOxide.formula}) + vann → oksosyre.`,
         };
       }
-      return { error: `Unsupported nonmetal oxide synthesis: ${nmOxide.formula} + H₂O.` };
+      return { error: `Syntesen med ikke-metalloksid støttes ikke: ${nmOxide.formula} + H₂O.` };
     }
 
     // Pattern 4: Nonmetal + Nonmetal Synthesis (Specific common cases)
@@ -590,29 +590,29 @@ function predictSynthesis(reactants) {
 
       // H2 + O2 -> H2O
       if (set.has("H") && set.has("O")) {
-        return { products: ["H2O"], explanation: ct("predictor.reasonSynthesisWater", "Hydrogen and oxygen combust/synthesize to form water.") || "Hydrogen and oxygen synthesize to form water." };
+        return { products: ["H2O"], explanation: ct("predictor.reasonSynthesisWater", "Hydrogen og oksygen reagerer og danner vann.") || "Hydrogen og oksygen reagerer og danner vann." };
       }
       // H2 + Halogen -> HX
       const halogen = (isHalogen(sym1) && sym1) || (isHalogen(sym2) && sym2);
       if (set.has("H") && halogen) {
-        return { products: ["H" + halogen], explanation: ct("predictor.reasonSynthesisAcid", `Hydrogen and a halogen (${halogen}) synthesize to form hydrogen halide.`, { halogen }) || `Hydrogen and halogen synthesize to form a hydrogen halide.` };
+        return { products: ["H" + halogen], explanation: ct("predictor.reasonSynthesisAcid", `Hydrogen og et halogen (${halogen}) reagerer og danner et hydrogenhalogenid.`, { halogen }) || `Hydrogen og halogen reagerer og danner et hydrogenhalogenid.` };
       }
       // H2 + N2 -> NH3
       if (set.has("H") && set.has("N")) {
-        return { products: ["NH3"], explanation: ct("predictor.reasonSynthesisAmmonia", "Hydrogen and nitrogen synthesize to form ammonia.") || "Hydrogen and nitrogen synthesize to form ammonia." };
+        return { products: ["NH3"], explanation: ct("predictor.reasonSynthesisAmmonia", "Hydrogen og nitrogen reagerer og danner ammoniakk.") || "Hydrogen og nitrogen reagerer og danner ammoniakk." };
       }
       // Nonmetal + Oxygen -> Oxide (Combustion-like synthesis)
       if (set.has("O")) {
         const otherNm = sym1 === "O" ? sym2 : sym1;
         const oxideMap = { "C": "CO2", "S": "SO2", "P": "P2O5", "N": "NO2" };
         if (oxideMap[otherNm]) {
-          return { products: [oxideMap[otherNm]], explanation: ct("predictor.reasonSynthesisOxide", `${otherNm} synthesizes with oxygen to form ${oxideMap[otherNm]}`) || "Nonmetal synthesizes with oxygen to form a nonmetal oxide." };
+          return { products: [oxideMap[otherNm]], explanation: ct("predictor.reasonSynthesisOxide", `${otherNm} reagerer med oksygen og danner ${oxideMap[otherNm]}`) || "Ikke-metallet reagerer med oksygen og danner et ikke-metalloksid." };
         }
       }
     }
   }
 
-  return { error: "These reactants do not match a supported synthesis pattern." };
+  return { error: "Disse reaktantene passer ikke med noe støttet syntesemønster." };
 }
 
 /**
@@ -621,7 +621,7 @@ function predictSynthesis(reactants) {
  */
 function predictDecomposition(reactants) {
   if (reactants.length !== 1) {
-    return { error: "Decomposition requires exactly one reactant." };
+    return { error: "Nedbrytning krever nøyaktig én reaktant." };
   }
 
   const c = classifyCompound(reactants[0]);
@@ -630,7 +630,7 @@ function predictDecomposition(reactants) {
   if (c.type === "water") {
     return {
       products: ["H2", "O2"],
-      explanation: "Water decomposes into hydrogen gas and oxygen gas.",
+      explanation: "Vann brytes ned til hydrogengass og oksygengass.",
     };
   }
 
@@ -643,7 +643,7 @@ function predictDecomposition(reactants) {
     );
     return {
       products: [oxide, "CO2"],
-      explanation: `Metal carbonate (${c.formula}) decomposes into a metal oxide and carbon dioxide.`,
+      explanation: `Metallkarbonat (${c.formula}) brytes ned til et metalloksid og karbondioksid.`,
     };
   }
 
@@ -656,7 +656,7 @@ function predictDecomposition(reactants) {
     );
     return {
       products: [carbonate, "H2O", "CO2"],
-      explanation: `Metal hydrogen carbonate (${c.formula}) decomposes into a metal carbonate, water, and carbon dioxide.`,
+      explanation: `Metallhydrogenkarbonat (${c.formula}) brytes ned til et metallkarbonat, vann og karbondioksid.`,
     };
   }
 
@@ -669,7 +669,7 @@ function predictDecomposition(reactants) {
     );
     return {
       products: [oxide, "H2O"],
-      explanation: `Metal hydroxide (${c.formula}) decomposes into a metal oxide and water.`,
+      explanation: `Metallhydroksid (${c.formula}) brytes ned til et metalloksid og vann.`,
     };
   }
 
@@ -680,7 +680,7 @@ function predictDecomposition(reactants) {
       const products = elements.map(elementFormula);
       return {
         products,
-        explanation: `Binary compound (${c.formula}) decomposes into its constituent elements.`,
+        explanation: `Binær forbindelse (${c.formula}) brytes ned til grunnstoffene den består av.`,
       };
     }
   }
@@ -689,11 +689,11 @@ function predictDecomposition(reactants) {
   if (c.type === "metal_oxide") {
     return {
       products: [c.metal, "O2"],
-      explanation: `Metal oxide (${c.formula}) decomposes into the metal and oxygen gas.`,
+      explanation: `Metalloksid (${c.formula}) brytes ned til metallet og oksygengass.`,
     };
   }
 
-  return { error: `Unsupported decomposition pattern for ${c.formula}. Cannot determine products.` };
+  return { error: `Nedbrytningsmønsteret for ${c.formula} støttes ikke. Kan ikke bestemme produktene.` };
 }
 
 /**
@@ -702,7 +702,7 @@ function predictDecomposition(reactants) {
  */
 function predictSingleDisplacement(reactants) {
   if (reactants.length !== 2) {
-    return { error: "Single displacement requires exactly two reactants: an element and a compound." };
+    return { error: "Enkel utbytting krever nøyaktig to reaktanter: et grunnstoff og en forbindelse." };
   }
 
   const classified = reactants.map(classifyCompound);
@@ -710,7 +710,7 @@ function predictSingleDisplacement(reactants) {
   const compound = classified.find(c => c.type !== "element");
 
   if (!element || !compound) {
-    return { error: "Single displacement requires one element and one compound." };
+    return { error: "Enkel utbytting krever ett grunnstoff og én forbindelse." };
   }
 
   // === Metal displacing metal from ionic compound or acid ===
@@ -721,10 +721,10 @@ function predictSingleDisplacement(reactants) {
       const reactivity = isMoreReactive(metalSym, "H");
 
       if (reactivity === false) {
-        return { noReaction: true, explanation: `${metalSym} is less reactive than hydrogen in the activity series. No reaction occurs.` };
+        return { noReaction: true, explanation: `${metalSym} er mindre reaktivt enn hydrogen i reaktivitetsrekken. Ingen reaksjon skjer.` };
       }
       if (reactivity === null) {
-        return { error: `Cannot determine reactivity of ${metalSym} — not in the supported activity series.` };
+        return { error: `Kan ikke avgjøre reaktiviteten til ${metalSym} — finnes ikke i den støttede reaktivitetsrekken.` };
       }
 
       const charge = getMetalCharge(metalSym) || 2;
@@ -734,7 +734,7 @@ function predictSingleDisplacement(reactants) {
       );
       return {
         products: [salt, "H2"],
-        explanation: `${metalSym} is more reactive than hydrogen, so it displaces H₂ from the acid.`,
+        explanation: `${metalSym} er mer reaktivt enn hydrogen og fortrenger derfor H₂ fra syren.`,
       };
     }
 
@@ -742,17 +742,17 @@ function predictSingleDisplacement(reactants) {
     if (compound.type === "ionic" || compound.type === "carbonate" || compound.type === "hydroxide") {
       const compoundCation = compound.cation;
       if (!compoundCation) {
-        return { error: `Cannot identify the cation in ${compound.formula}.` };
+        return { error: `Kan ikke identifisere kationet i ${compound.formula}.` };
       }
       const metalSym = element.symbol;
       const displacedMetal = compoundCation.symbol;
 
       const reactivity = isMoreReactive(metalSym, displacedMetal);
       if (reactivity === false) {
-        return { noReaction: true, explanation: `${metalSym} is less reactive than ${displacedMetal} in the activity series. No reaction occurs.` };
+        return { noReaction: true, explanation: `${metalSym} er mindre reaktivt enn ${displacedMetal} i reaktivitetsrekken. Ingen reaksjon skjer.` };
       }
       if (reactivity === null) {
-        return { error: `Cannot determine reactivity between ${metalSym} and ${displacedMetal}.` };
+        return { error: `Kan ikke avgjøre reaktiviteten mellom ${metalSym} og ${displacedMetal}.` };
       }
 
       // Prefer the replacing metal's natural charge for accurate valid cross (e.g., Al is always +3)
@@ -765,7 +765,7 @@ function predictSingleDisplacement(reactants) {
       const displacedSpecies = elementFormula(displacedMetal);
       return {
         products: [newCompound, displacedSpecies],
-        explanation: `${metalSym} is more reactive than ${displacedMetal}, so it displaces ${displacedMetal} from the compound.`,
+        explanation: `${metalSym} er mer reaktivt enn ${displacedMetal} og fortrenger derfor ${displacedMetal} fra forbindelsen.`,
       };
     }
   }
@@ -778,10 +778,10 @@ function predictSingleDisplacement(reactants) {
 
       const reactivity = isHalogenMoreReactive(incoming, existing);
       if (reactivity === false) {
-        return { noReaction: true, explanation: `${incoming} is less reactive than ${existing}. No displacement occurs.` };
+        return { noReaction: true, explanation: `${incoming} er mindre reaktivt enn ${existing}. Ingen utbytting skjer.` };
       }
       if (reactivity === null) {
-        return { error: `Cannot determine halogen reactivity between ${incoming} and ${existing}.` };
+        return { error: `Kan ikke avgjøre halogenreaktiviteten mellom ${incoming} og ${existing}.` };
       }
 
       const newSalt = buildIonicFormula(
@@ -791,7 +791,7 @@ function predictSingleDisplacement(reactants) {
       const displacedHalogen = elementFormula(existing);
       return {
         products: [newSalt, displacedHalogen],
-        explanation: `${incoming} is more reactive than ${existing}, so it displaces ${existing} from the salt.`,
+        explanation: `${incoming} er mer reaktivt enn ${existing} og fortrenger derfor ${existing} fra saltet.`,
       };
     }
   }
@@ -805,7 +805,7 @@ function predictSingleDisplacement(reactants) {
  */
 function predictDoubleDisplacement(reactants) {
   if (reactants.length !== 2) {
-    return { error: "Double displacement requires exactly two reactants." };
+    return { error: "Dobbel utbytting krever nøyaktig to reaktanter." };
   }
 
   const classified = reactants.map(classifyCompound);
@@ -815,7 +815,7 @@ function predictDoubleDisplacement(reactants) {
   const c2 = classified[1];
 
   if (!c1.cation || !c1.anion || !c2.cation || !c2.anion) {
-    return { error: "Double displacement requires two ionic compounds or an acid and a base." };
+    return { error: "Dobbel utbytting krever to ioneforbindelser eller en syre og en base." };
   }
 
   // Swap partners: c1's cation + c2's anion, c2's cation + c1's anion
@@ -887,7 +887,7 @@ function predictDoubleDisplacement(reactants) {
   if (!hasDriver) {
     return {
       noReaction: true,
-      explanation: "No driving force: both products remain soluble, and no gas, water, or precipitate is formed.",
+      explanation: "Ingen drivkraft: begge produktene forblir løselige, og det dannes verken gass, vann eller bunnfall.",
     };
   }
 
@@ -903,7 +903,7 @@ function predictDoubleDisplacement(reactants) {
 
   return {
     products: dedupedProducts,
-    explanation: `The cations and anions swap partners in a double displacement reaction.`,
+    explanation: `Kationene og anionene bytter partnere i en dobbel utbyttingsreaksjon.`,
   };
 }
 
@@ -918,7 +918,7 @@ function predictCombustion(reactants) {
   const fuel = classified.find(c => c.type !== "element" || c.symbol !== "O");
 
   if (!fuel) {
-    return { error: "Combustion requires a fuel compound." };
+    return { error: "Forbrenning krever et brennstoff." };
   }
 
   // If O2 is not explicitly provided, auto-add it
@@ -929,12 +929,12 @@ function predictCombustion(reactants) {
 
   const fuelAtoms = fuel.atoms;
   if (!fuelAtoms) {
-    return { error: `Cannot parse the fuel formula "${fuel.formula}".` };
+    return { error: `Kan ikke tolke brennstoff-formelen "${fuel.formula}".` };
   }
 
   // Must contain carbon and/or hydrogen to be a school-level combustion
   if (!fuelAtoms.C && !fuelAtoms.H) {
-    return { error: `These reactants do not match a supported combustion pattern. Combustion of hydrocarbons requires a compound containing carbon and/or hydrogen.` };
+    return { error: `Disse reaktantene passer ikke med noe støttet forbrenningsmønster. Forbrenning av hydrokarboner krever en forbindelse som inneholder karbon og/eller hydrogen.` };
   }
 
   const products = [];
@@ -944,14 +944,14 @@ function predictCombustion(reactants) {
   // If fuel has other elements (like S, N), we don't handle those in school scope
   const otherElements = Object.keys(fuelAtoms).filter(e => !["C", "H", "O"].includes(e));
   if (otherElements.length > 0) {
-    return { error: `Combustion of compounds containing ${otherElements.join(", ")} is not supported in school-level prediction.` };
+    return { error: `Forbrenning av forbindelser som inneholder ${otherElements.join(", ")} støttes ikke på skolenivå.` };
   }
 
   return {
     products,
     explanation: fuelAtoms.C && fuelAtoms.H
-      ? `A hydrocarbon (${fuel.formula}) combusts completely in oxygen to produce CO₂ and H₂O.`
-      : `Combustion produces ${products.join(" and ")}.`,
+      ? `Et hydrokarbon (${fuel.formula}) forbrennes fullstendig i oksygen og gir CO₂ og H₂O.`
+      : `Forbrenningen gir ${products.join(" og ")}.`,
     autoAddO2: needsO2Added,
   };
 }
@@ -1076,14 +1076,14 @@ export function getReactionTypes() {
       id: "synthesis",
       label: "Synthesis",
       icon: "⊕",
-      description: "Two or more substances combine to form one product.",
+      description: "To eller flere stoffer reagerer og danner ett produkt.",
       example: "Na + Cl₂ → NaCl",
     },
     {
       id: "decomposition",
       label: "Decomposition",
       icon: "⊖",
-      description: "One compound breaks down into simpler substances.",
+      description: "Én forbindelse brytes ned til enklere stoffer.",
       example: "CaCO₃ → CaO + CO₂",
     },
     {
@@ -1097,14 +1097,14 @@ export function getReactionTypes() {
       id: "double_displacement",
       label: "Double Displacement",
       icon: "⇆",
-      description: "Two compounds exchange ions to form new products.",
+      description: "To forbindelser bytter ioner og danner nye produkter.",
       example: "AgNO₃ + NaCl → AgCl + NaNO₃",
     },
     {
       id: "combustion",
       label: "Combustion",
       icon: "🔥",
-      description: "A fuel reacts with oxygen to produce CO₂ and H₂O.",
+      description: "Et brennstoff reagerer med oksygen og gir CO₂ og H₂O.",
       example: "CH₄ + O₂ → CO₂ + H₂O",
     },
   ];

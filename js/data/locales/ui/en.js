@@ -14,9 +14,9 @@ export const enUI = {
   },
   "mobile": {
     "desktopOnlyTitle": "Kun for datamaskin",
-    "desktopOnlyText": "Vennligst bruk Atomix på en datamaskin.",
+    "desktopOnlyText": "Vennligst bruk Periodisk på en datamaskin.",
     "rotateTitle": "Roter iPaden din",
-    "rotateText": "Atomix fungerer best i liggende modus. Vennligst roter enheten din."
+    "rotateText": "Periodisk fungerer best i liggende modus. Vennligst roter enheten din."
   },
   "aria": {
     "changeLanguage": "Bytt språk",
@@ -138,7 +138,7 @@ export const enUI = {
     "density": "Tetthet",
     "energy": "Energi",
     "sendSuggestion": "Send et forslag",
-    "suggestHint": "Hjelp oss å forbedre Atomix — velg et tema eller skriv ditt eget.",
+    "suggestHint": "Hjelp oss å forbedre Periodisk — velg et tema eller skriv ditt eget.",
     "sendBtnText": "Send",
     "preferences": "Preferanser",
     "appearance": "Utseende",
@@ -560,13 +560,13 @@ export const enUI = {
   },
   "assistant": {
     "fabAriaOpen": "Åpne AI-assistent",
-    "name": "Atomix AI",
+    "name": "Periodisk AI",
     "status": "Kjemiassistent",
     "closeAria": "Lukk assistent",
     "stopAria": "Stopp generering",
     "inputPlaceholder": "Still et kjemispørsmål...",
     "sendAria": "Send melding",
-    "welcomeLine1": "Velkommen til Atomix AI. Hvordan kan jeg hjelpe deg med kjemi i dag?",
+    "welcomeLine1": "Velkommen til Periodisk AI. Hvordan kan jeg hjelpe deg med kjemi i dag?",
     "welcomeLine2": "Du kan be meg direkte om å:",
     "welcomeMolar": "Beregne molmasse (f.eks. H2O)",
     "welcomeBalance": "Balansere likninger (f.eks. Fe + O2 -> Fe2O3)",
@@ -610,7 +610,7 @@ export const enUI = {
   },
   "changelog": {
     "eyebrow": "Hva er nytt",
-    "subtitleLine1": "Atomix 1.0.",
+    "subtitleLine1": "Periodisk 1.0.",
     "subtitleLine2": "Periodesystemet på norsk.",
     "description": "Interaktivt periodesystem med 3D-atommodeller, kjemiverktøy, virtuelt laboratorium og arbeidsark — alt på bokmål, laget for 8.–10. klasse.",
     "pill1": "Virtuelt laboratorium",
@@ -708,7 +708,7 @@ export const enUI = {
   },
   "onboarding": {
     "phrases": [
-      "Velkommen til Atomix",
+      "Velkommen til Periodisk",
       "Interaktiv kjemi",
       "Mestre grunnstoffene",
       "Molekylære vidundere"

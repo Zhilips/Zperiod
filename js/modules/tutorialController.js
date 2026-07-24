@@ -135,7 +135,7 @@ export async function initElementTutorial(force = false) {
                     transition: all 0.5s cubic-bezier(0.25, 0.8, 0.25, 1) !important;
                 }
                 
-                /* Style the popover to look more elegant and modern, matching Atomix UI */
+                /* Style the popover to look more elegant and modern, matching Periodisk UI */
                 .custom-driver-popover {
                     border-radius: 20px !important;
                     box-shadow: 0 4px 20px rgba(0,0,0,0.1) !important;

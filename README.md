@@ -1,8 +1,8 @@
-# ⚛️ Atomix
+# ⚛️ Periodisk
 
 **Norsk interaktivt periodesystem for 8.–10. klasse**
 
-Atomix er en norsk versjon av [Zperiod](https://github.com/Zhilips/Zperiod) av Philip Zhao, oversatt til bokmål og tilpasset norsk ungdomsskole.
+Periodisk er en norsk versjon av [Zperiod](https://github.com/Zhilips/Zperiod) av Philip Zhao, oversatt til bokmål og tilpasset norsk ungdomsskole.
 
 ## ✨ Funksjoner
 

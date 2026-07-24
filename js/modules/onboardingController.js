@@ -2,7 +2,7 @@
 import { t } from "./langController.js";
 
 /**
- * Enhanced Onboarding Flow for Atomix 2.0
+ * Enhanced Onboarding Flow for Periodisk 2.0
  */
 export function initOnboardingFlow() {
   const overlay = document.createElement("div");
@@ -149,9 +149,9 @@ export function initOnboardingFlow() {
     <div id="animation-stage" style="display:flex; flex-direction:column; align-items:center;">
         <div class="logo-container" id="onboarding-logo">
           <span class="logo-vibrate">
-            <img src="logo.svg" class="logo-z" alt="Atomix">
+            <img src="logo.svg" class="logo-z" alt="Periodisk">
           </span>
-          <span class="logo-text">Atomix</span>
+          <span class="logo-text">Periodisk</span>
         </div>
         
         <div class="start-btn-container" id="start-btn-box">
@@ -184,7 +184,7 @@ export function initOnboardingFlow() {
     const allPhrases = Array.isArray(phrases) ? [...phrases] : [];
 
     if (allPhrases.length === 0) {
-        allPhrases.push("Atomix", "Kjemi", "Atom", "Molekyl");
+        allPhrases.push("Periodisk", "Kjemi", "Atom", "Molekyl");
     }
 
     const createItem = () => {

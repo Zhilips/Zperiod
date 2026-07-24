@@ -884,57 +884,7 @@
                         </div>
                     </div>
                 </section>
-
-                <section class="sv-card sv-card-suggest">
-                    <div class="sv-card-icon-row">
-                        <div class="sv-icon-circle sv-icon-purple">
-                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                <line x1="22" y1="2" x2="11" y2="13"></line>
-                                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
-                            </svg>
-                        </div>
-                        <h3 data-i18n="settings.sendSuggestion">Send a Suggestion</h3>
-                    </div>
-                    <p class="sv-suggest-hint" data-i18n="settings.suggestHint">Hjelp oss å forbedre Atomix — velg et tema eller skriv ditt eget.</p>
-                    <div class="sv-suggest-chips" id="suggest-chips">
-                        <button class="sv-chip" data-prefill-key="settingsCtrl.prefillMoreData" data-i18n="settings.chipMoreData">More Data</button>
-                        <button class="sv-chip" data-prefill-key="settingsCtrl.prefillBugReport" data-i18n="settings.chipBugReport">Bug Report</button>
-                        <button class="sv-chip" data-prefill-key="settingsCtrl.prefillNewTool" data-i18n="settings.chipNewTool">New Tool</button>
-                        <button class="sv-chip" data-prefill-key="settingsCtrl.prefillUIDesign" data-i18n="settings.chipUIDesign">UI / Design</button>
-                        <button class="sv-chip" data-prefill-key="" data-i18n="settings.chipOther">Other</button>
-                    </div>
-                    <div class="sv-suggest-row">
-                        <textarea id="settings-suggestion-input" class="sv-suggest-input sv-suggest-textarea"
-                            placeholder="Type your suggestion..." maxlength="500" rows="3" data-i18n-placeholder="settings.suggestPlaceholder"></textarea>
-                        <div class="sv-suggest-actions-bottom">
-                            <div class="sv-suggest-status" id="suggest-status"></div>
-                            <button id="settings-suggestion-send" class="sv-suggest-send" title="Send" data-i18n-title="aria.send" data-i18n-aria-label="aria.send">
-                                <div class="sv-send-content-default">
-                                    <span class="send-text" data-i18n="settings.sendBtnText">Send</span>
-                                    <svg class="icon-default" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                                        <line x1="22" y1="2" x2="11" y2="13"></line>
-                                        <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
-                                    </svg>
-                                </div>
-                                <div class="sv-send-content-success">
-                                    <svg class="icon-success" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-                                        <polyline points="20 6 9 17 4 12"></polyline>
-                                    </svg>
-                                </div>
-                            </button>
-                        </div>
-                    </div>
-                </section>
             </main>
-
-            <!-- Right column: changelog -->
-            <aside class="sv-changelog">
-                <h3 class="sv-changelog-title" data-i18n="settings.changelog">Changelog</h3>
-                <div class="sv-changelog-list" id="settings-changelog-list">
-                    <!-- Populated by JS -->
-                </div>
-            </aside>
 
         </div>
     </div>

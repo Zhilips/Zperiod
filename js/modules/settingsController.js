@@ -23,12 +23,10 @@ export function applyAnimationPauseState(paused) {
 }
 
 export function initSettingsController(options = {}) {
-  const { onOpenWelcome, l3UnitState, setGlobalUnit } = options;
+  const { l3UnitState, setGlobalUnit } = options;
 
-  initWelcomeButton(onOpenWelcome);
   initAnimationControls();
   initPreferencesCard();
-  syncCardHeights();
 
   const syncGlobalUnitButtons = initGlobalUnitControls({
     l3UnitState,
@@ -41,38 +39,6 @@ export function initSettingsController(options = {}) {
   });
 
   return { syncGlobalUnitButtons };
-}
-
-function syncCardHeights() {
-  const linksGroup = document.querySelector('.sv-links-group');
-  const unitsCard = document.querySelector('.sv-card-units');
-  if (!linksGroup || !unitsCard) return;
-
-  const sync = () => {
-    unitsCard.style.minHeight = '';
-    requestAnimationFrame(() => {
-      const linksH = linksGroup.offsetHeight;
-      const unitsH = unitsCard.offsetHeight;
-      if (linksH > unitsH) {
-        unitsCard.style.minHeight = `${linksH}px`;
-      }
-    });
-  };
-
-  if (typeof ResizeObserver !== 'undefined') {
-    new ResizeObserver(sync).observe(linksGroup);
-  }
-  window.addEventListener('resize', sync);
-  sync();
-}
-
-function initWelcomeButton(onOpenWelcome) {
-  const openWelcomeBtn = document.getElementById("settings-open-welcome");
-  if (!openWelcomeBtn || typeof onOpenWelcome !== "function") return;
-
-  openWelcomeBtn.addEventListener("click", () => {
-    onOpenWelcome();
-  });
 }
 
 function initAnimationControls() {

@@ -29,7 +29,12 @@ Vite · vanilla JavaScript · Three.js · driver.js
 
 ## 🛡️ Lisens og kreditering
 
-Basert på [Zperiod](https://github.com/Zhilips/Zperiod), © Philip Zhao.
+Originalverket [Zperiod](https://github.com/Zhilips/Zperiod) er laget av Philip Zhao
+(© Philip Zhao). Den norske utgaven er oversatt til bokmål og videreutviklet av
+Kenneth Bareksten (kenneth@laererliv.no).
+
+Krediteringen vises også i appen under fanen **Om**.
+
 Originalprosjektet har ingen åpen lisens («all rights reserved»); denne norske
 tilpasningen er laget for ikke-kommersiell undervisningsbruk. Kontakt
 originalutvikleren før videre distribusjon.

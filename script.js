@@ -13,6 +13,7 @@ import {
   getSavedAnimationState,
   initSettingsController,
 } from "./js/modules/settingsController.js";
+import { initAboutController } from "./js/modules/aboutController.js";
 import { initMascotController } from "./js/modules/mascotController.js";
 import { initElementSearch } from "./js/modules/elementSearchController.js";
 import {
@@ -671,11 +672,14 @@ function bootstrapApp() {
     if (window._scalePeriodicTable) window._scalePeriodicTable(true);
   });
   initSettingsController({
+    l3UnitState,
+    setGlobalUnit,
+  });
+
+  initAboutController({
     onOpenWelcome: () => {
       if (window._showWelcome) window._showWelcome();
     },
-    l3UnitState,
-    setGlobalUnit,
   });
 
   // Initialize mascot chemistry assistant

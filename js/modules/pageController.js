@@ -18,6 +18,7 @@ export function initPageController(options = {}) {
   const blankPage2 = document.getElementById("blank-page-2");
   const ionsPage = document.getElementById("ions-page");
   const settingsPage = document.getElementById("settings-page");
+  const aboutPage = document.getElementById("about-page");
 
   let currentPage = "table";
 
@@ -37,6 +38,9 @@ export function initPageController(options = {}) {
     settings: () => {
       if (settingsPage) settingsPage.classList.add("active");
     },
+    about: () => {
+      if (aboutPage) aboutPage.classList.add("active");
+    },
   };
 
   function hideAllPages() {
@@ -45,6 +49,7 @@ export function initPageController(options = {}) {
     if (blankPage2) blankPage2.classList.remove("active");
     if (ionsPage) ionsPage.classList.remove("active");
     if (settingsPage) settingsPage.classList.remove("active");
+    if (aboutPage) aboutPage.classList.remove("active");
   }
 
   function showPage(page) {
@@ -82,6 +87,7 @@ export function initPageController(options = {}) {
     tools: "blank1",
     worksheet: "blank2",
     settings: "settings",
+    about: "about",
   };
 
   function updateGlobalNavActive(activePage) {

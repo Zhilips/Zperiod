@@ -467,7 +467,8 @@ export const frUI = {
     "step4Desc": "Faites pivoter, zoomez et explorez en temps reel la structure des couches electroniques et du noyau.",
     "previous": "Precedent",
     "next": "Suivant",
-    "done": "Termine"
+    "done": "Termine",
+    "progressText": "{{current}} sur {{total}}"
   },
   "balancerTutorial": {
     "modeTitle": "Sélecteur de mode",

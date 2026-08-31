@@ -502,7 +502,8 @@ export const enUI = {
     "step4Desc": "Rotate, zoom, and explore the precise electron shell structure and nucleus in real-time 3D.",
     "previous": "Previous",
     "next": "Next",
-    "done": "Done"
+    "done": "Done",
+    "skip": "Skip"
   },
   "balancerTutorial": {
     "modeTitle": "Mode Switcher",

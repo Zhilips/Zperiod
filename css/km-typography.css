@@ -64,7 +64,7 @@ html[lang="km"] .element .symbol {
 }
 
 html[lang="km"] .element .name {
-  font-size: 0.78em;
+  font-size: 0.70em;
   line-height: 1.95;
   overflow-wrap: anywhere;
   word-break: break-word;
@@ -75,12 +75,12 @@ html[lang="km"] .element .name {
 }
 
 html[lang="km"] .element.short-name .name {
-  font-size: 0.85em;
+  font-size: 0.76em;
 }
 
 /* Ions table: match periodic-table Khmer name sizing (override JS fit shrink) */
 html[lang="km"] .ions-table-page .element .name {
-  font-size: 0.78em !important;
+  font-size: 0.70em !important;
   line-height: 1.12 !important;
   overflow-wrap: anywhere;
   word-break: break-word;
@@ -95,7 +95,7 @@ html[lang="km"] .ions-table-page .element .name {
 }
 
 html[lang="km"] .ions-table-page .element.short-name .name {
-  font-size: 0.85em !important;
+  font-size: 0.76em !important;
 }
 
 html[lang="km"] #headline-name,

@@ -501,7 +501,8 @@ export const zhHantUI = {
     "step4Desc": "可旋轉、縮放並即時查看電子層與原子核結構。",
     "previous": "上一步",
     "next": "下一步",
-    "done": "完成"
+    "done": "完成",
+    "progressText": "{{current}} / {{total}}"
   },
   "balancerTutorial": {
     "modeTitle": "模式切换",

@@ -30,6 +30,9 @@ html[lang="km"] *:not(code):not(pre):not(kbd):not(samp) {
     "Inter",
     -apple-system,
     sans-serif !important;
+  /* Latin UI uses wide tracking + uppercase on labels; Khmer reads poorly with both */
+  letter-spacing: normal !important;
+  text-transform: none !important;
 }
 
 /* Keep chemical formulas / mono UI readable */

@@ -354,6 +354,13 @@ function fitIonTableNames(container) {
     const isCjk = containsCjkScript(nameText);
     const length = nameText.length;
 
+    // Khmer: use km-typography.css (same sizing as periodic table names)
+    if (getLang() === "km") {
+      cell.style.setProperty("--ion-symbol-scale", "1");
+      nameEl.style.whiteSpace = "normal";
+      return;
+    }
+
     // Chinese: 2 tiers + even wrapping
     if (isCjk) {
       cell.style.setProperty("--ion-symbol-scale", "1");

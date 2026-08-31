@@ -182,10 +182,10 @@ export const kmUI = {
     "organic": "សរីរាង្គ"
   },
   "ionSection": {
-    "basicMonatomic": "ម៉ូណូអាតូមមូលដ្ឋាន",
-    "corePolyatomic": "ប៉ូលីអាតូមស្នូល",
+    "basicMonatomic": "អ៊ីយ៉ុងទោលមូលដ្ឋាន",
+    "corePolyatomic": "អ៊ីយ៉ុងពហុអាតូមចម្បង",
     "transitionMetals": "លោហៈឆ្លង",
-    "specialOrganic": "ពិសេស និងសរីរាង្គ"
+    "specialOrganic": "អ៊ីយ៉ុងពិសេស និងសរីរាង្គ"
   },
   "ionModal": {
     "keyCompounds": "សមាសធាតុសំខាន់",

@@ -78,7 +78,7 @@ html[lang="km"] .element.short-name .name {
 /* Ions table: match periodic-table Khmer name sizing (override JS fit shrink) */
 html[lang="km"] .ions-table-page .element .name {
   font-size: 0.78em !important;
-  line-height: 1.95 !important;
+  line-height: 1.12 !important;
   overflow-wrap: anywhere;
   word-break: break-word;
   hyphens: none;

@@ -310,6 +310,21 @@ const WORKSHEET_PHRASE_MAP = {
         ur: 'Zperiod کی جانب سے تیار کردہ',
         tl: 'Nabuo ng Zperiod',
         km: 'បង្កើតដោយ Zperiod'
+    },
+    'Zperiod — Balancing Chemical Equations Worksheet': {
+        km: 'Zperiod — សន្លឹកកិច្ចការថ្លឹងសមីការគីមី'
+    },
+    'Answer Key (Teacher Use Only)': {
+        km: 'គន្លឹះចម្លើយ (សម្រាប់តែគ្រូបង្រៀន)'
+    },
+    'Balance the following chemical equations by filling in the correct coefficients.': {
+        km: 'ចូរថ្លឹងសមីការគីមីខាងក្រោមដោយបំពេញមេគុណឱ្យបានត្រឹមត្រូវ។'
+    },
+    'Name:': {
+        km: 'ឈ្មោះ៖'
+    },
+    'Date:': {
+        km: 'កាលបរិច្ឆេទ៖'
     }
 };
 
@@ -810,6 +825,17 @@ function exportToPDF() {
 
     const title = tr('Zperiod — Balancing Chemical Equations Worksheet', 'Zperiod — 化学方程式配平练习');
     const keyTitle = tr('Answer Key (Teacher Use Only)', '答案页（仅供教师使用）');
+    const lang = (document.documentElement.lang || 'en').toLowerCase();
+    const isKm = lang === 'km' || lang.startsWith('km-');
+    const htmlLang = isKm ? 'km' : lang;
+    const bodyFont = isKm
+        ? "'Kantumruy Pro', 'Inter', system-ui, -apple-system, sans-serif"
+        : "'Inter', system-ui, -apple-system, sans-serif";
+    const fontLinks = isKm
+        ? `<link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">`
+        : '';
 
     // Generate Worksheet & Answer Key Content
     let worksheetHtml = '';
@@ -830,10 +856,11 @@ function exportToPDF() {
 
     const printWindow = window.open('', '_blank');
     printWindow.document.write(`<!DOCTYPE html>
-<html>
+<html lang="${htmlLang}">
 <head>
     <meta charset="UTF-8">
     <title>&nbsp;</title>
+    ${fontLinks}
     <style>
         /* Force remove browser headers/footers */
         @page {
@@ -847,8 +874,8 @@ function exportToPDF() {
             padding: 0;
             width: 100%;
             height: 100%;
-            font-family: 'Inter', system-ui, -apple-system, sans-serif;
-            line-height: applied;
+            font-family: ${bodyFont};
+            line-height: 1.5;
         }
 
         /* Table Hack for Repeating Margins */
@@ -1005,9 +1032,12 @@ function exportToPDF() {
 
     <script>
         window.onload = function() {
-            setTimeout(() => {
-                window.print();
-            }, 500);
+            const startPrint = () => setTimeout(() => window.print(), 100);
+            if (document.fonts && document.fonts.ready) {
+                document.fonts.ready.then(startPrint).catch(startPrint);
+            } else {
+                setTimeout(startPrint, 500);
+            }
         }
     </script>
 </body>

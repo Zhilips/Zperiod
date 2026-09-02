@@ -254,6 +254,7 @@ function localizeNoAdditionalData() {
   if (lang.startsWith("fa")) return "اطلاعات تکمیلی موجود نیست.";
   if (lang.startsWith("ur")) return "مزید تفصیلی معلومات دستیاب نہیں۔";
   if (lang.startsWith("tl")) return "Wala pang karagdagang detalye.";
+  if (lang === "km") return "គ្មានទិន្នន័យបន្ថែមទេ។";
   return "No additional data available.";
 }
 
@@ -275,6 +276,9 @@ function buildLocalizedCommonIonNote(element, symbol) {
   }
   if (lang.startsWith("tl")) {
     return `${symbol} ay isang karaniwang ion ng ${localizedName} sa mga karaniwang compound nito.`;
+  }
+  if (lang === "km") {
+    return `${symbol} គឺជាអ៊ីយ៉ុងទូទៅរបស់ ${localizedName} ក្នុងសមាសធាតុធម្មតារបស់វា។`;
   }
   return `${symbol} is a common ion of ${element.name} in its usual compounds.`;
 }
@@ -562,6 +566,15 @@ function buildIsotopeFallbackNote(element, isotope) {
     if (isRadioactive && /trace/i.test(percentText)) return "Radyoaktibong isotope na matatagpuan lamang sa bakas na dami sa kalikasan.";
     if (isRadioactive && abundance) return `Radyoaktibong isotope ng ${localizeElementName(element)}; likas na kasaganaan ${abundance}.`;
     if (isRadioactive) return `Radyoaktibong isotope ng ${localizeElementName(element)}.`;
+    return localizeNoAdditionalData();
+  }
+  if (lang === "km") {
+    const name = localizeElementName(element);
+    if (isStable && abundance) return `អ៊ីសូតូបមានស្ថិរភាពរបស់ ${name}; ភាពសម្បូរបែបធម្មជាតិ ${abundance}។`;
+    if (isStable) return `អ៊ីសូតូបមានស្ថិរភាពរបស់ ${name}។`;
+    if (isRadioactive && /trace/i.test(percentText)) return "អ៊ីសូតូបវិទ្យុសកម្មដែលមានតែបរិមាណតិចតួចនៅក្នុងធម្មជាតិ។";
+    if (isRadioactive && abundance) return `អ៊ីសូតូបវិទ្យុសកម្មរបស់ ${name}; ភាពសម្បូរបែបធម្មជាតិ ${abundance}។`;
+    if (isRadioactive) return `អ៊ីសូតូបវិទ្យុសកម្មរបស់ ${name}។`;
     return localizeNoAdditionalData();
   }
 

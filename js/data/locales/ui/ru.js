@@ -501,7 +501,8 @@ export const ruUI = {
     "step4Desc": "Вращайте, приближайте и изучайте строение электронных оболочек и ядра в реальном времени.",
     "previous": "Назад",
     "next": "Далее",
-    "done": "Готово"
+    "done": "Готово",
+    "progressText": "{{current}} из {{total}}"
   },
   "balancerTutorial": {
     "modeTitle": "Переключатель режимов",

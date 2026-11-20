@@ -501,7 +501,8 @@ export const urUI = {
     "step4Desc": "الیکٹران شیلز اور نیوکلئیس کی ساخت کو حقیقی وقت میں گھمائیں، زوم کریں اور دیکھیں۔",
     "previous": "پچھلا",
     "next": "اگلا",
-    "done": "مکمل"
+    "done": "مکمل",
+    "progressText": "{{current}} از {{total}}"
   },
   "balancerTutorial": {
     "modeTitle": "موڈ سوئچر",

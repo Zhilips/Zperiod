@@ -137,7 +137,8 @@ const WORKSHEET_PHRASE_MAP = {
         ru: 'Пожалуйста, выберите хотя бы один тип реакции',
         fa: 'لطفا حداقل یک نوع واکنش را انتخاب کنید',
         ur: 'براہ کرم کم از کم ایک قسم کا ردعمل منتخب کریں',
-        tl: 'Pumili ng kahit isang uri ng reaksyon'
+        tl: 'Pumili ng kahit isang uri ng reaksyon',
+        km: 'សូមជ្រើសរើសប្រភេទប្រតិកម្មយ៉ាងហោចណាស់មួយ'
     },
     'Answer Key': {
         'zh-Hant': '答案',
@@ -145,7 +146,8 @@ const WORKSHEET_PHRASE_MAP = {
         ru: 'Ответы',
         fa: 'پاسخنامه',
         ur: 'جوابات',
-        tl: 'Susi ng Sagot'
+        tl: 'Susi ng Sagot',
+        km: 'ចម្លើយ'
     },
     'Online Practice': {
         'zh-Hant': '線上練習',
@@ -153,7 +155,8 @@ const WORKSHEET_PHRASE_MAP = {
         ru: 'Онлайн-практика',
         fa: 'تمرین آنلاین',
         ur: 'آن لائن مشق',
-        tl: 'Online na Pagsasanay'
+        tl: 'Online na Pagsasanay',
+        km: 'លំហាត់អនឡាញ'
     },
     'Balancing Chemical Equations': {
         'zh-Hant': '化學方程式配平練習',
@@ -161,7 +164,8 @@ const WORKSHEET_PHRASE_MAP = {
         ru: 'Балансировка химических уравнений',
         fa: 'موازنه معادلات شیمیایی',
         ur: 'کیمیائی مساوات کو متوازن کرنا',
-        tl: 'Pagbabalanse ng mga Kemikal na Ekweisyon'
+        tl: 'Pagbabalanse ng mga Kemikal na Ekweisyon',
+        km: 'តុល្យភាពសមីការគីមី'
     },
     'Fill in the coefficients and click Check.': {
         'zh-Hant': '填入係數後點擊檢查。',
@@ -169,7 +173,8 @@ const WORKSHEET_PHRASE_MAP = {
         ru: 'Введите коэффициенты и нажмите Проверить.',
         fa: 'ضرایب را وارد کنید و روی بررسی کلیک کنید.',
         ur: 'ضریب درج کریں اور چیک پر کلک کریں۔',
-        tl: 'Ilagay ang coefficients at i-click ang Suriin.'
+        tl: 'Ilagay ang coefficients at i-click ang Suriin.',
+        km: 'បំពេញមេគុណ រួចចុចពិនិត្យ។'
     },
     'Balance the equations by filling in the coefficients.': {
         'zh-Hant': '配平方程式，在空格內填入係數。',
@@ -177,7 +182,8 @@ const WORKSHEET_PHRASE_MAP = {
         ru: 'Сбалансируйте уравнения, вписав коэффициенты.',
         fa: 'با نوشتن ضرایب، معادلات را موازنه کنید.',
         ur: 'ضریب بھر کر مساوات کو متوازن کریں۔',
-        tl: 'I-balance ang mga ekwasyon sa pamamagitan ng paglalagay ng coefficients.'
+        tl: 'I-balance ang mga ekwasyon sa pamamagitan ng paglalagay ng coefficients.',
+        km: 'តុល្យភាពសមីការដោយបំពេញមេគុណ។'
     },
     Easy: {
         'zh-Hant': '簡單',
@@ -185,7 +191,8 @@ const WORKSHEET_PHRASE_MAP = {
         ru: 'Легко',
         fa: 'آسان',
         ur: 'آسان',
-        tl: 'Madali'
+        tl: 'Madali',
+        km: 'ងាយ'
     },
     Medium: {
         'zh-Hant': '中等',
@@ -193,7 +200,8 @@ const WORKSHEET_PHRASE_MAP = {
         ru: 'Средне',
         fa: 'متوسط',
         ur: 'درمیانہ',
-        tl: 'Katamtaman'
+        tl: 'Katamtaman',
+        km: 'មធ្យម'
     },
     Hard: {
         'zh-Hant': '困難',
@@ -201,7 +209,8 @@ const WORKSHEET_PHRASE_MAP = {
         ru: 'Сложно',
         fa: 'سخت',
         ur: 'مشکل',
-        tl: 'Mahirap'
+        tl: 'Mahirap',
+        km: 'ពិបាក'
     },
     Synthesis: {
         'zh-Hant': '合成',
@@ -209,7 +218,8 @@ const WORKSHEET_PHRASE_MAP = {
         ru: 'Синтез',
         fa: 'ترکیب',
         ur: 'ترکیب',
-        tl: 'Sintesis'
+        tl: 'Sintesis',
+        km: 'សំយោគ'
     },
     Decomp: {
         'zh-Hant': '分解',
@@ -217,7 +227,8 @@ const WORKSHEET_PHRASE_MAP = {
         ru: 'Разложение',
         fa: 'تجزیه',
         ur: 'تجزیہ',
-        tl: 'Pagkabulok'
+        tl: 'Pagkabulok',
+        km: 'វិភាគ'
     },
     'Single Rep': {
         'zh-Hant': '單取代',
@@ -225,7 +236,8 @@ const WORKSHEET_PHRASE_MAP = {
         ru: 'Одиночное замещение',
         fa: 'جانشینی تکی',
         ur: 'سنگل ریپلیسمنٹ',
-        tl: 'Single Replacement'
+        tl: 'Single Replacement',
+        km: 'ជំនួសតែមួយ'
     },
     'Double Rep': {
         'zh-Hant': '復分解',
@@ -233,7 +245,8 @@ const WORKSHEET_PHRASE_MAP = {
         ru: 'Двойное замещение',
         fa: 'جانشینی دوگانه',
         ur: 'ڈبل ریپلیسمنٹ',
-        tl: 'Double Replacement'
+        tl: 'Double Replacement',
+        km: 'ជំនួសពីរ'
     },
     Combustion: {
         'zh-Hant': '燃燒',
@@ -241,7 +254,8 @@ const WORKSHEET_PHRASE_MAP = {
         ru: 'Горение',
         fa: 'احتراق',
         ur: 'کمبسشن',
-        tl: 'Pagsunog'
+        tl: 'Pagsunog',
+        km: 'ចំហេះ'
     },
     questions: {
         'zh-Hant': '題',
@@ -249,7 +263,8 @@ const WORKSHEET_PHRASE_MAP = {
         ru: 'вопросов',
         fa: 'پرسش',
         ur: 'سوالات',
-        tl: 'tanong'
+        tl: 'tanong',
+        km: 'សំណួរ'
     },
     Name: {
         'zh-Hant': '姓名',
@@ -257,7 +272,8 @@ const WORKSHEET_PHRASE_MAP = {
         ru: 'Имя',
         fa: 'نام',
         ur: 'نام',
-        tl: 'Pangalan'
+        tl: 'Pangalan',
+        km: 'ឈ្មោះ'
     },
     Date: {
         'zh-Hant': '日期',
@@ -265,7 +281,8 @@ const WORKSHEET_PHRASE_MAP = {
         ru: 'Дата',
         fa: 'تاریخ',
         ur: 'تاریخ',
-        tl: 'Petsa'
+        tl: 'Petsa',
+        km: 'កាលបរិច្ឆេទ'
     },
     Score: {
         'zh-Hant': '得分',
@@ -273,7 +290,8 @@ const WORKSHEET_PHRASE_MAP = {
         ru: 'Оценка',
         fa: 'امتیاز',
         ur: 'اسکور',
-        tl: 'Iskor'
+        tl: 'Iskor',
+        km: 'ពិន្ទុ'
     },
     Check: {
         'zh-Hant': '檢查',
@@ -281,7 +299,8 @@ const WORKSHEET_PHRASE_MAP = {
         ru: 'Проверить',
         fa: 'بررسی',
         ur: 'چیک',
-        tl: 'Suriin'
+        tl: 'Suriin',
+        km: 'ពិនិត្យ'
     },
     'Generated by Zperiod': {
         'zh-Hant': '由 Zperiod 生成',
@@ -289,7 +308,23 @@ const WORKSHEET_PHRASE_MAP = {
         ru: 'Сгенерировано в Zperiod',
         fa: 'تولید شده توسط Zperiod',
         ur: 'Zperiod کی جانب سے تیار کردہ',
-        tl: 'Nabuo ng Zperiod'
+        tl: 'Nabuo ng Zperiod',
+        km: 'បង្កើតដោយ Zperiod'
+    },
+    'Zperiod — Balancing Chemical Equations Worksheet': {
+        km: 'Zperiod — សន្លឹកកិច្ចការថ្លឹងសមីការគីមី'
+    },
+    'Answer Key (Teacher Use Only)': {
+        km: 'គន្លឹះចម្លើយ (សម្រាប់តែគ្រូបង្រៀន)'
+    },
+    'Balance the following chemical equations by filling in the correct coefficients.': {
+        km: 'ចូរថ្លឹងសមីការគីមីខាងក្រោមដោយបំពេញមេគុណឱ្យបានត្រឹមត្រូវ។'
+    },
+    'Name:': {
+        km: 'ឈ្មោះ៖'
+    },
+    'Date:': {
+        km: 'កាលបរិច្ឆេទ៖'
     }
 };
 
@@ -790,6 +825,17 @@ function exportToPDF() {
 
     const title = tr('Zperiod — Balancing Chemical Equations Worksheet', 'Zperiod — 化学方程式配平练习');
     const keyTitle = tr('Answer Key (Teacher Use Only)', '答案页（仅供教师使用）');
+    const lang = (document.documentElement.lang || 'en').toLowerCase();
+    const isKm = lang === 'km' || lang.startsWith('km-');
+    const htmlLang = isKm ? 'km' : lang;
+    const bodyFont = isKm
+        ? "'Kantumruy Pro', 'Inter', system-ui, -apple-system, sans-serif"
+        : "'Inter', system-ui, -apple-system, sans-serif";
+    const fontLinks = isKm
+        ? `<link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">`
+        : '';
 
     // Generate Worksheet & Answer Key Content
     let worksheetHtml = '';
@@ -810,10 +856,11 @@ function exportToPDF() {
 
     const printWindow = window.open('', '_blank');
     printWindow.document.write(`<!DOCTYPE html>
-<html>
+<html lang="${htmlLang}">
 <head>
     <meta charset="UTF-8">
     <title>&nbsp;</title>
+    ${fontLinks}
     <style>
         /* Force remove browser headers/footers */
         @page {
@@ -827,8 +874,8 @@ function exportToPDF() {
             padding: 0;
             width: 100%;
             height: 100%;
-            font-family: 'Inter', system-ui, -apple-system, sans-serif;
-            line-height: applied;
+            font-family: ${bodyFont};
+            line-height: 1.5;
         }
 
         /* Table Hack for Repeating Margins */
@@ -985,9 +1032,12 @@ function exportToPDF() {
 
     <script>
         window.onload = function() {
-            setTimeout(() => {
-                window.print();
-            }, 500);
+            const startPrint = () => setTimeout(() => window.print(), 100);
+            if (document.fonts && document.fonts.ready) {
+                document.fonts.ready.then(startPrint).catch(startPrint);
+            } else {
+                setTimeout(startPrint, 500);
+            }
         }
     </script>
 </body>

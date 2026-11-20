@@ -501,7 +501,8 @@ export const faUI = {
     "step4Desc": "پوسته های الکترونی و هسته را در زمان واقعی بچرخانید، بزرگ کنید و بررسی کنید.",
     "previous": "قبلی",
     "next": "بعدی",
-    "done": "تمام"
+    "done": "تمام",
+    "progressText": "{{current}} از {{total}}"
   },
   "balancerTutorial": {
     "modeTitle": "تغییر حالت",

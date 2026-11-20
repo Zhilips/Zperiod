@@ -503,7 +503,8 @@ export const zhUI = {
     "step4Desc": "可旋转、缩放并实时查看电子层与原子核结构。",
     "previous": "上一步",
     "next": "下一步",
-    "done": "完成"
+    "done": "完成",
+    "progressText": "{{current}} / {{total}}"
   },
   "balancerTutorial": {
     "modeTitle": "模式切换",

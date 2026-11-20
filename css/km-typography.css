@@ -1,0 +1,122 @@
+/* =========================================
+   km-typography.css — Khmer font & layout tweaks
+   Fork-owned. Prefer edits here over upstream CSS.
+   Font: Kantumruy Pro (Google Fonts)
+   ========================================= */
+
+/* Language picker / onboarding labels that show Khmer while UI may still be English */
+.lang-option[data-lang="km"],
+.lang-btn[data-lang="km"] {
+  font-family:
+    "Kantumruy Pro",
+    "Inter",
+    -apple-system,
+    sans-serif;
+}
+
+/* Full Khmer UI: Kantumruy Pro first. Override hardcoded Inter in upstream sheets. */
+html[lang="km"] body {
+  font-family:
+    "Kantumruy Pro",
+    "Inter",
+    -apple-system,
+    sans-serif;
+  line-height: 1.55;
+}
+
+html[lang="km"] *:not(code):not(pre):not(kbd):not(samp) {
+  font-family:
+    "Kantumruy Pro",
+    "Inter",
+    -apple-system,
+    sans-serif !important;
+  /* Latin UI uses wide tracking + uppercase on labels; Khmer reads poorly with both */
+  letter-spacing: normal !important;
+  text-transform: none !important;
+}
+
+/* Keep chemical formulas / mono UI readable */
+html[lang="km"] code,
+html[lang="km"] pre,
+html[lang="km"] kbd,
+html[lang="km"] samp,
+html[lang="km"] [class*="mono"],
+html[lang="km"] [style*="monospace"],
+html[lang="km"] [style*="Courier"],
+html[lang="km"] [style*="SF Mono"] {
+  font-family:
+    "SF Mono",
+    "Courier New",
+    monospace !important;
+}
+
+html[lang="km"] .nav-pill-btn,
+html[lang="km"] .lang-option,
+html[lang="km"] .lang-btn,
+html[lang="km"] button,
+html[lang="km"] .option-btn {
+  line-height: 1.4;
+}
+
+html[lang="km"] .element .symbol {
+  font-size: 26cqi;
+  line-height: 1;
+}
+
+html[lang="km"] .element .name {
+  font-size: 0.70em;
+  line-height: 1.95;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: none;
+  overflow: visible;
+  text-overflow: clip;
+  flex-shrink: 0;
+}
+
+html[lang="km"] .element.short-name .name {
+  font-size: 0.76em;
+}
+
+/* Ions table: match periodic-table Khmer name sizing (override JS fit shrink) */
+html[lang="km"] .ions-table-page .element .name {
+  font-size: 0.70em !important;
+  line-height: 1.12 !important;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  hyphens: none;
+  overflow: visible !important;
+  text-overflow: clip !important;
+  white-space: normal !important;
+  flex-shrink: 0;
+  max-height: none !important;
+  -webkit-line-clamp: unset !important;
+  line-clamp: unset !important;
+}
+
+html[lang="km"] .ions-table-page .element.short-name .name {
+  font-size: 0.76em !important;
+}
+
+html[lang="km"] #headline-name,
+html[lang="km"] #ion-headline-name {
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+
+html[lang="km"] .modal-label,
+html[lang="km"] .sv-sidebar-footer,
+html[lang="km"] .tool-card h3,
+html[lang="km"] .tool-card p {
+  line-height: 1.45;
+}
+
+html[lang="km"] #table-legend .legend-item {
+  font-size: 13.5px;
+  height: 21px;
+  line-height: 1.35;
+}
+
+html[lang="km"] #table-legend .legend-item .legend-label-text {
+  line-height: 1.35;
+}

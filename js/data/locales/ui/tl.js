@@ -501,7 +501,8 @@ export const tlUI = {
     "step4Desc": "I-rotate, i-zoom at tuklasin ang mga electron shell at nucleus sa real-time na 3D.",
     "previous": "Nakaraan",
     "next": "Susunod",
-    "done": "Tapos"
+    "done": "Tapos",
+    "progressText": "{{current}} ng {{total}}"
   },
   "balancerTutorial": {
     "modeTitle": "Tagapagpalit ng Mode",
